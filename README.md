@@ -1,15 +1,64 @@
-# arkit — 自动科研工具包（AutoResearch Kit）
+<p align="center">
+  <a href="https://hdzwxd-prog.github.io/arkit/"><img src="docs/assets/banner.svg" alt="arkit：把能打分的研究问题，交给智能体做到论文初稿" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://hdzwxd-prog.github.io/arkit/"><b>项目主页</b></a> ·
+  <a href="docs/GUIDE_FOR_USERS.md"><b>用户指南</b></a> ·
+  <a href="INSTALL.md"><b>安装</b></a> ·
+  <a href="docs/caps/"><b>能力说明</b></a> ·
+  <a href="docs/SPEC.md"><b>接口规范</b></a>
+</p>
+
+<p align="center">
+  <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-2440d6">
+  <img alt="核心零依赖" src="https://img.shields.io/badge/核心依赖-0-2440d6">
+  <img alt="支持 Claude Code、Codex、Antigravity" src="https://img.shields.io/badge/智能体-Claude%20Code%20·%20Codex%20·%20Antigravity-ff5338">
+  <a href="LICENSE.md"><img alt="许可：非商用" src="https://img.shields.io/badge/许可-PolyForm%20非商用-ffc533"></a>
+</p>
+
+# arkit 自动科研工具包（AutoResearch Kit）
 
 arkit 让你已经在用的智能体命令行工具（Claude Code、Codex、Antigravity）替你跑完一段很长的科研流程：
 选题、把题目做成可以程序打分的"题目包"、多条技术路线并行求解、定稿核查、按目标期刊的格式写成论文，
 以及复现已有论文、建文献库。你用自然语言和智能体对话；智能体负责问清需求、排计划、报预算、
 在关键处停下来让你决定；真正干活的是 arkit 在后台启动的一批"工作智能体"。
 
-**交给智能体的一句话**（下载或克隆本仓库后，在这个目录里打开你的智能体 CLI，说）：
+> **In English.** arkit lets the agent CLI you already use run a long research workflow in the background: pick a topic,
+> turn it into a program-scored problem, race several solution routes, verify, and draft a paper. Every score comes from
+> an independent re-run, and nothing that costs money starts without your approval. So far it has been tested in one
+> field only (aerospace guidance and control). The documentation is in Chinese; noncommercial use only.
 
-> 请按 INSTALL.md 把这个工具包装好，然后带我开始。
+## 一句话安装
 
+在你的智能体 CLI 里说：
+
+```text
+把 https://github.com/hdzwxd-prog/arkit 克隆下来，按里面的 INSTALL.md 装好，然后带我开始。
+```
+
+已经下载好的话，在这个目录里打开智能体，说"请按 INSTALL.md 把这个工具包装好，然后带我开始"。
 之后的事都通过对话完成，你不需要记任何命令。对话大概是什么样，见 [docs/GUIDE_FOR_USERS.md](docs/GUIDE_FOR_USERS.md)。
+
+## 它怎么跑
+
+```mermaid
+flowchart LR
+  D["建领域包<br/>domain"] --> I["选题<br/>ideate"] -->|你挑一张| B["建题目包<br/>build"] -->|你确认合同| S["多路线求解<br/>solve"] --> F["定稿核查<br/>finalize"] --> W["论文写作<br/>write<br/>（你确认大纲）"]
+  L["文献库<br/>lit"] -.-> I
+  D -.期刊写法.-> W
+  R["论文复现<br/>repro"] -.经验.-> K[("领域知识库")]
+  classDef you fill:#ffc533,stroke:#ffc533,color:#12162b
+  classDef run fill:#2440d6,stroke:#2440d6,color:#ffffff
+  classDef side fill:#8fe0cf,stroke:#8fe0cf,color:#12162b
+  class I,B,W you
+  class D,S,F run
+  class L,R,K side
+```
+
+- **路线不写死。** 图里只是最长的一种走法。智能体读完能力说明，和你商量出一份计划，你同意了才开跑。
+- **成绩不由做题的人报。** 求解分数只认编排器用可信副本独立复评的结果，评分文件被改过就作废。
+- **断了能接着跑。** 流程在后台运行，关掉窗口也不影响；做完的步骤不会再花一遍钱。
 
 ## 它能做什么
 

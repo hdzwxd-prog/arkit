@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arkit 自动科研工具包</title>
+<meta name="description" content="把一个能用程序打分的问题交给你的智能体：多条路线并行求解，独立复评，写成论文初稿。支持 Claude Code、Codex、Antigravity。">
+<meta property="og:title" content="arkit 自动科研工具包">
+<meta property="og:description" content="把一个能用程序打分的问题交给你的智能体，从选题做到论文初稿。">
+<meta property="og:image" content="https://hdzwxd-prog.github.io/arkit/assets/social.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light dark;--blue:#2440d6;--deep:#1a2fa6;--red:#ff5338;--sun:#ffc533;--mint:#8fe0cf;
+--bg:light-dark(#fff,#10131f);--ink:light-dark(#12162b,#eef0fb);--soft:light-dark(#565c78,#a9afcc);--line:light-dark(#d5d9ea,#2d334d);--tint:light-dark(#eef1ff,#1a2038);--link:light-dark(#2440d6,#9fb0ff);
+--num:"Bahnschrift","DIN Alternate","Avenir Next Condensed","Arial Narrow",sans-serif;--zh:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 var(--zh);overflow-x:clip}
+.band{padding:clamp(56px,7vw,112px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+h1,h2,h3,p{margin:0}
+h1 span{display:block;white-space:nowrap}h1{font-size:clamp(28px,4.3vw,60px);line-height:1.16;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(28px,3.2vw,44px);line-height:1.25;font-weight:800;text-wrap:balance}
+h3{font-size:20px;line-height:1.4;margin-bottom:6px}
+a{color:var(--link)}
+button,.btn{font:600 16px/1 var(--zh);min-height:48px;padding:0 22px;border-radius:999px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.hero{background:var(--blue);color:#fff;padding-top:0;padding-bottom:clamp(40px,5vw,72px)}
+nav{display:flex;align-items:center;gap:28px;padding:22px 0 clamp(28px,4vw,56px)}
+nav b{font:700 30px/1 var(--num);margin-right:auto;display:flex;gap:10px;align-items:center}
+nav b svg{width:30px;height:30px}
+nav a{color:#fff;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.top{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,5vw,80px);align-items:end}
+.top p{font-size:18px;max-width:34em}
+.say{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.say .btn,.say button{background:#fff;color:var(--deep);border-color:#fff}.say .ghost{background:none;color:#fff}
+.race{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,28px);margin-top:clamp(32px,4vw,56px)}
+.lane svg{display:block;width:100%;height:auto;border-radius:6px}
+.lane dl{margin:14px 0 0;display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:baseline}
+.lane dt{font-weight:700}.lane dd{margin:0;font:700 clamp(26px,3vw,42px)/1.1 var(--num);font-variant-numeric:tabular-nums}
+.lane .claim{grid-column:1/-1;font-size:15px;min-height:1.75em}
+.lane s{text-decoration-thickness:2px}
+.trace{margin-top:20px}.trace svg{display:block;width:100%;height:210px;overflow:visible}
+.under{display:flex;gap:14px 28px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.under p{flex:1 1 420px;font-size:15px}
+.lead{max-width:44em;margin-top:16px;color:var(--soft)}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 10px}
+.pick button{border-color:var(--line)}.pick button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.caps{border-top:3px solid var(--ink);list-style:none;margin:20px 0 0;padding:0}
+.caps li{display:grid;grid-template-columns:44px 9.5em 1.5fr 1fr 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);align-items:center;transition:opacity .25s}
+.caps i{width:36px;height:36px;border-radius:50%;background:var(--tint);font:700 18px/36px var(--num);text-align:center}
+.caps .on i{background:var(--blue);color:#fff}.caps .off{opacity:.32}
+.caps b{font-size:19px;line-height:1.3}.caps code{display:block;font:500 14px/1.4 var(--num);color:var(--soft)}
+.caps span{font-size:15.5px;line-height:1.6}.caps .you{color:var(--link);font-weight:600}
+.caps small{display:none;font-size:13px;color:var(--soft);font-weight:400}
+.sunny{background:var(--sun);color:#12162b}
+.talk{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(28px,6vw,96px);align-items:start}
+.talk .lead{color:#3d3208}
+.chat{background:#fff;border-radius:18px;padding:clamp(18px,2.6vw,34px)}
+.chat p{padding:12px 18px;border-radius:14px;margin:0 0 12px;max-width:88%;width:fit-content;font-size:16px}
+.chat .me{background:var(--blue);color:#fff;margin-left:auto}.chat .ai{background:#eef1ff}
+.chat div{display:flex;gap:10px;flex-wrap:wrap;margin:2px 0 14px}
+.chat div button{min-height:44px;border-color:#2440d6;color:#2440d6}.chat div button[aria-pressed=true]{background:#2440d6;color:#fff}
+.chat small{font-size:14px;color:#565c78}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,64px);margin-top:40px}
+.rules svg{height:120px;width:auto;margin-bottom:14px;display:block}
+.rules p{color:var(--soft);font-size:16px}
+.limits{background:var(--tint)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);margin-top:44px}
+.bar{display:flex;height:72px;border-radius:6px;overflow:hidden;margin:18px 0 10px;font:700 22px/72px var(--num);color:#12162b}
+.bar span{padding-left:10px}
+.key{display:grid;grid-template-columns:repeat(4,auto);gap:4px 18px;font-size:15px;justify-content:start}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px}
+.span{display:grid;grid-template-columns:7.5em 1fr;gap:12px;align-items:center;margin:16px 0;font-size:16px}
+.span div{height:44px;background:var(--line);border-radius:6px;position:relative}
+.span em{position:absolute;top:0;bottom:0;border-radius:6px;font:700 19px/44px var(--num);text-align:center;color:#12162b;white-space:nowrap}
+.note{font-size:15px;color:var(--soft);margin-top:12px}
+.no{columns:2;column-gap:clamp(32px,6vw,96px);margin:48px 0 0;padding:0;list-style:none}
+.no li{break-inside:avoid;padding:0 0 22px}.no b{display:block}
+.get{background:var(--red);color:#12162b}
+.cmd{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:18px 18px 18px 26px;margin:30px 0 26px;font-size:clamp(17px,1.7vw,22px);line-height:1.6;font-weight:600}
+.cmd span{flex:1;overflow-wrap:anywhere}.cmd button{background:#12162b;color:#fff;border-color:#12162b}
+.get .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,96px)}
+.get pre{background:#12162b;color:#fff;border-radius:14px;padding:20px 22px;overflow-x:auto;font:15px/1.8 Consolas,Menlo,monospace;margin:12px 0 0}
+footer{background:#12162b;color:#cdd2ea;font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:10px 32px;padding:34px 0}footer{padding:0 max(5vw,20px)}footer a{color:#fff}footer p{margin-right:auto}
+@media(max-width:960px){h1{font-size:min(7.6vw,60px)}.top,.talk,.facts,.get .cols{grid-template-columns:1fr}.caps li{grid-template-columns:44px 1fr;gap:6px 16px}.caps li>span{grid-column:2}.caps small{display:inline}.rules{grid-template-columns:1fr}.no{columns:1}}
+@media(max-width:640px){nav a:not(:last-child){display:none}.race{gap:10px}.lane dl{display:block}.cmd{flex-wrap:wrap}.key{grid-template-columns:repeat(2,auto)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+<nav><b><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="#ff5338"/><circle cx="22" cy="8" r="7" fill="#ffc533"/><circle cx="8" cy="22" r="7" fill="#fff"/><circle cx="22" cy="22" r="7" fill="#8fe0cf"/></svg>arkit</b><a href="#caps">能力</a><a href="#limits">局限</a><a href="#get">安装</a><a href="https://github.com/hdzwxd-prog/arkit">GitHub</a></nav>
+<div class="top"><h1><span>把能打分的研究问题，</span><span>交给智能体做到论文初稿</span></h1>
+<div><p>arkit 让你已经在用的 Claude Code、Codex 或 Antigravity 在后台跑完整段科研流程：选题、建题、多条路线并行求解、核查、写作。</p>
+<div class="say"><a class="btn" href="#get">让智能体来装</a><a class="btn ghost" href="https://github.com/hdzwxd-prog/arkit">看源码</a></div></div></div>
+<div class="race" id="race"></div>
+<div class="trace"><svg id="trace" role="img" aria-label="三条路线的复评分数随时间上升，与基线 0.3333 和文献已知最好值 0.3887 对比"></svg></div>
+<div class="under"><p>题目：在正方形里放 12 个点，让最近的两点离得尽量远。这是套件自检用的玩具题。浏览器里跑的是三种简单算法，用来演示“多条路线、一个评分器”，不是智能体。</p><button id="again">换个起点重跑</button><button id="lie" aria-pressed="false">让路线三谎报成绩</button></div>
+</div></header>
+
+<section class="band" id="caps"><div class="in">
+<h2>从你手里有的东西开始</h2>
+<p class="lead">八项能力可以单独用，也可以串起来。路线不写死：你的智能体读完能力说明，和你商量出一份计划，你同意了才开跑。</p>
+<div class="pick" id="pick" role="group" aria-label="你手里有什么"></div>
+<ol class="caps" id="list"></ol>
+<p class="note">花费是原系统在航空航天领域的少量实测或时间戳推算，换个领域可能差很多。token 按有效用量计，缓存读取折算为一成。</p>
+</div></section>
+
+<section class="band sunny"><div class="in talk">
+<div><h2>你只管说话和拍板</h2><p class="lead">不用记命令。智能体一次问一个问题，说清步骤和花费；流程在后台跑，到了要你决定的地方就停下来等。</p><p class="lead">最要紧的一次是确认“问题合同”：解什么、用什么指标、和谁比。确认后就冻结，指标定错了，后面全白做。</p></div>
+<div class="chat" aria-live="polite">
+<p class="me">我想研究配电网重构，降低网损。</p>
+<p class="ai">到第一个决策点了：问题合同。主指标是 20 个负荷场景下的平均网损，越小越好；基线是文献里的分支交换法，已用程序独立复算过。</p>
+<div id="gate"><button data-k="ok">同意</button><button data-k="edit">场景数改成 100</button><button data-k="stop">放弃这道题</button></div>
+<p class="ai" id="reply">点一个选项，看看接下来会发生什么。</p>
+<small>示例对话，节选自用户指南。</small></div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>成绩不由做题的人报</h2>
+<div class="rules">
+<div><svg viewBox="0 0 160 120" aria-hidden="true"><circle cx="46" cy="60" r="40" fill="#ff5338"/><circle cx="114" cy="60" r="40" fill="#2440d6"/><path d="M96 60l13 13 24-26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>独立复评</h3><p>每轮结束后，编排器从可信副本重新解包评分程序，自己打分。路线自报的数字从不采用，评分文件被改过就作废。</p></div>
+<div><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="8" y="22" width="60" height="90" rx="5" fill="#ffc533"/><rect x="88" y="58" width="60" height="54" rx="5" fill="#2440d6"/><path d="M2 58H158" stroke="#ff5338" stroke-width="7" stroke-linecap="round"/></svg><h3>两位评审，取低分</h3><p>复现论文时，目标在计算之前就写定并冻结。两位评审互不通气，最终等级由程序取较低的那个。</p></div>
+<div><svg viewBox="0 0 160 120" aria-hidden="true"><circle cx="80" cy="60" r="54" fill="#8fe0cf"/><rect x="58" y="36" width="15" height="48" rx="4" fill="#12162b"/><rect x="87" y="36" width="15" height="48" rx="4" fill="#12162b"/></svg><h3>不同意就不花钱</h3><p>计划先过程序校验，再由你批准，原话会存档；计划改过就要重新批准。断了能接着跑，做完的步骤不会再花一遍。</p></div>
+</div></div></section>
+
+<section class="band limits" id="limits"><div class="in">
+<h2>用之前，先看它做不到什么</h2>
+<div class="facts">
+<div><h3>复现 542 篇论文，约四成达到 A 或 B</h3><div class="bar" id="bar"></div><div class="key" id="key"></div><p class="note">原系统在航空航天制导与控制期刊论文上的实测，两位评审取较低等级。</p></div>
+<div><h3>盲评里，它写的论文仍不如真论文</h3><div id="blind"></div><p class="note">评审认为“像真实期刊论文”的比例，横轴为 0–100%。来自一次盲评。</p></div>
+</div>
+<ul class="no">
+<li><b>打包后的版本还没用真模型跑过全程</b>离线自检和安装已验证；上面的数字来自打包前的原系统。</li>
+<li><b>只在一个领域验证过</b>全部实测来自航空航天的制导、导航与控制。</li>
+<li><b>只适合能用程序打分的问题</b>要做实验、要人判断好坏、拿不到数据的课题都不合适。</li>
+<li><b>它会出错</b>文献、推导、创新点都可能有问题，结论要由你这个内行核对。</li>
+<li><b>花费不小</b>一次完整的求解加写作是千万 token 量级，可以设上限，到了就停下问你。</li>
+<li><b>会无人值守地执行命令</b>用的是你登录的智能体账号。请给它一个专用目录，别放敏感文件。</li>
+</ul></div></section>
+
+<section class="band get" id="get"><div class="in">
+<h2>安装只要一句话</h2>
+<div class="cmd"><span id="line">把 https://github.com/hdzwxd-prog/arkit 克隆下来，按里面的 INSTALL.md 装好，然后带我开始。</span><button id="copy">复制</button></div>
+<div class="cols"><div><h3>发给你的智能体就行</h3><p>它会建好环境，跑一遍不花钱的离线自检，再问你想研究什么。需要 Python 3.11 以上，和一个已登录的智能体命令行工具。想要 PDF 还得有 LaTeX。</p></div>
+<div><h3>想自己动手</h3><pre>git clone https://github.com/hdzwxd-prog/arkit
+cd arkit
+python -m venv .venv
+.venv/bin/python -m pip install ".[all]"
+.venv/bin/python -m arkit selftest</pre><p style="font-size:15px;margin-top:8px">Windows 把 .venv/bin/python 换成 .venv\Scripts\python.exe。</p></div></div>
+</div></section>
+<footer><div class="in"><p>PolyForm Noncommercial 1.0.0：可用于科研、教学等非商业目的，禁止商用。</p><a href="https://github.com/hdzwxd-prog/arkit/blob/main/docs/GUIDE_FOR_USERS.md">用户指南</a><a href="https://github.com/hdzwxd-prog/arkit/blob/main/docs/SPEC.md">接口规范</a><a href="https://github.com/hdzwxd-prog/arkit">GitHub</a></div></footer>
+
+<script src="assets/race.js"></script>
+<script>{
+const $=s=>document.querySelector(s),A=window.Arkit,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// hero: the race
+const LANES=[['路线一','从网格出发，小步微调','#ff5338','#fff','#ff9f8f'],['路线二','随机起点，互相推开','#ffc533','#12162b','#ffc533'],['路线三','大步试探，慢慢收敛','#8fe0cf','#12162b','#8fe0cf']];
+$('#race').innerHTML=LANES.map(([n,how,c])=>`<div class="lane"><svg viewBox="0 0 100 100" role="img" aria-label="${n}当前最好的 12 个点"><rect width="100" height="100" fill="${c}"/><g></g></svg><dl><dt>${n}</dt><dd>0.0000</dd><span class="claim">${how}</span></dl></div>`).join('');
+const lanes=[...document.querySelectorAll('.lane')],STEPS=420;let R,k,seed=1,lie=false,raf;
+// a disc of radius d/2 around every point: discs touch when the score is d
+const draw=()=>{R.routes.forEach((q,i)=>{const{d,a,b}=A.closest(q.best),s=100/(1+d),o=d/2*s,X=v=>o+v*s,c=LANES[i][3];
+ lanes[i].querySelector('g').innerHTML=q.best.map(p=>`<circle cx="${X(p[0])}" cy="${X(p[1])}" r="${d/2*s}" fill="${c}" fill-opacity=".9"/>`).join('')+`<line x1="${X(q.best[a][0])}" y1="${X(q.best[a][1])}" x2="${X(q.best[b][0])}" y2="${X(q.best[b][1])}" stroke="#2440d6" stroke-width="1.6" stroke-linecap="round"/>`;
+ lanes[i].querySelector('dd').textContent=d.toFixed(4);
+ lanes[i].querySelector('.claim').innerHTML=lie&&i===2?`自报 <s>${(d+.06).toFixed(4)}</s>，复评不符，只记上面的数`:LANES[i][1]});plot()};
+const plot=()=>{const s=$('#trace'),W=s.clientWidth,H=210,L=0,Rr=W<640?74:150,lo=.27,hi=.46,x=i=>L+i/STEPS*(W-L-Rr),y=v=>H-8-(Math.max(lo,v)-lo)/(hi-lo)*(H-20);
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ const rule=(v,t)=>`<line x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#fff" stroke-opacity=".55" stroke-dasharray="2 6" stroke-linecap="round"/><text x="${W}" y="${y(v)-8}" text-anchor="end" fill="#fff" font-size="14">${t} ${v.toFixed(4)}</text>`;
+ const ends=R.routes.map((q,i)=>[y(q.s),i]).sort((a,b)=>a[0]-b[0]);
+ s.innerHTML=rule(A.BASE,W<640?'基线':'基线')+rule(A.KNOWN,W<640?'已知':'文献已知最好')+
+ (lie?`<path d="${R.routes[2].trace.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v+.06).toFixed(1)).join('')}" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 7"/><text x="8" y="16" fill="#fff" font-size="14">虚线是路线三自报的成绩，不采用</text>`:'')+
+ R.routes.map((q,i)=>`<path d="${q.trace.map((v,j)=>(j?'L':'M')+x(j).toFixed(1)+' '+y(v).toFixed(1)).join('')}" fill="none" stroke="${LANES[i][4]}" stroke-width="4" stroke-linejoin="round"/><circle cx="${x(q.trace.length-1)}" cy="${y(q.s)}" r="6" fill="${LANES[i][4]}"/>`).join('')};
+const tick=()=>{for(let n=0;n<(still?STEPS:1)&&k<STEPS;n++)R.step(++k/STEPS);draw();if(k<STEPS)raf=requestAnimationFrame(tick)};
+const start=()=>{cancelAnimationFrame(raf);R=A.race(seed);k=0;if(!still)for(;k<30;)R.step(++k/STEPS);tick()};
+$('#again').onclick=()=>{seed=1+Math.floor(Math.random()*9999);start()};
+$('#lie').onclick=e=>{lie=!lie;e.target.setAttribute('aria-pressed',lie);e.target.textContent=lie?'让路线三说实话':'让路线三谎报成绩';draw()};
+const ro=new ResizeObserver(()=>R&&plot());start();ro.observe($('#trace'));
+// capabilities
+const CAPS={domain:['建领域包','量出目标期刊的篇幅、图表和写法','没有实测','先放好每刊 5 篇以上范文'],lit:['文献库','按期刊抓取开放的论文元数据，标出本领域论文','不用 token','给出期刊清单'],ideate:['选题','几张选题卡：问题、理由、和最近工作的差别','5 个方向约 70–140 万 token','挑一张往下做'],build:['建题目包','问题合同、程序评分器、复算过的基线','3–6 小时','确认问题合同'],solve:['多路线求解','每条路线的最好解和独立复评分数','400–1200 万 token，2–6 小时','不用管，可随时叫停'],finalize:['定稿核查','逐条核过的结论和可引用的数字','1–3 小时','不用管'],write:['论文写作','按期刊格式排好的初稿，附每个数字的出处','600–1100 万 token，2.5–5 小时','确认故事线和大纲'],repro:['论文复现','复现代码、与原文并排的对照图、评级','3–20 小时','给一篇论文的 PDF']};
+const ways=[['全部能力',[]],['只有一个研究方向',['domain','ideate','build','solve','finalize','write']],['已经有明确的题目',['domain','build','solve','finalize','write']],['想先拿一篇论文试水',['repro']],['想摸清一个领域的文献',['lit']]];
+const show=w=>{const p=ways[w][1];$('#pick').innerHTML=ways.map((x,i)=>`<button aria-pressed="${i===w}" data-i="${i}">${x[0]}</button>`).join('');
+ const ids=Object.keys(CAPS);$('#list').innerHTML=(p.length?[...p,...ids.filter(i=>!p.includes(i))]:ids).map(id=>{const c=CAPS[id],n=p.indexOf(id)+1;return`<li class="${p.length?(n?'on':'off'):''}"><i aria-hidden="true">${n||''}</i><b>${c[0]}<code>${id}</code></b><span>${c[1]}</span><span><small>花费 </small>${c[2]}</span><span class="you"><small>你要做 </small>${c[3]}</span></li>`}).join('')};
+$('#pick').onclick=e=>{const i=e.target.dataset.i;if(i){show(+i);$(`#pick [data-i="${i}"]`).focus()}};show(1);
+// gate
+const SAY={ok:'合同已冻结，三条路线开始并行求解。关掉窗口也不影响，随时回来问进度。',edit:'已转达。改完会先设法攻击一遍评分器，再请你确认一次。',stop:'好，这道题到此为止，没有开始求解。选题卡还在，可以换一张。'};
+$('#gate').onclick=e=>{const v=e.target.dataset.k;if(v){for(const b of $('#gate').children)b.setAttribute('aria-pressed',b===e.target);$('#reply').textContent=SAY[v]}};
+// measured facts
+const G=[['A','数值复现',23,'#8fe0cf'],['B','定性复现',181,'#ffc533'],['C','部分复现',295,'#ff8b78'],['D','不可复现',43,'#b9bfdc']];
+$('#bar').innerHTML=G.map(g=>`<span style="flex:${g[2]};background:${g[3]}${g[2]<30?';padding:0;text-align:center':''}">${g[2]}</span>`).join('');
+$('#key').innerHTML=G.map(g=>`<span><i style="background:${g[3]}"></i>${g[0]} ${g[1]}</span>`).join('');
+$('#blind').innerHTML=[['系统写的',35,42,'#ff8b78'],['真实论文',78,96,'#8fe0cf']].map(b=>`<div class="span"><span>${b[0]}</span><div><em style="left:${b[1]}%;width:${b[2]-b[1]}%;background:${b[3]}"></em><em style="left:${b[1]>60?b[1]-24:b[2]+2}%;width:22%;color:var(--ink);text-align:${b[1]>60?'right':'left'}">${b[1]}–${b[2]}%</em></div></div>`).join('');
+$('#copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText($('#line').textContent);b.textContent='已复制'}catch{getSelection().selectAllChildren($('#line'));b.textContent='已选中，请手动复制'}setTimeout(()=>b.textContent='复制',2500)};
+}</script>
+</body></html>
