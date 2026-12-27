@@ -1,0 +1,93 @@
+{
+  "family": "aiaa",
+  "publisher": "AIAA",
+  "class": "new-aiaa (journal) if new-aiaa.cls is present in the paper dir, else article + aiaa-fallback.sty",
+  "class_options": "journal",
+  "class_choice_reason": "AIAA's current journal template is new-aiaa.cls (not on CTAN). The CTAN 'aiaa' bundle only has aiaa-tc.cls (2004 technical-conference class with superscript citations and conference headers), which does not match the current journals. The fallback reproduces the new-aiaa journal layout (letter, 1 in margins, 10 pt Times, single column, centred Roman section heads, Fig. captions, bracketed numeric citations).",
+  "bst": "new-aiaa if new-aiaa.bst is present, else aiaa (CTAN aiaa bundle)",
+  "citation_style": "numeric, square brackets [1], numbered in order of first citation",
+  "figure_width_pt": {
+    "column": 469.75,
+    "text": 469.75,
+    "note": "single column, 6.5 in text width; typical figures 0.5-0.8\\textwidth, side-by-side subfigures at 0.48\\textwidth"
+  },
+  "text_height_pt": 650.43,
+  "font": "Times 10 pt (mathptmx in fallback)",
+  "sections": [
+    {
+      "file": "sections/abstract.tex",
+      "role": "abstract (bold, single paragraph)"
+    },
+    {
+      "file": "sections/nomenclature.tex",
+      "role": "nomenclature (symbol = definition, units)"
+    },
+    {
+      "file": "sections/intro.tex",
+      "role": "introduction",
+      "label": "sec:intro"
+    },
+    {
+      "file": "sections/problem.tex",
+      "role": "problem formulation",
+      "label": "sec:problem"
+    },
+    {
+      "file": "sections/method.tex",
+      "role": "method",
+      "label": "sec:method"
+    },
+    {
+      "file": "sections/results.tex",
+      "role": "results",
+      "label": "sec:results"
+    },
+    {
+      "file": "sections/conclusion.tex",
+      "role": "conclusion",
+      "label": "sec:conclusion"
+    },
+    {
+      "file": "sections/ack.tex",
+      "role": "acknowledgments + AI-use statement"
+    }
+  ],
+  "section_numbering": "I., II. (Roman); subsections A., B.; subsubsections 1., 2.",
+  "front_matter": {
+    "nomenclature": true,
+    "highlights": false,
+    "keywords": false
+  },
+  "xref": {
+    "figure": "Fig.~\\ref{fig:x}",
+    "figure_plural": "Figs.~\\ref{fig:a} and \\ref{fig:b}",
+    "equation": "Eq.~(\\ref{eq:x})",
+    "equation_plural": "Eqs.~(\\ref{eq:a}) and (\\ref{eq:b})",
+    "table": "Table~\\ref{tab:x}",
+    "section": "Sec.~\\ref{sec:x}",
+    "reference": "Ref.~\\cite{k}",
+    "sentence_start": "Figure / Equation / Table spelled out at sentence start",
+    "table_numbering": "arabic"
+  },
+  "ai_statement": {
+    "file": "sections/ack.tex",
+    "marker": "% TODO(author): confirm AI-use statement",
+    "heading": "Acknowledgments",
+    "position": "within Acknowledgments, before the references (AIAA requires disclosure of generative-AI use; exact wording to be confirmed by authors)"
+  },
+  "main": "main.tex",
+  "dirs": {
+    "figures": "figs/",
+    "figure_sources": "figs/src/",
+    "tables": "tables/",
+    "bib": "refs.bib"
+  },
+  "pub": {
+    "adapter": "aiaa",
+    "sty": "aiaa-pub.sty",
+    "column_width_bp": 240.0,
+    "dropcap": true,
+    "nomenclature": true,
+    "keep_suppressfloats": false
+  }
+}

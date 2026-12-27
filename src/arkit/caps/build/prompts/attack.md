@@ -1,0 +1,5 @@
+{{BASE}}
+
+Step 3 of 3: you did not build this package; try to break it. Builder's report: {{BUILD_JSON}}.
+1. {{MODEL_CHECK}} 2. Baseline: is the old method implemented as in the seed paper and given a fair chance? Re-score it from a fresh copy of the package in another directory (on another machine if you have one). 3. Gaming: submit solutions that exploit loopholes (sampling gaps between check points, tolerances, trivial or degenerate designs, NaN, huge files, answers readable from the package) and see whether they score well. 4. Does the main metric really measure the contribution claimed by the topic, and would a journal reviewer accept these examples and comparisons? 5. Is there room above the noise for the routes to differ?
+Fix what is wrong directly in the package (keep the contract, problem text, baselines and hashes consistent and re-run them after any change; run eval/make_hashes.py after any change under eval/). Append what you changed to design.md. Set ready = true only when a route can start now and its score could be trusted.

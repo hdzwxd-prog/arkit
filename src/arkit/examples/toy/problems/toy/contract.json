@@ -1,0 +1,229 @@
+{
+ "pid": "toy",
+ "quest_id": "toy",
+ "card_id": "toy",
+ "paradigm": "generic",
+ "title": "在单位正方形里放 12 个点，使最近两点的距离最大",
+ "title_en": "Spreading 12 points in the unit square",
+ "essence_zh": "点数、区域（闭单位正方形）和指标（最近两点的欧氏距离）不可改。怎么找到这组点（构造、数值优化、对称性论证）由方法决定。",
+ "objective": {
+  "name": "min_pairwise_distance",
+  "metric": "the smallest Euclidean distance between two of the n submitted points, all inside the closed unit square",
+  "better": "higher",
+  "unit": "side length of the square",
+  "noise": 1e-06,
+  "noise_why": "评测是确定性的纯标准库浮点运算，同一份解在不同机器上只差末位舍入；1e-6 远大于舍入、远小于基线到已知最好值的差（0.055）。",
+  "evaluator": "eval/score.py",
+  "score_cmd": "{PY} -I {PKG}/eval/score.py --tier {tier} --solution {sol} --out {out}",
+  "rescore_rule": "有约束力的分数只来自编排器：用它自己保存的题包在路线写不到的目录里新解包，以 -I 运行 score.py；只在 hash_ok 为 true 且 isolation 为 I 时才认 primary.value。路线自报的分数不算数。",
+  "second_axis": null,
+  "secondary": [
+   "feasible_rate（解文件合法为 1，否则 0）",
+   "ratio_to_reference（主指标 ÷ 文献已知最好值，只报告不排名）"
+  ]
+ },
+ "tiers": [
+  {
+   "tier": 0,
+   "name": "原题",
+   "relax": "none: 12 points",
+   "why": "题目本身",
+   "n_points": 12,
+   "n_instances": 1
+  },
+  {
+   "tier": 1,
+   "name": "小规模调试",
+   "relax": "7 points instead of 12",
+   "why": "几秒内就能看出方法对不对；这一层的结果只和这一层的基线比",
+   "n_points": 7,
+   "n_instances": 1
+  }
+ ],
+ "baseline": {
+  "route": "eval/make_baseline.py：最好的矩形网格（tier 0 是 4×3 网格，tier 1 是 3×3 网格去掉两个点）。网格没有可调参数，所以“只调一个标量”拿不到任何收益。",
+  "score": 0.3333333333333333,
+  "per_tier": {
+   "0": 0.3333333333333333,
+   "1": 0.5
+  },
+  "solution": {
+   "0": "eval/baseline_t0",
+   "1": "eval/baseline_t1"
+  },
+  "failure_mode": "矩形网格把点排成行和列，行内间距被最长的一行卡死；错开相邻两行可以同时放宽两个方向。",
+  "reference_bar": {
+   "binding": false,
+   "what": "文献中已知的最好值（不随包提供对应的点集），只用来说明基线之上确有超过噪声的空间",
+   "per_tier": {
+    "0": 0.3887301263230201,
+    "1": 0.5358983848622456
+   }
+  }
+ },
+ "budget": {
+  "rounds_max": 2,
+  "new_route_bonus_rounds": 0,
+  "round_minutes": 8,
+  "tokens_per_round": 60000,
+  "tokens_per_problem": 600000,
+  "checkpoint_every": 2,
+  "stall_rounds": 2,
+  "max_parallel": 2,
+  "good_enough": {
+   "rel_improvement": 0.16,
+   "plateau_route_rounds": 1,
+   "why": "达到已知最好值附近（相对基线约 +16.6%）就没有再花额度的必要"
+  },
+  "models": {
+   "route": {
+    "tier": "cheap"
+   },
+   "reviewer": {
+    "tier": "cheap"
+   }
+  },
+  "token_accounting": "effective = input + cache_create + 0.1*cache_read + output；整题上限在每轮结束时判，是轮后软上限"
+ },
+ "pkg_include": [],
+ "related": [
+  "lit/survey.md"
+ ],
+ "risk": [
+  "这是安装自检与演示用的玩具题：已知最好值在文献里早已给出，结果没有发表价值。"
+ ],
+ "orchestrator_requirements": "Python >= 3.11，只用标准库；一次评分远小于 1 秒；tier 必须是 0 或 1；以参数列表执行，不经 shell。",
+ "package_sha256": {
+  "baseline/solution/points.json": "01c48edc54bd517c119bdf8f13c0572652d575d058881aaf638450d71c6577a6",
+  "eval/HASHES.json": "62e3b717376d00d58076bcb162fd065f582a30f65db170683db062384711aef9",
+  "eval/_common.py": "d2a385d43fdacdc8ae3581b98a7f317f0a5a750d57a01206f2842505adb4aeb8",
+  "eval/baseline_t0/SOURCES.json": "f29609253497f61c31270f8133c26fe58f86d39faea57905aefd1bd138532d7a",
+  "eval/baseline_t0/points.json": "01c48edc54bd517c119bdf8f13c0572652d575d058881aaf638450d71c6577a6",
+  "eval/baseline_t1/SOURCES.json": "c117ce093b49a0b61178ab6f8cfe6445927292b4e22ec80c855d4b971c9eb562",
+  "eval/baseline_t1/points.json": "84bf646e185e9c6e3949fe203261e526bc98ae2bc2e42c0e774e8981279fc796",
+  "eval/make_baseline.py": "3850205314ea69a3abb9d38d52e787888f863e8663be52343751e205cedc6db0",
+  "eval/make_hashes.py": "7649d6a626fc1d822341695d4ea55c69eda8b39626acdba4344a25fdf8589745",
+  "eval/score.py": "da3c2b9a7a8e3448f4cb7086a654e12f8e6e278b49b19a0847b6b8694d622976",
+  "eval/verify_package.py": "79d6f1f3538a8e139dbbea1f19553a8f38491a3cefe683e591d584d44093cb78",
+  "problem.md": "1b56b8ad2bffe3cd804ca328a3e4dc035fe45ee196b0833869ed28710931ad44"
+ },
+ "mock": {
+  "_what": "used only by the offline stand-in agent (arkit selftest, arkit demo --agent mock): the answers it submits, round by round",
+  "solutions": [
+   {
+    "value": 0.34801,
+    "files": {
+     "points.json": {
+      "points": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.45,
+        0.0
+       ],
+       [
+        0.9,
+        0.0
+       ],
+       [
+        0.1,
+        0.333333333333
+       ],
+       [
+        0.55,
+        0.333333333333
+       ],
+       [
+        1.0,
+        0.333333333333
+       ],
+       [
+        0.0,
+        0.666666666667
+       ],
+       [
+        0.45,
+        0.666666666667
+       ],
+       [
+        0.9,
+        0.666666666667
+       ],
+       [
+        0.1,
+        1.0
+       ],
+       [
+        0.55,
+        1.0
+       ],
+       [
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "value": 0.38873,
+    "files": {
+     "points.json": {
+      "points": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.4,
+        0.0
+       ],
+       [
+        0.8,
+        0.0
+       ],
+       [
+        0.2,
+        0.333333333333
+       ],
+       [
+        0.6,
+        0.333333333333
+       ],
+       [
+        1.0,
+        0.333333333333
+       ],
+       [
+        0.0,
+        0.666666666667
+       ],
+       [
+        0.4,
+        0.666666666667
+       ],
+       [
+        0.8,
+        0.666666666667
+       ],
+       [
+        0.2,
+        1.0
+       ],
+       [
+        0.6,
+        1.0
+       ],
+       [
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

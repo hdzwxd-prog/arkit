@@ -1,0 +1,11 @@
+% Nomenclature (optional for Elsevier journals; enable in main.tex). One row per symbol: symbol & definition \\
+% TODO(writer): list every symbol used in the paper, alphabetical, Greek after Latin.
+\section*{Nomenclature}
+{\renewcommand\arraystretch{1.0}
+\noindent\begin{longtable}{@{}l @{\quad=\quad} l@{}}
+$\bm{r}$ & position vector, m \\
+$\bm{v}$ & velocity vector, m/s \\
+$t$      & time, s \\
+\end{longtable}
+\addtocounter{table}{-1}% longtable must not consume a table number
+}

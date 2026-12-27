@@ -1,0 +1,49 @@
+% AIAA journal skeleton ({{JOURNAL_NAME}}).
+% Uses the official new-aiaa.cls [journal] if it is placed next to this file;
+% otherwise falls back to article + aiaa-fallback.sty (see docs/latex.md).
+\ifdefined\pdfminorversion\pdfminorversion=7\fi % accept PDF 1.7 figures silently
+\IfFileExists{new-aiaa.cls}{%
+  \documentclass[journal]{new-aiaa}%
+}{%
+  \documentclass[10pt,letterpaper]{article}%
+  \usepackage{aiaa-fallback}%
+}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{flafter}% floats never precede their call-out ([!t] overrides \suppressfloats)
+\usepackage{booktabs,multirow,array,longtable}
+\usepackage{algorithm,algpseudocode}
+\usepackage{xcolor,url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figs/}}
+\AtBeginDocument{\typeout{PA-DIMS: textwidth=\the\textwidth; columnwidth=\the\columnwidth; textheight=\the\textheight}}
+% Cross-reference conventions (AIAA): Fig.~\ref{}, Eq.~(\ref{}) (Eqs. for plural), Table~\ref{}, Sec.~\ref{}.
+
+\title{Title Placeholder}
+\author{First A. Author\thanks{TODO(author): Job title, department, address; AIAA member grade.}
+  \ and Second B. Author\thanks{TODO(author): Job title, department, address; AIAA member grade.}\\
+  {\normalsize\normalfont TODO(author): Affiliation, City, Postal Code, Country}}
+
+\begin{document}
+\maketitle
+\suppressfloats[t]% keep floats below the title block on page 1
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/nomenclature}
+
+\input{sections/intro}
+\input{sections/problem}
+\input{sections/method}
+\input{sections/results}
+\input{sections/conclusion}
+% \appendix  % optional: \input{sections/appendix}
+
+\input{sections/ack}
+
+\IfFileExists{new-aiaa.bst}{\bibliographystyle{new-aiaa}}{\bibliographystyle{aiaa}}
+\bibliography{refs}
+
+\end{document}

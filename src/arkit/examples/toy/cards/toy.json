@@ -1,0 +1,23 @@
+{
+ "card_id": "toy",
+ "title": "Spreading 12 Points in the Unit Square: Staggered Rows versus the Rectangular Grid",
+ "title_zh": "单位正方形内 12 个点的最大分散：错行构造与矩形网格的比较",
+ "paradigm": "generic",
+ "direction": "点集分散（玩具示例）",
+ "core": "Place 12 points in the closed unit square so that the smallest distance between two of them is as large as possible. The number of points, the region and the metric are fixed.",
+ "core_zh": "在闭单位正方形里放 12 个点，使最近两点的距离最大。点数、区域和指标不可改。",
+ "why": "没有应用价值；用来在几分钟内验证整条流程（定题、求解、定稿、成文）是否装好。目标是非光滑的极大极小函数，局部最优很多，所以对便宜的模型也不是一步就能做完的题。",
+ "adjustable": [
+  {"aspect": "点数", "suggested": "12（调试用 7）"},
+  {"aspect": "方法", "suggested": "构造族加闭式，或随机多起点的局部优化"}
+ ],
+ "baseline_route": "4×3 矩形网格，最小距离 1/3，没有可调参数。",
+ "metric_zh": "最近两点的欧氏距离，越大越好；由冻结评测器 eval/score.py 计算。",
+ "closest_diff_zh": "正方形内等圆装填的已知最好结果早已覆盖本题，这里不声称任何新结果。",
+ "related_papers": [
+  {"title": "The densest packing of nine circles in a square", "year": 1965, "venue": "Canadian Mathematical Bulletin", "relation_zh": "同类问题的早期最优性证明", "doi": "", "verified_by": "unverified"},
+  {"title": "A new verified optimization technique for the \"packing circles in a unit square\" problems", "year": 2005, "venue": "SIAM Journal on Optimization", "relation_zh": "用区间算法验证较大点数的最优性", "doi": "", "verified_by": "unverified"}
+ ],
+ "evidence_zh": "包作者复算：矩形网格 0.3333，一个错行构造 0.3887，差距远大于评测噪声 1e-6。",
+ "risk_zh": "已解决的问题，仅作示例。"
+}

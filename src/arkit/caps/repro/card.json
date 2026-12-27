@@ -1,0 +1,76 @@
+{
+ "id": "repro",
+ "title_zh": "论文复现",
+ "title_en": "Paper reproduction",
+ "does_zh": [
+  "把一篇论文（PDF）转成逐页文本和页图，由智能体在任何计算之前预注册复现目标（target.md + meta.json），冻结后不再改",
+  "在限定时间盒内做数值复现：源码 code/、原始结果 out/、与原文并排的对照图 figs/compare_*.png、result.json、README.md（含批判性评估）",
+  "两位评审（audit 逐项核对、skeptic 专挑毛病）各用独立会话、各看一份只读副本并行评级；共识由程序取较低者，不由智能体决定",
+  "从这次复现里提炼候选经验 lessons.json，逐条做隔离检查（经验里不得出现本文预注册目标的数值，含舍入和百分数写法），通过的生成候选卡片 kb_candidates/",
+  "harvest=true 时把通过检查的经验并入 domain/kb/（INDEX.md + cards/），每条带来源、强度“待验证”",
+  "每个阶段只认落盘且通过校验的文件；中断后再跑从没做完的阶段接着做，已冻结的目标和已完成的复现不重做"
+ ],
+ "cannot_zh": [
+  "自己预先写的目标只有带合格 meta.json、含 T1… 条目和判据时才被采用为冻结目标；占位文件会让运行停下，不会被采用也不会被覆盖",
+  "不保证复现成功：源系统里共识达到 A 或 B 的约四成，其余是部分复现或未复现",
+  "评级是两个智能体的判断加程序取低，不是人工评审；评审声称“已重跑”只做弱核对（是否列出执行过的检查），重要结论请人工抽查",
+  "隔离靠目录划分和提示词规则，没有沙箱：智能体若故意越出工作目录读别处，程序拦不住，只能事后从日志发现",
+  "隔离检查只查数值泄漏：目标里有辨识度的数按数值比较（舍入到 2–3 位有效数字、百分数换写都算），普通小数目只在连同单位或上下文出现时才算；查不出用文字转述的预期结论、换了单位的值、由目标值算出的派生量、单独出现的一两位整数，偶尔也会误拒碰巧相近的数",
+  "依赖私有数据或实验硬件的论文只能做替代复现，最高 B",
+  "不自动把复现代码提升进 domain/lib，不做知识库的对抗核验和版本整理（候选条目一律标“待验证”，由人整理）",
+  "被模型安全策略拦截的论文记为未复现，不换模型、不改写提示词重试",
+  "扫描版 PDF 需先自行 OCR；不提供论文 PDF，也不下载论文"
+ ],
+ "inputs": [
+  {"name": "domain", "kind": "domain", "required": false, "desc_zh": "领域包：domain.md（领域说明）、可选 repro.json（blurb、paper_types、env、skeptic_extra、tolerance）、可选 kb/（知识库）与 lib/（代码库）"},
+  {"name": "library", "kind": "library", "required": false, "desc_zh": "文献库：paper 参数给的是论文 id 时，从 papers.jsonl 查本地 PDF 和题录"}
+ ],
+ "outputs": [
+  {"name": "repro", "kind": "repro", "path": "repro/{paper_id}", "desc_zh": "target.md、meta.json、README.md、result.json、code/、out/、figs/、grades/、grade.json、lessons.json、kb_candidates/、status.json"}
+ ],
+ "optional_outputs": [
+  {"name": "kb", "kind": "kb", "path": "domain/kb", "when": "harvest=true", "desc_zh": "并入通过隔离检查的经验后的知识库：INDEX.md、cards/*.md、CHANGELOG.md、ledger.jsonl"}
+ ],
+ "params": [
+  {"name": "paper", "type": "str", "default": "", "desc_zh": "必填。项目内的论文文件（.pdf；或逐页文本 .txt/.md），或文献库里的论文 id"},
+  {"name": "paper_id", "type": "str", "default": "", "desc_zh": "必填。这篇论文的目录名（repro/<paper_id>/），只用字母、数字、点、下划线、短横线"},
+  {"name": "timebox_min", "type": "int", "default": 150, "desc_zh": "复现阶段的时间盒（分钟），写进提示词；源系统用过 120 / 150 / 300"},
+  {"name": "wrapup_reserve_min", "type": "int", "default": 15, "desc_zh": "时间盒末尾留给收尾交付的分钟数（到 时间盒 − 此值 时停止计算）"},
+  {"name": "cores", "type": "int", "default": 6, "desc_zh": "告诉执行方最多用几个进程"},
+  {"name": "gpu", "type": "bool", "default": false, "desc_zh": "是否允许用 GPU（只在确需训练网络时）"},
+  {"name": "dpi", "type": "int", "default": 130, "desc_zh": "页图分辨率"},
+  {"name": "party", "type": "str", "default": "arkit", "desc_zh": "写进 result.json 的执行方名字"},
+  {"name": "extra", "type": "str", "default": "", "desc_zh": "本次额外要求，原样附在各角色的提示词后（不改复现标准）"},
+  {"name": "grader_rerun_min", "type": "int", "default": 20, "desc_zh": "每位评审自己重跑核验的时间上限（分钟）"},
+  {"name": "repro_hard_min", "type": "int", "default": 0, "desc_zh": "复现阶段单次会话的硬时限（分钟），到点强制停止并转入只收尾；0 = 时间盒的 2 倍"},
+  {"name": "stage_hard_min", "type": "int", "default": 300, "desc_zh": "目标、评审、提炼阶段单次会话的硬时限（分钟）"},
+  {"name": "wrapup_hard_min", "type": "int", "default": 150, "desc_zh": "只收尾会话的硬时限（分钟）"},
+  {"name": "harvest", "type": "bool", "default": false, "desc_zh": "是否把通过隔离检查的经验并入 domain/kb/；false 时只生成候选卡片供人看"},
+  {"name": "title", "type": "str", "default": "", "desc_zh": "论文标题（覆盖文献库里的）"},
+  {"name": "journal", "type": "str", "default": "", "desc_zh": "期刊"},
+  {"name": "year", "type": "str", "default": "", "desc_zh": "年份"},
+  {"name": "doi", "type": "str", "default": "", "desc_zh": "DOI"}
+ ],
+ "preconditions_zh": [
+  "论文文件已在项目目录内（用户自行合法取得）；PDF 需要 PyMuPDF：pip install \"arkit[pdf]\"",
+  "智能体 CLI 已登录，并允许在工作目录内写文件和运行命令（复现和评审都要跑代码）",
+  "复现所需的 Python 包已装在智能体能用的环境里；需要算力时先配好 arkit.toml [compute]",
+  "想让复现用上已有经验时，领域包里放 kb/INDEX.md 和 kb/cards/；没有也能跑"
+ ],
+ "gates": [],
+ "roles": [
+  {"role": "target", "tier": "strong", "access": "write", "what_zh": "只读论文和标签词表，写预注册目标；不做任何计算，看不到知识库正文"},
+  {"role": "repro", "tier": "strong", "access": "full", "what_zh": "按冻结的目标在时间盒内复现；可读知识库快照，不得改目标"},
+  {"role": "audit", "tier": "strong", "access": "full", "what_zh": "独立会话，逐项核对复现副本并评级；看不到另一位评审，看不到知识库（执行方声明用过的条目除外）"},
+  {"role": "skeptic", "tier": "strong", "access": "full", "what_zh": "独立会话，专找复现里站不住的地方并评级；隔离同上"},
+  {"role": "harvest", "tier": "standard", "access": "write", "what_zh": "读复现副本、两份评级和知识库，写候选经验 lessons.json"}
+ ],
+ "cost": {
+  "tokens": null,
+  "hours": [3, 20],
+  "basis_zh": "token 没有实测（源系统走订阅和中转，没有逐篇记账）。耗时取自源系统经中转车道完成的阶段记录（含排队和接口等待，不是净计算时间）：复现 101 篇中位 671 分钟（四分位 135–961），audit 100 篇中位 100 分钟，skeptic 101 篇中位 110 分钟，提炼 100 篇中位 56 分钟，定目标 65 篇中位 73 分钟；直连、时间盒 150 分钟时整篇约 3–6 小时是按时间盒推算的，不是实测。评级分布（航空航天制导控制类期刊论文，诚实预期）：项目记录为 539 篇已评级、其中 220 篇共识 A 或 B；移植时按评级文件重数为两位评审都有效的 542 篇——A 23、B 181、C 295、D 43（A 或 B 约 38%），56 篇两位评审不一致；A 或 B 的篇数两个口径差 16 篇（220 对 204），未能对上。另有 54 篇被模型安全策略拦截记为未复现，15 篇是隐性拒绝（没有真正运行），4 篇被用户从 B 改判为 C。别的领域会不同",
+  "scales_with_zh": "每篇论文 5 个智能体会话起（目标 1、复现 1、评审 2、提炼 1），交付不齐时每阶段最多再追加数次；耗时主要由时间盒决定"
+ },
+ "needs": {"python_extras": ["pymupdf"], "network": true, "agent_access": "full"},
+ "resumable": true
+}

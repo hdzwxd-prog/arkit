@@ -1,0 +1,63 @@
+{
+ "id": "lit",
+ "title_zh": "文献库",
+ "title_en": "Literature library",
+ "does_zh": [
+  "按领域包 domain/journals.json 列出的期刊，从 OpenAlex（免费，不需要密钥）抓取指定年份的全部论文：标题、年份、期刊、DOI、被引数、摘要、作者、开放获取链接",
+  "按领域包的规则（OpenAlex 主题编号、标题关键词）给每篇标“是否本领域”，并写明是哪条规则判的",
+  "可选：让便宜档智能体盲判一个小样本，估计这条规则的误判率，分歧清单留给人看",
+  "可选：下载开放获取论文的 PDF（原链接 → OpenAlex 其他开放位置 → 落地页里的 PDF 链接 → arXiv 按标题 → Semantic Scholar 按 DOI），逐个核对前两页的标题词或 DOI，对不上的不收",
+  "下不到的列成 todo_manual.csv；用户把手工下载的 PDF 放进 library/pdf/inbox/ 后再跑一次即可认领",
+  "中断后再跑会接着做：每页应答和每个 PDF 都落盘"
+ ],
+ "cannot_zh": [
+  "不下载非开放获取的论文，不绕过出版社的访问限制",
+  "“是否本领域”是规则判定，不是人工判定：源系统自测约有一两成误判",
+  "被引数是 OpenAlex 的累计值，通常高于 Web of Science，不能直接与之比较",
+  "OpenAlex 的期刊收录偶有缺漏；不做作者消歧，不建引用网络",
+  "开放获取链接的实际下载成功率不高（源系统一次实测 38 篇下到 20 篇），其余要人工补"
+ ],
+ "inputs": [
+  {"name": "domain", "kind": "domain", "required": true, "desc_zh": "领域包：journals.json（每刊要有 openalex_source 或 issn；可选 kind=domain|general）、domain.md（关键词行）、可选 lit.json（主题编号、关键词、年份）"}
+ ],
+ "outputs": [
+  {"name": "library", "kind": "library", "path": "library", "desc_zh": "papers.jsonl（一行一篇）、topics.json（主题与篇数）、yearly.csv、summary.json，可选 audit.json 与 pdf/"}
+ ],
+ "params": [
+  {"name": "year_from", "type": "int", "default": 0, "desc_zh": "起始年份；0 = 取 domain/lit.json 的 years，没有则为结束年份往前 9 年"},
+  {"name": "year_to", "type": "int", "default": 0, "desc_zh": "结束年份；0 = 今年"},
+  {"name": "year_span", "type": "int", "default": 5, "desc_zh": "每次查询覆盖几年（超过单次查询 1 万条上限时自动对半再分）"},
+  {"name": "journals", "type": "list", "default": [], "desc_zh": "只抓这些期刊 id；空 = 全部"},
+  {"name": "keywords", "type": "list", "default": [], "desc_zh": "标题关键词，覆盖领域包里的；空 = 用领域包的"},
+  {"name": "abstracts", "type": "bool", "default": true, "desc_zh": "是否保存摘要（选题要用；关掉可减小文件）"},
+  {"name": "keep_all", "type": "bool", "default": false, "desc_zh": "papers.jsonl 是否也保留判为非本领域的论文"},
+  {"name": "refresh_years", "type": "list", "default": [], "desc_zh": "这些年份丢掉缓存重新抓（更新被引数、补新论文）"},
+  {"name": "audit_sample", "type": "int", "default": 0, "desc_zh": "抽多少篇让便宜档智能体盲判以估计误判率；0 = 不做"},
+  {"name": "pdf", "type": "str", "default": "none", "desc_zh": "none = 不下载；oa = 下载开放获取 PDF（需要 PyMuPDF 做核对）"},
+  {"name": "pdf_min_cites", "type": "int", "default": 0, "desc_zh": "只下载被引不少于此数的论文"},
+  {"name": "pdf_max", "type": "int", "default": 50, "desc_zh": "最多下载多少篇（按被引数从高到低）"},
+  {"name": "pdf_workers", "type": "int", "default": 4, "desc_zh": "下载并发数"},
+  {"name": "pdf_retry_failed", "type": "bool", "default": false, "desc_zh": "重跑时是否重试上次失败的"},
+  {"name": "rate_per_s", "type": "float", "default": 5, "desc_zh": "每秒最多几次 OpenAlex 请求"},
+  {"name": "offline", "type": "str", "default": "", "desc_zh": "离线：mock = 合成数据（mock 智能体时自动启用）；或一个录有应答的目录（相对项目根）"},
+  {"name": "record", "type": "str", "default": "", "desc_zh": "把联网应答录到这个目录（相对项目根），供以后离线重放；不含邮箱和密钥"}
+ ],
+ "preconditions_zh": [
+  "能访问 api.openalex.org（离线模式除外）",
+  "domain/journals.json 里每本期刊有 openalex_source 或 issn",
+  "建议在 arkit.toml [env] openalex_mailto 指明的环境变量里放一个联系邮箱（进 OpenAlex 的礼貌池，更快更稳）；不放也能跑",
+  "下载 PDF 时需要 PyMuPDF：pip install \"arkit[pdf]\""
+ ],
+ "gates": [],
+ "roles": [
+  {"role": "tagger", "tier": "cheap", "access": "write", "what_zh": "只在 audit_sample > 0 时出现：不联网，盲判一个样本里每篇论文是否属于本领域"}
+ ],
+ "cost": {
+  "tokens": null,
+  "hours": null,
+  "basis_zh": "建库本身不用智能体，没有 token 消耗；抽样核对（便宜档，一次调用）在源系统里是人工做的，没有 token 实测。规模参考（GNC 实测）：8 本期刊 2006–2025 年共 67160 篇、其中本领域 12293 篇，约需 350–450 次 OpenAlex 请求；耗时没有记录",
+  "scales_with_zh": "期刊数 × 年份数（请求数约为 总篇数 ÷ 200）；下载 PDF 时再加 每篇 1–15 次请求"
+ },
+ "needs": {"python_extras": ["pymupdf（仅 pdf=oa 时）"], "tools": [], "network": true, "agent_access": "write"},
+ "resumable": true
+}

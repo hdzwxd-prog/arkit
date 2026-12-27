@@ -1,0 +1,3 @@
+{{BASE}}
+
+You are the triage step of the finalize. Read contract, state.json, and every route's STATE.md + claims.json (skim work/ only to locate proof files). Produce: (1) problem_brief; (2) {{N_CLUSTERS}} proof-check clusters. Each cluster groups claims by theme ({{PROOF_THEMES}}). {{COVERAGE}} For each cluster write a full self-contained checker prompt: list route+claim ids, where the proof text lives (exact paths), what numeric counterexample search to run (adversarial instances, other routes' designs, random feasible points evaluated with the evaluator's own model code), and which 1-4 claims are load-bearing (those need a blind_packet). Files: check_<key>.md. Do not write files yourself.

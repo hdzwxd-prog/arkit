@@ -1,0 +1,30 @@
+% Plain article skeleton for {{JOURNAL_NAME}}: used when the project has no template of the journal. The layout is not the journal's.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figs/}}
+
+\title{Title Placeholder}
+\author{TODO(author): names and affiliations}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/intro}
+\input{sections/problem}
+\input{sections/method}
+\input{sections/results}
+\input{sections/conclusion}
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,27 @@
+===== PAGE 1 =====
+A toy note on spreading points in the unit square
+(written for the arkit example; fictional journal TOYJ; not a real publication)
+
+Abstract. We place n points in the closed unit square so that the smallest distance between two of
+them is as large as possible, and report that distance d(n) for n = 2, 3, 4, 5. The values follow
+from elementary arguments and can be recomputed by a short program.
+
+1. Problem. For a set P of n points in [0, 1] x [0, 1] let m(P) be the minimum over all pairs of
+the Euclidean distance. We look for d(n) = max over P of m(P).
+
+2. Results (Table 1).
+Table 1. Best known minimum distance.
+  n = 2   d = 1.4142   two opposite corners
+  n = 3   d = 1.0353   one corner and one point on each of the two far sides
+  n = 4   d = 1.0000   the four corners
+  n = 5   d = 0.7071   the four corners and the centre
+
+===== PAGE 2 =====
+3. Method. For n = 3 put one point at (0, 0) and the others at (1, t) and (t, 1); the three
+distances are equal when t = 2 - sqrt(3), which gives d(3) = sqrt(6) - sqrt(2). For n = 5 the
+centre is at distance sqrt(2)/2 from every corner. A numerical check starts from 200 random
+layouts per n, moves points by a decreasing random step and keeps a move when m(P) does not get
+smaller; the best value found agrees with Table 1 to four decimals.
+
+4. What a reproduction should show. The four values of Table 1 to four decimals, each from a
+program that takes n and returns the layout and its minimum distance.

@@ -1,0 +1,98 @@
+% els-pub.sty -- published-look two-column layout for Elsevier journals
+% on top of elsarticle [final,5p,twocolumn] (arkit).
+% Measured from 2021-2023 articles of two Elsevier journals: 595x794 bp page, columns 253 bp with a 16 bp gutter,
+% 8/10.6 pt body (Gulliver/Charis in print; XCharter here), flush-left displays,
+% journal-name header box, "article info | abstract" front block, 6.4 pt italic running heads.
+% Deliberately absent: volume/page citation, DOI, dates, publisher logo, "Contents lists
+% available at ScienceDirect" and the copyright line; the header says "Author preprint".
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{els-pub}[2026/12/18 arkit Elsevier published-look layout]
+\RequirePackage{geometry}
+\geometry{paperwidth=595bp,paperheight=794bp,left=38bp,textwidth=522bp,top=52bp,
+  textheight=716bp,headheight=8bp,headsep=8bp,footskip=16bp,columnsep=16bp}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{XCharter}
+\RequirePackage[protrusion=true,expansion=true]{microtype}
+\RequirePackage{fancyhdr}
+\RequirePackage{xcolor}
+\RequirePackage[font=scriptsize,labelfont=bf,labelsep=period,justification=justified,
+  singlelinecheck=true,skip=4pt]{caption}
+\RequirePackage{etoolbox}
+\makeatletter
+% ---- sizes ----
+\renewcommand\normalsize{\@setfontsize\normalsize{8}{10.6}%
+  \abovedisplayskip 6pt plus 2pt minus 2pt\belowdisplayskip\abovedisplayskip
+  \abovedisplayshortskip 4pt plus 1pt\belowdisplayshortskip 4pt plus 1pt}
+\renewcommand\small{\@setfontsize\small{7.2}{9.6}}
+\renewcommand\footnotesize{\@setfontsize\footnotesize{6.4}{8.5}}
+\renewcommand\scriptsize{\@setfontsize\scriptsize{6.4}{8.5}}
+\renewcommand\tiny{\@setfontsize\tiny{5}{6}}
+\renewcommand\large{\@setfontsize\large{10.6}{12.5}}
+\renewcommand\Large{\@setfontsize\Large{13.5}{17.2}}
+\renewcommand\LARGE{\@setfontsize\LARGE{13.9}{17}}
+\normalsize
+\setlength\parindent{12bp}
+\setlength\parskip{0pt}
+\setlength\mathindent{0pt}
+% ---- sections: "1. Introduction" bold, "1.1. Title" italic ----
+\renewcommand\section{\@startsection{section}{1}{\z@}{14\p@ \@plus 4\p@ \@minus 2\p@}{10\p@}{\normalsize\bfseries\boldmath\raggedright}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{10\p@ \@plus 3\p@ \@minus 2\p@}{8\p@}{\normalsize\itshape\raggedright}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}{8\p@ \@plus 2\p@}{6\p@}{\normalsize\itshape\raggedright}}
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{6\p@}{-0.5em}{\normalsize\itshape}}
+% ---- floats ----
+\captionsetup[table]{position=top,skip=3pt}
+\AtBeginDocument{\renewcommand\figurename{Fig.}}
+\AtBeginEnvironment{tabular}{\scriptsize}
+\setlength\textfloatsep{12pt plus 2pt minus 3pt}
+\setlength\dbltextfloatsep{12pt plus 2pt minus 3pt}
+\setlength\floatsep{10pt plus 2pt minus 2pt}
+% ---- running heads: italic 6.4 pt author line left, journal right; folio centred below ----
+\providecommand\pa@runauthor{Author et al.}
+\providecommand\pa@journalname{\@journal}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand\headrulewidth{0pt}
+\fancyhead[L]{\footnotesize\itshape\pa@runauthor}
+\fancyhead[R]{\footnotesize\itshape\pa@journalname\ (author preprint)}
+\fancyfoot[C]{\small\thepage}
+\def\ps@pprintTitle{\let\@oddhead\@empty\let\@evenhead\@empty
+  \def\@oddfoot{\hfil\small\thepage\hfil}\let\@evenfoot\@oddfoot}
+% ---- front matter ----
+\renewenvironment{highlights}{\global\setbox\@tempboxa\vbox\bgroup\begin{itemize}}{\end{itemize}\egroup}% not printed in the article
+\renewenvironment{abstract}{\global\setbox\absbox=\vbox\bgroup
+  \hsize=\dimexpr\textwidth-164bp\relax\small\parindent=0pt\ignorespaces}{\par\egroup}
+\def\keyword{\def\sep{\par}\def\MSC{\par\textit{MSC:}\ }\def\PACS{\par\textit{PACS:}\ }%
+  \global\setbox\keybox=\vbox\bgroup\hsize=150bp\footnotesize\raggedright\parindent=0pt
+  \textit{Keywords:}\par\vskip 1pt\ignorespaces}
+\def\endkeyword{\par\egroup}
+\newcommand\pa@spaced[1]{\fontsize{9}{11}\selectfont\addfontfeature@maybe{#1}}
+% front-block labels: spaced small caps by default; a journal whose pages use spaced capitals defines
+% \pa@capslabels in its template.json ("pub": {"preamble": ...})
+\newcommand\addfontfeature@maybe[1]{\ifdefined\pa@capslabels\textls[400]{\MakeUppercase{#1}}\else\textls[400]{\MakeLowercase{\scshape #1}}\fi}
+\definecolor{pahdrgray}{gray}{0.93}
+\newcommand\pa@headerbox{%
+  \noindent\hbox to\textwidth{\hfil\footnotesize Author preprint \textendash\ layout after \textit{\pa@journalname}\hfil}\par
+  \vskip 10pt\hrule height 0.6pt\vskip 2pt
+  \noindent{\parbox[c][58bp][c]{\textwidth}{\centering
+    {\LARGE\pa@journalname\par}}}\par
+  \vskip 2pt\hrule height 1.6pt\vskip 22pt}
+\long\def\MaketitleBox{%
+  \resetTitleCounters\def\baselinestretch{1}%
+  \pa@headerbox
+  \begin{flushleft}%
+    {\Large\@title\par}\vskip 8pt
+    {\large\elsauthors\par}\vskip 6pt
+    {\footnotesize\itshape\elsaddress\par}\vskip 12pt
+  \end{flushleft}%
+  \noindent\hbox to\textwidth{%
+    \vtop{\hsize=150bp\hrule height 0.4pt\vskip 5pt
+      \noindent{\pa@spaced{Article info}}\par\vskip 4pt\hrule height 0.4pt\vskip 8pt
+      \ifvoid\keybox\else\unvbox\keybox\fi}%
+    \hskip 14bp
+    \vtop{\hsize=\dimexpr\textwidth-164bp\relax\hrule height 0.4pt\vskip 5pt
+      \noindent{\pa@spaced{Abstract}}\par\vskip 4pt\hrule height 0.4pt\vskip 8pt
+      \ifvoid\absbox\else\unvbox\absbox\fi\par\vskip 6pt\hrule height 0.4pt}\hfil}%
+  \par\vskip 18pt}
+% author line: 10.6 pt upright, superscript affiliation labels
+\pretocmd{\thebibliography}{\footnotesize}{}{}
+\makeatother
+\endinput

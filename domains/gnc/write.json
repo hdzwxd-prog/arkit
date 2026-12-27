@@ -1,0 +1,32 @@
+{
+ "_doc": "Wording of the writing studio for this field (aerospace guidance, navigation and control): the texts the studio was developed with. `slots` replace the neutral defaults of arkit/caps/write/data/slots.json in the role files; `lint.leak_extra` adds expressions that must not appear in the paper; `since` is the first year of the papers to learn from.",
+ "since": 2013,
+ "slots": {
+  "REAL_QUANTITIES": "Physical results replace them: propellant, time, errors,\n   angles, constraint margins.",
+  "EVIDENCE_SECTION": "simulation section",
+  "EVIDENCE_WORD": "simulation",
+  "MODEL_NOUN": "dynamic model",
+  "SWEEP_SIZES": "a curve needs 15 to 25 points,\n  a study of dispersions 200 to 500 draws.",
+  "PHYSICAL": "physical",
+  "PHYSICALLY": "physically",
+  "STRONG_WORDS": "optimal, guaranteed, robust, real time",
+  "CHECK_EXAMPLE": "\"the left side exceeds the right side by at least 160 m2\"",
+  "SCHEMATIC_FIGURES": "Geometry figures (frames, vehicle, forces)",
+  "STORY_BASIS": "a physical problem and an idea",
+  "EXPECTED_PARTS": "geometry, complete problem statement, a proof or derivation step, a full nominal case, control histories",
+  "CONTRIBUTION_EXAMPLES": "a formulation, a derivation, a guidance law, a property",
+  "EVIDENCE_PLAN": "vehicle and parameters in a table; one nominal case shown completely (trajectory in its geometry, all states, controls,\nthe quantities the method is about); the comparison with an established method on that same case; then what varying the conditions does; then, if usual for this kind of paper,\ndispersions.",
+  "EQUAL_TERMS": "same model, constraints, margins, discretization, transfer time",
+  "THEORY_CHAIN": "frames, dynamics, the full optimization or control problem in one place",
+  "MEANS_FOR": "for the mission",
+  "CLAUSE_EXAMPLE": "\"the results hardly change between 5 and 50 days\"",
+  "SETTING_PLACES": "coordinate frames,\n   vehicle and geometry",
+  "FRONT_PARTS": "title, nomenclature, introduction, problem, method"
+ },
+ "lint": {
+  "leak_extra": [
+   "\\berror box\\b",
+   "\\bpenali[sz]ed (velocity|propellant)\\b"
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+% IEEE journal skeleton ({{JOURNAL_NAME}}).
+% Official class: IEEEtran (journal mode), bibliography style IEEEtran.bst.
+\ifdefined\pdfminorversion\pdfminorversion=7\fi % accept PDF 1.7 figures silently
+\documentclass[journal]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{flafter}% floats never precede their call-out ([!t] overrides \suppressfloats)
+\usepackage{booktabs,multirow,array}
+\usepackage{algorithm,algpseudocode}
+\usepackage{xcolor,url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figs/}}
+\AtBeginDocument{\typeout{PA-DIMS: textwidth=\the\textwidth; columnwidth=\the\columnwidth; textheight=\the\textheight}}
+% Cross-reference conventions (IEEE): Fig.~\ref{}, (\ref{}) for equations ("Equation (\ref{})" only at sentence start),
+% Table~\ref{} (Roman numerals), Section~\ref{}.
+
+\begin{document}
+\title{Title Placeholder}
+\author{First~A.~Author, Second~B.~Author%
+\thanks{TODO(author): manuscript dates, funding.}%
+\thanks{TODO(author): affiliations and e-mail addresses.}}
+\markboth{{{JOURNAL_NAME}}}%
+{Author \MakeLowercase{\textit{et al.}}: Short Title Placeholder}
+\maketitle
+\suppressfloats[t]% no floats above the abstract on page 1
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\begin{IEEEkeywords}
+TODO(writer): Keyword one, keyword two, keyword three.
+\end{IEEEkeywords}
+
+\input{sections/intro}
+\input{sections/problem}
+\input{sections/method}
+\input{sections/results}
+\input{sections/conclusion}
+% \appendices  % optional: \input{sections/appendix}
+
+\input{sections/ack}
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,56 @@
+# arkit 项目配置 (local configuration of this project). 这里不放任何密钥；需要的环境变量只写变量名。
+
+[project]
+name = "{{NAME}}"
+language = "{{LANGUAGE}}"      # 写给用户看的说明用什么语言 (language of notes written for the user)
+
+# ---- 智能体配置 (agent profiles): 表名就是配置名。model 留空 = 该账号的默认模型。
+# tier: strong = 最难的环节，standard = 一般环节，cheap = 批量杂活。某一档不写就退回 standard。
+
+[agents.claude]
+cli = "claude"
+bin = ""                   # 留空 = 自动查找
+max_parallel = 3
+[agents.claude.tiers]
+strong   = { model = "opus",   effort = "high" }
+standard = { model = "sonnet", effort = "medium" }
+cheap    = { model = "haiku",  effort = "low" }
+
+[agents.codex]
+cli = "codex"
+bin = ""
+max_parallel = 2
+[agents.codex.tiers]
+strong   = { model = "", effort = "high" }
+standard = { model = "", effort = "medium" }
+cheap    = { model = "", effort = "low" }
+
+[agents.agy]
+cli = "agy"
+bin = ""
+max_parallel = 2
+[agents.agy.tiers]
+strong   = { model = "", effort = "high" }
+standard = { model = "", effort = "medium" }
+cheap    = { model = "", effort = "low" }
+
+[agents.mock]              # 离线替身：不启动任何进程，只产出占位内容，用于演练流程
+cli = "mock"
+
+# ---- 哪个角色用哪个配置：键是 "<能力>.<角色>" 或 default
+[roles]
+default = "{{DEFAULT_AGENT}}"
+# "write.reviewer" = "codex"
+
+[access]
+max = "full"               # 工作智能体最高能拿到的权限：read | write | full（full = 改文件 + 执行命令 + 联网，不再询问）
+
+[compute]
+backend = "local"          # local | ssh
+workers = 0                # 0 = 核数 - 2
+
+[budget]
+tokens_max = 0             # 0 = 只按各计划自己的上限
+
+[env]                      # 可读取的环境变量“名字”（不是值）
+openalex_mailto = "ARKIT_MAILTO"

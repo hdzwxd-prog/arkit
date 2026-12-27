@@ -1,0 +1,37 @@
+% aiaa-fallback.sty -- used ONLY when new-aiaa.cls is absent.
+% Approximates the AIAA journal layout produced by new-aiaa.cls [journal]:
+% letter paper, 1 in margins, 10 pt Times, single column, centred bold Roman
+% section heads, "Fig." captions with period separator, bracketed numeric citations.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{aiaa-fallback}[2026/12/10 arkit AIAA journal fallback]
+\RequirePackage[letterpaper,margin=1in]{geometry}
+\RequirePackage{mathptmx}% Times text+math from psnfss (always present)
+\RequirePackage[explicit]{titlesec}
+\RequirePackage[labelsep=period,font=small,labelfont=bf]{caption}
+\RequirePackage{array,longtable}
+\renewcommand\thesection{\Roman{section}}
+\renewcommand\thesubsection{\Alph{subsection}}
+\renewcommand\thesubsubsection{\arabic{subsubsection}}
+% cross-references carry the parent number (Sec. IV.A, Sec. IV.A.1) as in AIAA journals
+\makeatletter
+\renewcommand\p@subsection{\thesection.}
+\renewcommand\p@subsubsection{\thesection.\thesubsection.}
+\makeatother
+\titleformat{\section}{\centering\large\bfseries}{\thesection.}{0.5em}{#1}
+\titleformat{name=\section,numberless}{\centering\large\bfseries}{}{0em}{#1}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection.}{0.5em}{#1}
+\titleformat{\subsubsection}{\normalsize\itshape}{\thesubsubsection.}{0.5em}{#1}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{3pt}
+\renewcommand\figurename{Fig.}
+\renewcommand\tablename{Table}
+\makeatletter
+\renewcommand\@maketitle{%
+  \newpage\null\vskip 1em
+  \begin{center}{\LARGE\bfseries \@title\par}\vskip 1.2em
+  {\large \lineskip .5em \begin{tabular}[t]{c}\@author\end{tabular}\par}\end{center}
+  \par\vskip 1em}
+\renewenvironment{abstract}{\par\noindent\bfseries\ignorespaces}{\par\vskip 1em}
+\makeatother
+\endinput

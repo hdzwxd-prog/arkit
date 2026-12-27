@@ -1,0 +1,45 @@
+{
+  "family": "article",
+  "publisher": "generic",
+  "class": "article",
+  "class_options": "11pt,a4paper",
+  "class_choice_reason": "Fallback for a journal whose family has no shipped template. It compiles on any TeX installation; the layout is not the journal's. Put the journal's class and a main.tex under <project>/domain/templates/<JOURNAL>/ to replace it.",
+  "bst": "unsrt",
+  "citation_style": "numeric, square brackets [1], numbered in order of first citation",
+  "figure_width_pt": {
+    "column": 451.6,
+    "text": 451.6,
+    "note": "single column, A4 with 1 in margins; typical figures 0.5-0.8\\textwidth"
+  },
+  "text_height_pt": 700.5,
+  "font": "Computer Modern 11 pt",
+  "sections": [
+    {"file": "sections/abstract.tex", "role": "abstract"},
+    {"file": "sections/intro.tex", "role": "introduction", "label": "sec:intro"},
+    {"file": "sections/problem.tex", "role": "problem formulation", "label": "sec:problem"},
+    {"file": "sections/method.tex", "role": "method", "label": "sec:method"},
+    {"file": "sections/results.tex", "role": "results", "label": "sec:results"},
+    {"file": "sections/conclusion.tex", "role": "conclusion", "label": "sec:conclusion"},
+    {"file": "sections/ack.tex", "role": "acknowledgments + AI-use statement"}
+  ],
+  "section_numbering": "1, 1.1, 1.1.1",
+  "front_matter": {"nomenclature": false, "highlights": false, "keywords": false},
+  "xref": {
+    "figure": "Fig.~\\ref{fig:x}",
+    "figure_plural": "Figs.~\\ref{fig:a} and \\ref{fig:b}",
+    "equation": "Eq.~(\\ref{eq:x})",
+    "equation_plural": "Eqs.~(\\ref{eq:a}) and (\\ref{eq:b})",
+    "table": "Table~\\ref{tab:x}",
+    "section": "Section~\\ref{sec:x}",
+    "sentence_start": "Figure / Equation / Table spelled out at sentence start",
+    "table_numbering": "arabic"
+  },
+  "ai_statement": {
+    "file": "sections/ack.tex",
+    "marker": "% TODO(author): confirm AI-use statement",
+    "heading": "Acknowledgments",
+    "position": "within Acknowledgments, before the references (check the journal's own policy)"
+  },
+  "main": "main.tex",
+  "dirs": {"figures": "figs/", "figure_sources": "figs/src/", "tables": "tables/", "bib": "refs.bib"}
+}

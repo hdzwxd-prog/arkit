@@ -1,0 +1,56 @@
+% Elsevier journal skeleton ({{JOURNAL_NAME}}).
+% Official class: elsarticle (Elsevier's generic submission class), numeric style elsarticle-num.bst.
+% Submission layout: preprint,12pt (single column).
+\ifdefined\pdfminorversion\pdfminorversion=7\fi % accept PDF 1.7 figures silently
+\documentclass[preprint,12pt]{elsarticle}
+\journal{{{JOURNAL_NAME}}}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{flafter}% floats never precede their call-out ([!t] overrides \suppressfloats)
+\usepackage{booktabs,multirow,array,longtable}
+\usepackage{algorithm,algpseudocode}
+\usepackage{xcolor,url}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}% hypertexnames=false: highlights page restarts page numbers
+\pdfstringdefDisableCommands{\def\corref#1{}\def\fnref#1{}\def\tnoteref#1{}}
+\graphicspath{{figs/}}
+\AtBeginDocument{\typeout{PA-DIMS: textwidth=\the\textwidth; columnwidth=\the\columnwidth; textheight=\the\textheight}}
+% Cross-reference conventions (Elsevier): Fig.~\ref{}, Eq.~(\ref{}), Table~\ref{} (Arabic), Section~\ref{}.
+
+\begin{document}
+\begin{frontmatter}
+\title{Title Placeholder}
+\author[a]{First A. Author\corref{cor1}}
+\ead{TODO(author)@example.org}
+\author[a]{Second B. Author}
+\cortext[cor1]{Corresponding author.}
+\affiliation[a]{organization={TODO(author): Organization},
+  city={City}, postcode={00000}, country={Country}}
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\begin{highlights}
+\input{sections/highlights}
+\end{highlights}
+
+\begin{keyword}
+TODO(writer): Keyword one \sep keyword two \sep keyword three
+\end{keyword}
+\end{frontmatter}
+
+% Optional nomenclature (common in this journal but not mandatory): \input{sections/nomenclature}
+
+\input{sections/intro}
+\input{sections/problem}
+\input{sections/method}
+\input{sections/results}
+\input{sections/conclusion}
+% \appendix  % optional: \input{sections/appendix}
+
+\input{sections/declarations}
+
+\bibliographystyle{elsarticle-num}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,4 @@
+{
+ "family": "elsevier",
+ "pub": {"preamble": "\\makeatletter\\def\\pa@capslabels{1}\\makeatother"}
+}

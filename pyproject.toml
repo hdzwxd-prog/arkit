@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arkit"
+description = "AutoResearch Kit: from a research question in a computable field to a checked result and a paper draft, by orchestrating headless agent CLIs"
+readme = "README.md"
+license = { text = "PolyForm-Noncommercial-1.0.0" }
+requires-python = ">=3.11"
+dynamic = ["version"]
+dependencies = []            # the core is standard library only (docs/SPEC.md section 1)
+
+# Extras are named after the capability that wants them; a tool that misses its package says which extra to install.
+[project.optional-dependencies]
+write = ["pymupdf>=1.23", "matplotlib>=3.7", "numpy>=1.24"]   # reading exemplar PDFs, figures
+lit = ["pymupdf>=1.23"]                                       # checking downloaded PDFs
+pdf = ["pymupdf>=1.23"]                                       # alias used in messages of capabilities
+sci = ["numpy>=1.24", "matplotlib>=3.7"]                      # alias used in messages of capabilities
+all = ["pymupdf>=1.23", "matplotlib>=3.7", "numpy>=1.24"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+arkit = "arkit.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "arkit.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = true
+
+# Capabilities carry prompts, role files, cards, templates and tool scripts next to their code: ship every file.
+[tool.setuptools.package-data]
+arkit = ["**/*"]
+
+[tool.setuptools.exclude-package-data]
+"*" = ["__pycache__/*", "*.pyc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

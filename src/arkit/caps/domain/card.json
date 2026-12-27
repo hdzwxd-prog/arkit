@@ -1,0 +1,59 @@
+{
+ "id": "domain",
+ "title_zh": "领域包构建",
+ "title_en": "Build the domain pack",
+ "does_zh": [
+  "入库：把你放在 domain/exemplars/<期刊id>/ 下的范文 PDF 逐篇转成带页码标记的全文（corpus/txt/）和 105 dpi 页面图（corpus/png/），生成 corpus/index.json；标题、年份由脚本先猜，再由便宜档智能体对照首页文字确认",
+  "测量：用脚本逐篇算 48 项文本特征（real_feats.json）、各刊每项特征的 10%–50%–90% 分位带（bands.json）、语料词表（vocab.json 与词频）、每刊篇幅/图表/公式/参考文献的经验区间（profiles/<期刊>/ranges.json）",
+  "画像：标准档智能体逐篇通读全文并看页面图，写一张去内容化的写法卡片；再按刊归纳出 profile.md（六个维度，每条结论带数字和代表论文）、句式库 lexicon/、禁用表达 blacklist.json、结构套路 patterns.json、图表样式索引",
+  "禁用表达逐条由脚本在真实语料里重新计数：在真实论文里常见的（默认超过 10% 的论文出现）自动剔除，正则写错的也剔除，并留下清单",
+  "中断后再跑会接着做：已转换的论文、已写的卡片、已完成的期刊都不重做；已有画像的期刊默认跳过"
+ ],
+ "cannot_zh": [
+  "不替你找论文、不下载论文：范文 PDF 由你自己合法获取后放进来",
+  "每刊少于 5 篇不做（默认）；5–15 篇只能给出粗略画像，分位带标注样本数，篇数少于 15 的特征写作检查时不采信；建议每刊 30–50 篇",
+  "扫描版 PDF（没有文字层）读不出文字，只会得到一张“读不了”的卡片；不做 OCR",
+  "图、表、公式和参考文献的条数是从抽取文字里数出来的估计值，版式特殊的论文会数错",
+  "画像只描述你给的这批范文：范文挑得偏（只有高被引、只有某几年），画像也偏；profile.md 开头会写明语料构成",
+  "不把论文原文写进画像：句式只留骨架（内容换成 [X]），原文片段不超过 15 个英文词"
+ ],
+ "inputs": [
+  {"name": "domain", "kind": "domain", "required": true, "desc_zh": "领域包目录：domain.md、journals.json、exemplars/<期刊id>/*.pdf（可选 exemplars/papers.json 提供题录）"}
+ ],
+ "outputs": [
+  {"name": "domain_built", "kind": "domain_built", "path": "domain", "desc_zh": "同一个领域包目录，多了 corpus/（index.json、txt/、png/、real_feats.json、bands.json、vocab.json、hardstats.json）和 profiles/<期刊>/（profile.md、blacklist.json、lexicon/、ranges.json 等）"}
+ ],
+ "params": [
+  {"name": "journals", "type": "list", "default": [], "desc_zh": "只处理这些期刊 id；空 = exemplars/ 下有 PDF 的全部期刊"},
+  {"name": "min_papers", "type": "int", "default": 5, "desc_zh": "每刊最少几篇才做（最低可用是 5 篇，建议 30–50 篇）"},
+  {"name": "png", "type": "bool", "default": true, "desc_zh": "是否生成页面图（画像和写作时的版式参照都要用，关掉只为省磁盘）"},
+  {"name": "dpi", "type": "int", "default": 105, "desc_zh": "页面图分辨率"},
+  {"name": "profile", "type": "bool", "default": true, "desc_zh": "是否做画像；false = 只入库和测量（此时没有画像的期刊通不过产物检查）"},
+  {"name": "reprofile", "type": "bool", "default": false, "desc_zh": "已有 profiles/<期刊>/profile.md 的期刊是否重做画像（会覆盖原有画像）"},
+  {"name": "cards_max", "type": "int", "default": 0, "desc_zh": "每刊最多给多少篇写卡片（按年份均匀取）；0 = 全部"},
+  {"name": "card_batch", "type": "int", "default": 6, "desc_zh": "一次智能体调用读几篇论文"},
+  {"name": "confirm_batch", "type": "int", "default": 25, "desc_zh": "一次确认多少篇的标题和年份"},
+  {"name": "max_parallel", "type": "int", "default": 4, "desc_zh": "同时进行的智能体调用数"},
+  {"name": "blacklist_max_share", "type": "float", "default": 0.1, "desc_zh": "禁用表达在真实论文中出现的篇数占比超过此值即剔除"},
+  {"name": "offline", "type": "str", "default": "", "desc_zh": "离线试跑：mock = 不读 PDF，用合成文字当语料（没有任何范文且智能体全是 mock 时自动启用，供安装自检）；结果只说明流程通，不是画像"}
+ ],
+ "preconditions_zh": [
+  "domain/domain.md 与 domain/journals.json 已填好，期刊 id 只含字母和数字",
+  "domain/exemplars/<期刊id>/ 下每刊至少 5 篇已发表论文的 PDF（建议 30–50 篇，带文字层，不要扫描版）",
+  "已安装 PyMuPDF 与 numpy：pip install \"arkit[pdf,sci]\"（或 pip install pymupdf numpy）",
+  "这些 PDF 受版权保护：领域包里的 exemplars/ 与 corpus/ 只留在本机，不要随项目分发"
+ ],
+ "gates": [],
+ "roles": [
+  {"role": "indexer", "tier": "cheap", "access": "write", "what_zh": "对照首页文字确认脚本猜出的标题、年份和期刊，一次约 25 篇"},
+  {"role": "profiler", "tier": "standard", "access": "full", "what_zh": "逐篇通读范文写卡片（一次约 6 篇），再按刊归纳出画像、句式库和禁用表达；只在 corpus/ 目录内工作，要运行计数脚本所以需要命令权限，按要求不联网"}
+ ],
+ "cost": {
+  "tokens": null,
+  "hours": null,
+  "basis_zh": "没有实测：源系统的画像是逐次人工发起的，没有记下 token 和耗时。规模参考（GNC 实测）：559 篇范文、7 本期刊，其中 4 本做了完整画像。用量主要在逐篇通读：每篇论文的全文约 1–2 万词，全部要读一遍",
+  "scales_with_zh": "论文篇数 × 每篇长度（卡片）；每刊再加一次归纳（读全部卡片）"
+ },
+ "needs": {"python_extras": ["pymupdf", "numpy"], "tools": [], "network": false, "agent_access": "full"},
+ "resumable": true
+}

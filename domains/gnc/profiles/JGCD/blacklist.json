@@ -1,0 +1,1298 @@
+[
+ {
+  "pattern": "\\bdelv(e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "use 'examine'/'analyze', or state the analysis directly",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bin the realm of\\b|\\brealm\\b",
+  "kind": "ai_tone",
+  "hint": "'in [field]' or drop",
+  "corpus_freq": {
+   "papers": 5,
+   "papers_share": 0.023,
+   "hits": 7,
+   "per_10k_words": 0.037,
+   "sample_paper_ids": [
+    "0145_2007_JGCD",
+    "0206_2008_JGCD",
+    "0244_2011_JGCD",
+    "0261_2009_JGCD",
+    "0474_2017_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bplays? an? (crucial|pivotal|vital|key|critical) role\\b",
+  "kind": "ai_tone",
+  "hint": "state the effect: '[X] determines/limits [Y]'",
+  "corpus_freq": {
+   "papers": 8,
+   "papers_share": 0.037,
+   "hits": 9,
+   "per_10k_words": 0.047,
+   "sample_paper_ids": [
+    "0106_2020_JGCD",
+    "0118_2014_JGCD",
+    "0134_2020_JGCD",
+    "0140_2007_JGCD",
+    "0312_2007_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bpav(e|es|ed|ing) the way\\b",
+  "kind": "ai_tone",
+  "hint": "'enables' / 'allows'",
+  "corpus_freq": {
+   "papers": 5,
+   "papers_share": 0.023,
+   "hits": 8,
+   "per_10k_words": 0.042,
+   "sample_paper_ids": [
+    "0136_2015_JGCD",
+    "0144_2012_JGCD",
+    "0173_2012_JGCD",
+    "0212_2007_JGCD",
+    "0474_2017_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\ba testament to\\b",
+  "kind": "ai_tone",
+  "hint": "drop; give the numerical evidence",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bseamless(ly)?\\b",
+  "kind": "ai_tone",
+  "hint": "'directly' / 'without modification'",
+  "corpus_freq": {
+   "papers": 7,
+   "papers_share": 0.032,
+   "hits": 11,
+   "per_10k_words": 0.058,
+   "sample_paper_ids": [
+    "0105_2016_JGCD",
+    "0110_2013_JGCD",
+    "0112_2008_JGCD",
+    "0142_2016_JGCD",
+    "0153_2016_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bleverag(e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "'use' / 'exploit'",
+  "corpus_freq": {
+   "papers": 8,
+   "papers_share": 0.037,
+   "hits": 26,
+   "per_10k_words": 0.136,
+   "sample_paper_ids": [
+    "0104_2009_JGCD",
+    "0111_2021_JGCD",
+    "0131_2010_JGCD",
+    "0134_2020_JGCD",
+    "0136_2015_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bcutting[- ]edge\\b|\\bgroundbreaking\\b|\\bgame[- ]chang(er|ing)\\b|\\bfirst[- ]of[- ]its[- ]kind\\b",
+  "kind": "ai_tone",
+  "hint": "drop; state the contribution plainly ('This paper proposes ...')",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0131_2015_JGCD",
+    "0226_2017_JGCD",
+    "0694_2006_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bholistic(ally)?\\b",
+  "kind": "ai_tone",
+  "hint": "'unified' / 'integrated'",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.005,
+   "hits": 1,
+   "per_10k_words": 0.005,
+   "sample_paper_ids": [
+    "0474_2017_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bintricate\\b|\\bintricac(y|ies)\\b",
+  "kind": "ai_tone",
+  "hint": "'complex' / 'coupled'",
+  "corpus_freq": {
+   "papers": 5,
+   "papers_share": 0.023,
+   "hits": 6,
+   "per_10k_words": 0.031,
+   "sample_paper_ids": [
+    "0106_2008_JGCD",
+    "0140_2007_JGCD",
+    "0144_2012_JGCD",
+    "0181_2008_JGCD",
+    "0297_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(research|technological|evolving) landscape\\b|\\btapestry\\b",
+  "kind": "ai_tone",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bunderscor(e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "'shows' / 'indicates'",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.01,
+   "sample_paper_ids": [
+    "0153_2016_JGCD",
+    "0206_2006_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bshowcas(e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "'demonstrates' / 'shows'",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.005,
+   "hits": 1,
+   "per_10k_words": 0.005,
+   "sample_paper_ids": [
+    "0131_2015_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bharness(es|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "'use' / 'exploit'",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.01,
+   "sample_paper_ids": [
+    "0101_2015_JGCD",
+    "0117_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bempower(s|ed|ing)?\\b|\\bunlock(s|ed|ing)?\\b|\\bbolster(s|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "'enables' / 'improves'",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bpivotal\\b",
+  "kind": "ai_tone",
+  "hint": "'important' with the reason, or drop",
+  "corpus_freq": {
+   "papers": 4,
+   "papers_share": 0.018,
+   "hits": 9,
+   "per_10k_words": 0.047,
+   "sample_paper_ids": [
+    "0142_2019_JGCD",
+    "0230_2006_JGCD",
+    "0474_2017_JGCD",
+    "0571_2009_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bmeticulous(ly)?\\b|\\bcommendable\\b",
+  "kind": "ai_tone",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bin today'?s\\b|\\bever[- ](evolving|changing|growing)\\b",
+  "kind": "ai_tone",
+  "hint": "start from the technical context with citations",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bembark(s|ed|ing)? on\\b",
+  "kind": "ai_tone",
+  "hint": "'begin' / drop",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.01,
+   "sample_paper_ids": [
+    "0197_2012_JGCD",
+    "0226_2017_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bfoster(s|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "'promote' / 'enable'",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.005,
+   "hits": 1,
+   "per_10k_words": 0.005,
+   "sample_paper_ids": [
+    "0110_2012_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bmultifaceted\\b|\\bnuanced\\b",
+  "kind": "ai_tone",
+  "hint": "name the specific aspects",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.005,
+   "hits": 1,
+   "per_10k_words": 0.005,
+   "sample_paper_ids": [
+    "0474_2017_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bstreamlin(e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "'simplify'",
+  "corpus_freq": {
+   "papers": 7,
+   "papers_share": 0.032,
+   "hits": 9,
+   "per_10k_words": 0.047,
+   "sample_paper_ids": [
+    "0104_2009_JGCD",
+    "0105_2016_JGCD",
+    "0117_2006_JGCD",
+    "0180_2010_JGCD",
+    "0206_2010_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bsynerg(y|ies|istic|istically)\\b",
+  "kind": "ai_tone",
+  "hint": "'combination' / 'coupling'",
+  "corpus_freq": {
+   "papers": 4,
+   "papers_share": 0.018,
+   "hits": 5,
+   "per_10k_words": 0.026,
+   "sample_paper_ids": [
+    "0134_2013_JGCD",
+    "0136_2015_JGCD",
+    "0152_2007_JGCD",
+    "0197_2012_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bboasts?\\b|\\bexcels?\\b",
+  "kind": "ai_tone",
+  "hint": "'performs better than [baseline] in [metric]'",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bkey (insight|takeaway)s?\\b",
+  "kind": "ai_tone",
+  "hint": "'The main observation is that ...'",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.005,
+   "hits": 1,
+   "per_10k_words": 0.005,
+   "sample_paper_ids": [
+    "0134_2020_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bnavigat(e|ing) the complexit",
+  "kind": "ai_tone",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bit'?s important to note\\b|\\bit is crucial to\\b",
+  "kind": "ai_tone",
+  "hint": "'Note that' / 'It should be noted that' (JGCD-native)",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0178_2008_JGCD",
+    "0337_2016_JGCD",
+    "0569"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bNotably,",
+  "kind": "ai_tone",
+  "hint": "'Note that' or merge into the previous sentence",
+  "corpus_freq": {
+   "papers": 7,
+   "papers_share": 0.032,
+   "hits": 8,
+   "per_10k_words": 0.042,
+   "sample_paper_ids": [
+    "0112_2009_JGCD",
+    "0115_2008_JGCD",
+    "0132_2022_JGCD",
+    "0137_2007_JGCD",
+    "0138_2013_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bImportantly,|\\bCrucially,",
+  "kind": "ai_tone",
+  "hint": "drop the sentence adverb; state why it matters",
+  "corpus_freq": {
+   "papers": 10,
+   "papers_share": 0.046,
+   "hits": 15,
+   "per_10k_words": 0.079,
+   "sample_paper_ids": [
+    "0102_2017_JGCD",
+    "0106_2007_JGCD",
+    "0115_2008_JGCD_2",
+    "0118_2014_JGCD",
+    "0142_2016_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bIn this regard,",
+  "kind": "ai_tone",
+  "hint": "'Accordingly,' / 'Therefore,' or drop",
+  "corpus_freq": {
+   "papers": 5,
+   "papers_share": 0.023,
+   "hits": 5,
+   "per_10k_words": 0.026,
+   "sample_paper_ids": [
+    "0167_2014_JGCD",
+    "0181_2008_JGCD",
+    "0239_2016_JGCD",
+    "0297_2008_JGCD",
+    "0571_2009_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bthis highlights\\b|\\bhighlight(s|ed|ing)? the (importance|effectiveness|potential|need)\\b",
+  "kind": "ai_tone",
+  "hint": "'This shows that ...' with the concrete finding",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0116_2012_JGCD",
+    "0131_2016_JGCD",
+    "0153_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": ", (highlighting|underscoring|showcasing) (the|that|its)\\b",
+  "kind": "ai_tone",
+  "hint": "split the sentence; avoid trailing participle commentary",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.01,
+   "sample_paper_ids": [
+    "0205_2017_JGCD",
+    "0382_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bthereby ensuring\\b",
+  "kind": "ai_tone",
+  "hint": "'so that' + the guaranteed property",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0134_2020_JGCD",
+    "0167_2014_JGCD",
+    "0219_2011_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(novel|unified|robust|comprehensive|holistic) framework\\b",
+  "kind": "ai_tone",
+  "hint": "'method' / 'approach' / 'formulation'",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0116_2012_JGCD",
+    "0118_2014_JGCD",
+    "0153_2016_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bboost(s|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 6,
+   "papers_share": 0.027,
+   "hits": 12,
+   "per_10k_words": 0.063,
+   "sample_paper_ids": [
+    "0107_2008_JGCD_2",
+    "0109_2006_JGCD",
+    "0122_2015_JGCD",
+    "0142_2019_JGCD",
+    "0242_2009_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bpromising (results|performance|approach)\\b",
+  "kind": "ai_tone",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 6,
+   "papers_share": 0.027,
+   "hits": 6,
+   "per_10k_words": 0.031,
+   "sample_paper_ids": [
+    "0118_2014_JGCD",
+    "0134_2020_JGCD",
+    "0136_2015_JGCD",
+    "0137_2007_JGCD",
+    "0140_2019_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bexhibits? (superior|excellent|remarkable)\\b|\\b(outstanding|remarkable|impressive) (performance|results|accuracy|robustness)\\b",
+  "kind": "ai_tone",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.01,
+   "sample_paper_ids": [
+    "0143_2018_JGCD",
+    "0206_2010_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bcomprehensive (analysis|study|simulations?|evaluation|comparison)\\b",
+  "kind": "ai_tone",
+  "hint": "'detailed' or just 'analysis'; say what was varied",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 4,
+   "per_10k_words": 0.021,
+   "sample_paper_ids": [
+    "0111_2010_JGCD_2",
+    "0150_2006_JGCD",
+    "0226_2017_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bsignificantly (enhance|improve|boost|outperform)(s|d|ed)?\\b",
+  "kind": "ai_tone",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 9,
+   "papers_share": 0.041,
+   "hits": 15,
+   "per_10k_words": 0.079,
+   "sample_paper_ids": [
+    "0101_2011_JGCD",
+    "0110_2012_JGCD",
+    "0132_2022_JGCD",
+    "0136_2015_JGCD",
+    "0140_2019_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(robust and efficient|efficient and robust)\\b",
+  "kind": "ai_tone",
+  "hint": "name the specific property and the evidence",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.01,
+   "sample_paper_ids": [
+    "0150_2018_JGCD",
+    "0175_2017_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bunprecedented\\b",
+  "kind": "ai_tone",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 4,
+   "per_10k_words": 0.021,
+   "sample_paper_ids": [
+    "0136_2015_JGCD",
+    "0212_2007_JGCD",
+    "0226_2017_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bvaluable insights?\\b|\\bshed(s|ding)? (new )?light on\\b",
+  "kind": "ai_tone",
+  "hint": "state the specific finding",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0138_2013_JGCD",
+    "0178_2009_JGCD",
+    "0474_2017_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bstands? out\\b",
+  "kind": "ai_tone",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.01,
+   "sample_paper_ids": [
+    "0105_2009_JGCD",
+    "0297_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bplethora\\b|\\ba myriad of\\b|\\bmyriad\\b",
+  "kind": "ai_tone",
+  "hint": "'many' / 'a number of'",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.005,
+   "hits": 1,
+   "per_10k_words": 0.005,
+   "sample_paper_ids": [
+    "0453_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bendeavou?r(s)?\\b",
+  "kind": "ai_tone",
+  "hint": "'effort' / 'work'",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0327_2013_JGCD",
+    "0337_2016_JGCD",
+    "0389_2014_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\ba limitation of (this|the present|the proposed|our)\\b|\\blimitations? of (this|the present|our) (work|study|paper|approach)\\b",
+  "kind": "limitation",
+  "hint": "move to limitations_internal.md",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0113_2017_JGCD",
+    "0141_2008_JGCD",
+    "0211_2010_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(a|one) (major|main|key|notable|potential) (limitation|drawback|shortcoming|weakness) of (this|the proposed|our|the present)\\b",
+  "kind": "limitation",
+  "hint": "move to limitations_internal.md",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bwe acknowledge that\\b|\\bshould be interpreted with caution\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bmay not (generalize|be generalizable|hold in general)\\b",
+  "kind": "limitation",
+  "hint": "state the validity domain as an assumption in the problem formulation",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bfurther (validation|verification|testing|experiments?|investigation|research|study|studies) (is|are|will be) (needed|required|necessary|warranted)\\b",
+  "kind": "limitation",
+  "hint": "drop; at most one neutral 'Future work will consider [X].' in Conclusions",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.01,
+   "sample_paper_ids": [
+    "0111_2010_JGCD_2",
+    "0163_2011_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bremains? to be (validated|verified|tested|confirmed)\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.005,
+   "hits": 1,
+   "per_10k_words": 0.005,
+   "sample_paper_ids": [
+    "0135_2011_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(has|have) not (yet )?been (validated|verified|tested) (on|in|with|through) (real|hardware|flight|experiment)",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bonly (been )?(validated|verified|tested|demonstrated) (in|through|via|by) (numerical )?simulations?\\b",
+  "kind": "limitation",
+  "hint": "drop; describe what was simulated instead",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(should|must) be (validated|verified|tested) (experimentally|in flight|on hardware|with real)\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(the|our|these) results (are|may be) limited\\b|\\bthreats? to validity\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bwhile (promising|encouraging), (these|the) results\\b|\\b(preliminary|initial) results (suggest|indicate|show)\\b",
+  "kind": "limitation",
+  "hint": "report the result plainly",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.005,
+   "hits": 1,
+   "per_10k_words": 0.005,
+   "sample_paper_ids": [
+    "0105_2009_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bcaveats?\\b|\\bdisclaimers?\\b",
+  "kind": "limitation",
+  "hint": "state assumptions in the problem formulation instead",
+  "corpus_freq": {
+   "papers": 4,
+   "papers_share": 0.018,
+   "hits": 4,
+   "per_10k_words": 0.021,
+   "sample_paper_ids": [
+    "0151_2012_JGCD",
+    "0160_2011_JGCD",
+    "0180_2010_JGCD",
+    "0195_2006_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bin future work, we (will|plan to|intend to) (address|investigate|validate|verify)\\b",
+  "kind": "limitation",
+  "hint": "'Future work will consider [X].' (single sentence)",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\\\(sub)?section\\*?\\{\\s*(Limitations?|Threats to Validity)|\\b(Limitations and Future Work|Threats to Validity)\\b",
+  "kind": "limitation",
+  "hint": "no Limitations section in JGCD (0/219 papers)",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(may|could|might) potentially\\b",
+  "kind": "hedge",
+  "hint": "'may' or 'can'",
+  "corpus_freq": {
+   "papers": 4,
+   "papers_share": 0.018,
+   "hits": 4,
+   "per_10k_words": 0.021,
+   "sample_paper_ids": [
+    "0104_2009_JGCD",
+    "0117_2008_JGCD",
+    "0136_2015_JGCD",
+    "0429_2014_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(may|might|could) (possibly|perhaps)\\b",
+  "kind": "hedge",
+  "hint": "'may'",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0150_2006_JGCD",
+    "0169_2014_JGCD",
+    "0220_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bto some (extent|degree)\\b|\\bto a certain (extent|degree)\\b",
+  "kind": "hedge",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 4,
+   "papers_share": 0.018,
+   "hits": 4,
+   "per_10k_words": 0.021,
+   "sample_paper_ids": [
+    "0113_2022_JGCD",
+    "0117_2008_JGCD",
+    "0205_2017_JGCD",
+    "0261_2009_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\barguably\\b|\\bpresumably\\b",
+  "kind": "hedge",
+  "hint": "drop, or give the argument",
+  "corpus_freq": {
+   "papers": 6,
+   "papers_share": 0.027,
+   "hits": 6,
+   "per_10k_words": 0.031,
+   "sample_paper_ids": [
+    "0111_2010_JGCD",
+    "0112_2009_JGCD",
+    "0117_2006_JGCD",
+    "0211_2009_JGCD",
+    "0297_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(appears?|seems?) to (suggest|indicate|imply)\\b",
+  "kind": "hedge",
+  "hint": "'indicates' / 'suggests'",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0105_2016_JGCD",
+    "0167_2014_JGCD",
+    "0206_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bit is possible that\\b",
+  "kind": "hedge",
+  "hint": "'[X] may [Y]' or show it",
+  "corpus_freq": {
+   "papers": 7,
+   "papers_share": 0.032,
+   "hits": 7,
+   "per_10k_words": 0.037,
+   "sample_paper_ids": [
+    "0126_2008_JGCD",
+    "0142_2016_JGCD",
+    "0150_2006_JGCD",
+    "0167_2012_JGCD",
+    "0206_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bmay or may not\\b",
+  "kind": "hedge",
+  "hint": "state the condition under which it holds",
+  "corpus_freq": {
+   "papers": 4,
+   "papers_share": 0.018,
+   "hits": 4,
+   "per_10k_words": 0.021,
+   "sample_paper_ids": [
+    "0152_2007_JGCD",
+    "0312_2007_JGCD",
+    "0416_2014_JGCD",
+    "1239_2006_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bin some (sense|way|ways)\\b",
+  "kind": "hedge",
+  "hint": "say in which sense",
+  "corpus_freq": {
+   "papers": 8,
+   "papers_share": 0.037,
+   "hits": 9,
+   "per_10k_words": 0.047,
+   "sample_paper_ids": [
+    "0107_2008_JGCD",
+    "0109_2009_JGCD",
+    "0112_2009_JGCD_2",
+    "0115_2011_JGCD",
+    "0126_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(we|the authors) (believe|hope|feel) that\\b",
+  "kind": "hedge",
+  "hint": "'It is expected that' / state the evidence",
+  "corpus_freq": {
+   "papers": 9,
+   "papers_share": 0.041,
+   "hits": 9,
+   "per_10k_words": 0.047,
+   "sample_paper_ids": [
+    "0101_2017_JGCD",
+    "0109_2006_JGCD",
+    "0115_2008_JGCD",
+    "0118_2014_JGCD",
+    "0137_2007_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bnot (necessarily|always) (guarantee|ensure)\\b",
+  "kind": "hedge",
+  "hint": "state the condition explicitly",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.01,
+   "sample_paper_ids": [
+    "0103_2009_JGCD",
+    "0181_2008_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(this|the present) (manuscript|article)\\b|\\bthis letter\\b",
+  "kind": "non_journal",
+  "hint": "'this paper' (Full Paper) / 'this Note' (Engineering Note)",
+  "corpus_freq": {
+   "papers": 5,
+   "papers_share": 0.023,
+   "hits": 6,
+   "per_10k_words": 0.031,
+   "sample_paper_ids": [
+    "0106_2013_JGCD",
+    "0110_2016_JGCD_2",
+    "0145_2007_JGCD",
+    "0382_2008_JGCD",
+    "0405"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(Section|section) \\d",
+  "kind": "non_journal",
+  "hint": "AIAA style: 'Sec. III' (Roman numerals)",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 41,
+   "per_10k_words": 0.215,
+   "sample_paper_ids": [
+    "0101_2017_JGCD",
+    "0151_2021_JGCD",
+    "0153_2012_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(Fig|Figs)\\.\\s?\\d+\\s?\\([a-d]\\)",
+  "kind": "non_journal",
+  "hint": "AIAA style: 'Fig. 3a' (86 papers use this form)",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.005,
+   "hits": 7,
+   "per_10k_words": 0.037,
+   "sample_paper_ids": [
+    "0134_2020_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bw\\.r\\.t\\.|\\bs\\.t\\.\\s|\\bi\\.i\\.d\\.",
+  "kind": "non_journal",
+  "hint": "write out ('with respect to', 'subject to')",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 6,
+   "per_10k_words": 0.031,
+   "sample_paper_ids": [
+    "0104_2009_JGCD",
+    "0108_2010_JGCD",
+    "0314_2006_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(don't|doesn't|can't|won't|isn't|aren't|it's|we're|let's)\\b",
+  "kind": "non_journal",
+  "hint": "no contractions",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bSOTA\\b|\\bdataset\\b",
+  "kind": "non_journal",
+  "hint": "'existing methods [Refs]' / 'data set' only if data are used",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.014,
+   "hits": 3,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0106_2020_JGCD",
+    "0151_2021_JGCD",
+    "0405"
+   ]
+  }
+ },
+ {
+  "pattern": "\\ba lot of\\b|\\blots of\\b",
+  "kind": "non_journal",
+  "hint": "'many' / 'a large number of'",
+  "corpus_freq": {
+   "papers": 9,
+   "papers_share": 0.041,
+   "hits": 11,
+   "per_10k_words": 0.058,
+   "sample_paper_ids": [
+    "0115_2018_JGCD",
+    "0147_2008_JGCD",
+    "0153_2016_JGCD",
+    "0160_2011_JGCD",
+    "0160_2017_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bmore and more\\b",
+  "kind": "non_journal",
+  "hint": "'increasingly'",
+  "corpus_freq": {
+   "papers": 6,
+   "papers_share": 0.027,
+   "hits": 6,
+   "per_10k_words": 0.031,
+   "sample_paper_ids": [
+    "0120_2016_JGCD",
+    "0126_2008_JGCD",
+    "0190_2008_JGCD",
+    "0199_2017_JGCD",
+    "0212_2007_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bwith the (rapid )?development of\\b",
+  "kind": "non_journal",
+  "hint": "open with the technical need and citations",
+  "corpus_freq": {
+   "papers": 7,
+   "papers_share": 0.032,
+   "hits": 8,
+   "per_10k_words": 0.042,
+   "sample_paper_ids": [
+    "0117_2006_JGCD",
+    "0120_2016_JGCD",
+    "0140_2019_JGCD",
+    "0142_2019_JGCD",
+    "0195_2006_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bmore and more attention\\b|\\bincreasing attention\\b|\\bwidespread attention\\b",
+  "kind": "non_journal",
+  "hint": "'has received considerable attention [Refs]' (JGCD form) or cite directly",
+  "corpus_freq": {
+   "papers": 6,
+   "papers_share": 0.027,
+   "hits": 6,
+   "per_10k_words": 0.031,
+   "sample_paper_ids": [
+    "0131_2008_JGCD",
+    "0139_2012_JGCD",
+    "0140_2019_JGCD",
+    "0156_2012_JGCD",
+    "0180_2010_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bwhat's more\\b",
+  "kind": "non_journal",
+  "hint": "'Moreover,' / 'In addition,'",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(validity|correctness|superiority) of the proposed\\b",
+  "kind": "non_journal",
+  "hint": "'performance of the proposed [law]' (JGCD-native, 39 papers)",
+  "corpus_freq": {
+   "papers": 10,
+   "papers_share": 0.046,
+   "hits": 10,
+   "per_10k_words": 0.052,
+   "sample_paper_ids": [
+    "0110_2013_JGCD",
+    "0111_2021_JGCD",
+    "0114_2021_JGCD",
+    "0142_2019_JGCD",
+    "0143_2018_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bthe (simulation )?results (are|were) satisfactory\\b",
+  "kind": "non_journal",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bfeasibility and (effectiveness|validity)\\b|\\b(effectiveness|validity) and (feasibility|superiority)\\b",
+  "kind": "non_journal",
+  "hint": "'effectiveness of the proposed [law]' once, with evidence",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.01,
+   "sample_paper_ids": [
+    "0133_2018_JGCD",
+    "0148_2013_JGCD"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bkeywords?:|\\bindex terms\\b|\\bhighlights:",
+  "kind": "non_journal",
+  "hint": "JGCD has no Keywords/Highlights block",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bthe simulation results (show|demonstrate|verify) (that )?the (effectiveness|validity|correctness)\\b",
+  "kind": "non_journal",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ }
+]

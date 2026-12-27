@@ -1,0 +1,87 @@
+{
+  "family": "ieee",
+  "publisher": "IEEE",
+  "class": "IEEEtran",
+  "class_options": "journal",
+  "bst": "IEEEtran",
+  "citation_style": "numeric, square brackets [1], [2]-[4] via cite package, order of first citation",
+  "figure_width_pt": {
+    "column": 252.0,
+    "text": 516.0,
+    "note": "two-column; single-column figures 3.5 in (252 pt) with width=\\columnwidth; figure* at \\textwidth"
+  },
+  "text_height_pt": 696.0,
+  "font": "Times 10 pt",
+  "sections": [
+    {
+      "file": "sections/abstract.tex",
+      "role": "abstract"
+    },
+    {
+      "file": "sections/intro.tex",
+      "role": "introduction",
+      "label": "sec:intro"
+    },
+    {
+      "file": "sections/problem.tex",
+      "role": "problem formulation",
+      "label": "sec:problem"
+    },
+    {
+      "file": "sections/method.tex",
+      "role": "method",
+      "label": "sec:method"
+    },
+    {
+      "file": "sections/results.tex",
+      "role": "results",
+      "label": "sec:results"
+    },
+    {
+      "file": "sections/conclusion.tex",
+      "role": "conclusion",
+      "label": "sec:conclusion"
+    },
+    {
+      "file": "sections/ack.tex",
+      "role": "acknowledgment + AI-use disclosure"
+    }
+  ],
+  "section_numbering": "I., II. (Roman); subsections A., B.",
+  "front_matter": {
+    "nomenclature": "optional (rare)",
+    "highlights": false,
+    "keywords": true,
+    "keywords_command": "\\begin{IEEEkeywords} ... \\end{IEEEkeywords} (Index Terms)"
+  },
+  "xref": {
+    "figure": "Fig.~\\ref{fig:x}",
+    "figure_plural": "Figs.~\\ref{fig:a} and \\ref{fig:b}",
+    "equation": "(\\ref{eq:x})",
+    "equation_sentence_start": "Equation (\\ref{eq:x})",
+    "table": "Table~\\ref{tab:x}",
+    "section": "Section~\\ref{sec:x}",
+    "table_numbering": "roman (TABLE I), caption above table"
+  },
+  "ai_statement": {
+    "file": "sections/ack.tex",
+    "marker": "% TODO(author): confirm AI-use statement",
+    "heading": "Acknowledgment",
+    "position": "in the Acknowledgment section (IEEE policy: AI-generated content must be disclosed in the acknowledgments), before the references"
+  },
+  "main": "main.tex",
+  "dirs": {
+    "figures": "figs/",
+    "figure_sources": "figs/src/",
+    "tables": "tables/",
+    "bib": "refs.bib"
+  },
+  "pub": {
+    "adapter": "ieee",
+    "sty": "ieee-pub.sty",
+    "column_width_bp": 239.0,
+    "dropcap": false,
+    "nomenclature": false,
+    "keep_suppressfloats": true
+  }
+}

@@ -1,0 +1,42 @@
+% Generic journal skeleton ({{JOURNAL_NAME}}): plain article class, numeric citations.
+% Used when the journal's family has no shipped template; see docs/latex.md for adding the journal's own class.
+\ifdefined\pdfminorversion\pdfminorversion=7\fi % accept PDF 1.7 figures silently
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{flafter}% floats never precede their call-out ([!t] overrides \suppressfloats)
+\usepackage{booktabs,multirow,array,longtable}
+\usepackage{algorithm,algpseudocode}
+\usepackage{xcolor,url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figs/}}
+\AtBeginDocument{\typeout{PA-DIMS: textwidth=\the\textwidth; columnwidth=\the\columnwidth; textheight=\the\textheight}}
+% Cross-reference conventions: Fig.~\ref{}, Eq.~(\ref{}), Table~\ref{}, Section~\ref{}.
+
+\title{Title Placeholder}
+\author{First A. Author\thanks{TODO(author): affiliation and e-mail address.}
+  \and Second B. Author\thanks{TODO(author): affiliation and e-mail address.}}
+\date{}
+
+\begin{document}
+\maketitle
+\suppressfloats[t]% keep floats below the title block on page 1
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/intro}
+\input{sections/problem}
+\input{sections/method}
+\input{sections/results}
+\input{sections/conclusion}
+% \appendix  % optional: \input{sections/appendix}
+
+\input{sections/ack}
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+
+\end{document}

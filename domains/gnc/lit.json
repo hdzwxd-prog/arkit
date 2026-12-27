@@ -1,0 +1,6 @@
+{
+ "years": [2006, 2025],
+ "core_topics": ["T11082", "T12158", "T11701", "T13855", "T11325", "T10655"],
+ "broad_topics": ["T10040", "T10791", "T10249", "T10586", "T11236", "T10046", "T10876", "T12794", "T11081", "T12772", "T11615"],
+ "keywords": ["aircraft", "spacecraft", "satellite", "UAV", "quadrotor", "rotorcraft", "launch vehicle", "reentry", "orbit", "orbital", "attitude", "guidance", "navigation", "flight", "aerospace"]
+}

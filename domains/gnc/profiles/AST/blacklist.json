@@ -1,0 +1,1001 @@
+[
+ {
+  "pattern": "\\bdelv(e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "use \"investigate/study/analyze\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\btapestry\\b",
+  "kind": "ai_tone",
+  "hint": "delete metaphor",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bintricac(y|ies)\\b|\\bintricate\\b",
+  "kind": "ai_tone",
+  "hint": "use \"complex\" or name the coupling explicitly",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bpivotal\\b",
+  "kind": "ai_tone",
+  "hint": "use \"important\"/\"key\", or state the role concretely",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 1,
+   "per_10k_words": 0.018,
+   "sample_paper_ids": [
+    "0103_2016_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bparamount\\b",
+  "kind": "ai_tone",
+  "hint": "use \"important\"/\"essential\"",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 1,
+   "per_10k_words": 0.018,
+   "sample_paper_ids": [
+    "0113_2015_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bseamless(ly)?\\b",
+  "kind": "ai_tone",
+  "hint": "delete or say \"without switching transients\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bleverag(e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "use \"use/employ/exploit\" (AST: \"employ\", \"utilize\" are common)",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bharness(es|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "use \"use/employ\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bunlock(s|ed|ing)?\\b|\\bunleash",
+  "kind": "ai_tone",
+  "hint": "delete metaphor",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bground-?breaking\\b|\\bgame-?chang|\\brevolutioni[sz]",
+  "kind": "ai_tone",
+  "hint": "delete; AST claims novelty via \"novel\"/\"new\" + concrete property",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bcutting-edge\\b",
+  "kind": "ai_tone",
+  "hint": "use \"recent\" or cite specific works",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\blandscape\\b",
+  "kind": "ai_tone",
+  "hint": "use \"field\"/\"literature\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\brealm\\b",
+  "kind": "ai_tone",
+  "hint": "use \"field\"/\"area\"",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 1,
+   "per_10k_words": 0.018,
+   "sample_paper_ids": [
+    "0108_2018_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bunderscor(e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "use \"show/indicate\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bshowcas(e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "use \"show/demonstrate/illustrate\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bholistic\\b",
+  "kind": "ai_tone",
+  "hint": "use \"overall/integrated\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bpav(e|es|ed|ing) the way\\b",
+  "kind": "ai_tone",
+  "hint": "state the concrete follow-up instead",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bshed(s|ding)? (new )?light\\b",
+  "kind": "ai_tone",
+  "hint": "use \"clarify/reveal\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bplays? an? (crucial|pivotal|vital) role\\b",
+  "kind": "ai_tone",
+  "hint": "AST uses \"plays an important role\" sparingly; prefer stating the effect",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bmeticulous(ly)?\\b",
+  "kind": "ai_tone",
+  "hint": "delete",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bnuanc(e|es|ed)\\b",
+  "kind": "ai_tone",
+  "hint": "delete or be specific",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bin the realm of\\b",
+  "kind": "ai_tone",
+  "hint": "use \"in\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\ba myriad of\\b|\\bplethora\\b",
+  "kind": "ai_tone",
+  "hint": "use \"many\"/\"a number of\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bnavigat(e|es|ing) the (complex|challeng)",
+  "kind": "ai_tone",
+  "hint": "delete metaphor (navigation is a technical term in GNC)",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bin today's\\b|\\bin the modern era\\b|\\bin an era of\\b",
+  "kind": "ai_tone",
+  "hint": "AST opens with \"In recent years\"/\"Recently\"/\"Over the past decades\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bempower(s|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "use \"enable\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bfoster(s|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "use \"promote/improve\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\belevat(e|es|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "use \"improve/increase\"",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 1,
+   "per_10k_words": 0.018,
+   "sample_paper_ids": [
+    "0102_2015_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bcommendabl[ey]\\b|\\binvaluable\\b",
+  "kind": "ai_tone",
+  "hint": "delete evaluative adjective",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bdiv(e|es|ing) (deep )?into\\b|\\bdeep dive\\b",
+  "kind": "ai_tone",
+  "hint": "use \"investigate/analyze in detail\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bembark(s|ed|ing)?\\b|\\bjourney\\b",
+  "kind": "ai_tone",
+  "hint": "delete metaphor",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\btestament to\\b",
+  "kind": "ai_tone",
+  "hint": "use \"shows/demonstrates\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bendeavou?r",
+  "kind": "ai_tone",
+  "hint": "use \"effort/attempt\"",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.037,
+   "hits": 3,
+   "per_10k_words": 0.053,
+   "sample_paper_ids": [
+    "0140_2015_AST",
+    "0159_2019_AST",
+    "0161_2021_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bkey (insight|takeaway)s?\\b",
+  "kind": "ai_tone",
+  "hint": "use \"main result\"/\"it is observed that\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bit is important to note that\\b",
+  "kind": "ai_tone",
+  "hint": "AST frames: \"It should be noted that\" / \"Note that\" / \"It is worth noting that\"",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.025,
+   "hits": 2,
+   "per_10k_words": 0.036,
+   "sample_paper_ids": [
+    "0144_2019_AST",
+    "0208_2015_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bstate-of-the-art\\b",
+  "kind": "non_journal",
+  "hint": "AST rarely uses it; say \"existing methods [refs]\" or name them",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.025,
+   "hits": 4,
+   "per_10k_words": 0.071,
+   "sample_paper_ids": [
+    "0144_2019_AST",
+    "0163_2021_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bstrik(e|es|ing) a balance\\b",
+  "kind": "ai_tone",
+  "hint": "use \"trade-off between [X] and [Y]\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\brobust and efficient\\b|\\bsimple yet (effective|powerful)\\b",
+  "kind": "ai_tone",
+  "hint": "state concrete properties (finite-time, chattering-free, etc.)",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bever-(evolving|changing|growing)\\b",
+  "kind": "ai_tone",
+  "hint": "delete",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 2,
+   "per_10k_words": 0.036,
+   "sample_paper_ids": [
+    "0123_2022_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bnot just\\b",
+  "kind": "ai_tone",
+  "hint": "AST uses \"not only ... but also\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bthis (paper|work|study) (aims to )?(bridges?|fills?) (this|the) gap\\b",
+  "kind": "ai_tone",
+  "hint": "AST: \"Motivated by the above discussion, ...\" / \"To solve this problem, ...\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(comprehensive|thorough) (evaluation|analysis|study|experiments?)\\b",
+  "kind": "ai_tone",
+  "hint": "AST: \"Simulation results ... demonstrate the effectiveness\"; drop the adjective",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.025,
+   "hits": 2,
+   "per_10k_words": 0.036,
+   "sample_paper_ids": [
+    "0112_2018_AST",
+    "0161_2021_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bextensive (numerical )?(simulations?|experiments?)\\b",
+  "kind": "ai_tone",
+  "hint": "say how many cases/runs (e.g. \"three simulation cases\", \"500 Monte Carlo runs\")",
+  "corpus_freq": {
+   "papers": 4,
+   "papers_share": 0.049,
+   "hits": 4,
+   "per_10k_words": 0.071,
+   "sample_paper_ids": [
+    "0108_2021_AST",
+    "0121_2020_AST",
+    "0136_2015_AST",
+    "0161_2021_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bseamless\\b|\\bat scale\\b|\\bend-to-end\\b",
+  "kind": "non_journal",
+  "hint": "delete or define concretely",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bunprecedented\\b",
+  "kind": "ai_tone",
+  "hint": "delete",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "—",
+  "kind": "ai_tone",
+  "hint": "em-dash parenthesis is absent in AST body text; use commas or parentheses",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.037,
+   "hits": 4,
+   "per_10k_words": 0.071,
+   "sample_paper_ids": [
+    "0117_2021_AST",
+    "0144_2017_AST",
+    "0300_2017_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bIn summary, (this|the) (paper|work)\\b|\\bOverall, (this|the) (paper|work|proposed)\\b",
+  "kind": "ai_tone",
+  "hint": "AST conclusion opens \"In this paper, ...\" / \"This paper has investigated ...\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bto sum up\\b",
+  "kind": "non_journal",
+  "hint": "use \"In this paper, ...\" at the start of the conclusion",
+  "corpus_freq": {
+   "papers": 4,
+   "papers_share": 0.049,
+   "hits": 8,
+   "per_10k_words": 0.142,
+   "sample_paper_ids": [
+    "0108_2021_AST",
+    "0116_2018_AST",
+    "0138_2020_AST",
+    "0161_2021_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bwe believe\\b|\\bwe argue\\b|\\bwe feel\\b",
+  "kind": "non_journal",
+  "hint": "AST states results impersonally: \"It can be concluded that ...\"",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 1,
+   "per_10k_words": 0.018,
+   "sample_paper_ids": [
+    "0120_2018_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bsuperb\\b|\\bastonishing\\b|\\bstunning\\b|\\bimpressive(ly)?\\b",
+  "kind": "non_journal",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.037,
+   "hits": 3,
+   "per_10k_words": 0.053,
+   "sample_paper_ids": [
+    "0113_2022_AST",
+    "0140_2015_AST",
+    "0243_2006_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(a|one|the main|the major|several|some) limitations? of (this|the present|the proposed|our)\\b",
+  "kind": "limitation",
+  "hint": "do not disclose limitations in the paper; keep in limitations_internal.md",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 1,
+   "per_10k_words": 0.018,
+   "sample_paper_ids": [
+    "0140_2015_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\blimitations? (of|in) (this|the present|our) (work|study|paper|approach)\\b",
+  "kind": "limitation",
+  "hint": "remove; keep in limitations_internal.md",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 1,
+   "per_10k_words": 0.018,
+   "sample_paper_ids": [
+    "0136_2015_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(this|the present|our) (work|study|paper|approach|method) (has|have) (some |several )?limitations\\b",
+  "kind": "limitation",
+  "hint": "remove",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bLimitations?\\s*(and|&)?\\s*(future work)?\\s*$|^\\s*\\d?\\.?\\s*Limitations\\b",
+  "kind": "limitation",
+  "hint": "no Limitations section in AST",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(drawback|shortcoming|weakness)e?s? of (the|our) (proposed|present)\\b",
+  "kind": "limitation",
+  "hint": "present trade-offs as design remarks (\"the parameters should be selected as a trade-off between ...\")",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(beyond|outside) the scope of (this|the present)\\b",
+  "kind": "limitation",
+  "hint": "delete",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(need|needs|remain|remains|has yet) to be (further )?(validated|verified|confirmed|tested)\\b",
+  "kind": "limitation",
+  "hint": "do not state that results still need validation; AST conclusions end with a neutral future-work sentence",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 1,
+   "per_10k_words": 0.018,
+   "sample_paper_ids": [
+    "0137_2016_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bfurther (experimental )?(validation|verification) (is|are|will be) (needed|required)\\b",
+  "kind": "limitation",
+  "hint": "delete",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(results|findings) (should|must) be interpreted with caution\\b",
+  "kind": "limitation",
+  "hint": "delete",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bwe (do not|cannot) claim\\b|\\bnot intended to\\b|\\bwe make no claim\\b",
+  "kind": "limitation",
+  "hint": "delete disclaimer",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(cannot|does not|do not) guarantee\\b",
+  "kind": "limitation",
+  "hint": "restate positively the guaranteed property and its conditions",
+  "corpus_freq": {
+   "papers": 4,
+   "papers_share": 0.049,
+   "hits": 4,
+   "per_10k_words": 0.071,
+   "sample_paper_ids": [
+    "0101_2013_AST",
+    "0110_2017_AST",
+    "0122_2017_AST",
+    "0135_2012_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bonly (tested|validated|evaluated|verified) (in|on|with|by) simulation",
+  "kind": "limitation",
+  "hint": "say \"Simulation results ... demonstrate ...\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bmay not (generali[sz]e|hold|be applicable)\\b",
+  "kind": "limitation",
+  "hint": "state applicability conditions as assumptions instead",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.025,
+   "hits": 2,
+   "per_10k_words": 0.036,
+   "sample_paper_ids": [
+    "0113_2018_AST",
+    "0154_2016_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bin real(-| )world (applications|scenarios|deployment)\\b",
+  "kind": "limitation",
+  "hint": "AST: \"in practical applications\" / \"in practice\"",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(preliminary|initial) (results|study|investigation)\\b",
+  "kind": "limitation",
+  "hint": "do not undersell; describe results directly",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.037,
+   "hits": 4,
+   "per_10k_words": 0.071,
+   "sample_paper_ids": [
+    "0144_2020_AST",
+    "0161_2021_AST",
+    "0206_2017_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bsim-to-real\\b|\\breality gap\\b",
+  "kind": "limitation",
+  "hint": "not used in AST corpus",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(may|might|could) potentially\\b",
+  "kind": "hedge",
+  "hint": "single modal: \"can\"/\"may\"",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.025,
+   "hits": 2,
+   "per_10k_words": 0.036,
+   "sample_paper_ids": [
+    "0120_2018_AST",
+    "0269_2010_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bpotentially\\b",
+  "kind": "hedge",
+  "hint": "delete or use \"can\"",
+  "corpus_freq": {
+   "papers": 4,
+   "papers_share": 0.049,
+   "hits": 4,
+   "per_10k_words": 0.071,
+   "sample_paper_ids": [
+    "0120_2018_AST",
+    "0123_2022_AST",
+    "0144_2019_AST",
+    "0269_2010_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bit (seems|appears) (that|to)\\b",
+  "kind": "hedge",
+  "hint": "AST: \"It can be seen that\" / \"It is observed that\"",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.025,
+   "hits": 3,
+   "per_10k_words": 0.053,
+   "sample_paper_ids": [
+    "0181_2009_AST",
+    "0210_2017_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bsomewhat\\b|\\barguably\\b|\\bpresumably\\b|\\bperhaps\\b",
+  "kind": "hedge",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.037,
+   "hits": 4,
+   "per_10k_words": 0.071,
+   "sample_paper_ids": [
+    "0121_2020_AST",
+    "0141_2017_AST",
+    "0269_2010_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(might|may) (possibly|perhaps)\\b",
+  "kind": "hedge",
+  "hint": "single modal",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\bit is (possible|plausible|conceivable) that\\b",
+  "kind": "hedge",
+  "hint": "state the result or the condition",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  }
+ },
+ {
+  "pattern": "\\b(appears|seems) to (be|have)\\b",
+  "kind": "hedge",
+  "hint": "AST: direct statement \"is\"/\"has\" or \"It can be seen that\"",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.037,
+   "hits": 3,
+   "per_10k_words": 0.053,
+   "sample_paper_ids": [
+    "0111_2008_AST",
+    "0138_2020_AST",
+    "0210_2017_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bsuggests? that (the proposed|our)\\b",
+  "kind": "hedge",
+  "hint": "AST: \"demonstrates/verifies the effectiveness of the proposed ...\"",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 1,
+   "per_10k_words": 0.018,
+   "sample_paper_ids": [
+    "0150_2022_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\bin principle\\b",
+  "kind": "hedge",
+  "hint": "delete or state condition",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.025,
+   "hits": 3,
+   "per_10k_words": 0.053,
+   "sample_paper_ids": [
+    "0243_2006_AST",
+    "0269_2010_AST"
+   ]
+  }
+ },
+ {
+  "pattern": "\\b(roughly|loosely) speaking\\b",
+  "kind": "hedge",
+  "hint": "delete",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.012,
+   "hits": 1,
+   "per_10k_words": 0.018,
+   "sample_paper_ids": [
+    "0189_2014_AST"
+   ]
+  }
+ }
+]

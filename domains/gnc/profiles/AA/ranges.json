@@ -1,0 +1,52 @@
+{
+ "pages": [
+  9.0,
+  16.0
+ ],
+ "n_refs": [
+  16.2,
+  42.2
+ ],
+ "n_figs": [
+  4.8,
+  22.4
+ ],
+ "n_tables": [
+  0.0,
+  7.4
+ ],
+ "words_abstract": [
+  128.4,
+  293.4
+ ],
+ "recent5_ref_share": [
+  0.218,
+  0.76
+ ],
+ "_basis": "p10-p90 of the source project's per-paper counts (not distributed) over 29 AA research papers (card type=Full Paper; pages exclude 2 preprint layouts 0032_2022_AA, 0046_2021_AA); *_all = all 47 papers",
+ "pages_all": [
+  8.6,
+  19.4
+ ],
+ "n_refs_all": [
+  12.0,
+  59.0
+ ],
+ "n_figs_all": [
+  5.0,
+  23.4
+ ],
+ "n_tables_all": [
+  0.0,
+  7.0
+ ],
+ "words_abstract_all": [
+  122.0,
+  297.4
+ ],
+ "recent5_ref_share_all": [
+  0.204,
+  0.817
+ ],
+ "n": 47
+}

@@ -1,0 +1,1158 @@
+[
+ {
+  "pattern": "\\bdelv(?:e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "investigate / examine / analyze",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0150_2014_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bseamless(?:ly)?\\b",
+  "kind": "ai_tone",
+  "hint": "drop, or state the concrete property (e.g., without re-initialization)",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bpav(?:e|es|ed|ing) the way\\b",
+  "kind": "ai_tone",
+  "hint": "enables / provides a basis for",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bin the realm of\\b",
+  "kind": "ai_tone",
+  "hint": "in",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0124_2024_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\b(?:landscape|tapestry)\\b",
+  "kind": "ai_tone",
+  "hint": "field / literature",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bunderscor(?:e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "shows / indicates",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0114_2008_TAES",
+    "0305_2013_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bshowcas(?:e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "shows / demonstrates",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bpivotal\\b",
+  "kind": "ai_tone",
+  "hint": "important / key",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.028,
+   "hits": 3,
+   "per_10k_words": 0.049,
+   "sample_paper_ids": [
+    "0122_2020_TAES",
+    "0124_2024_TAES",
+    "0183_2022_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bintricate\\b",
+  "kind": "ai_tone",
+  "hint": "complex / coupled",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bholistic\\b",
+  "kind": "ai_tone",
+  "hint": "unified / integrated",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bharness(?:es|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "use / exploit",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bunprecedented\\b",
+  "kind": "ai_tone",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bgroundbreaking|cutting-edge|game-?changer|revolutioni[sz]\\w*\\b",
+  "kind": "ai_tone",
+  "hint": "remove; state concrete improvement",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bmultifaceted\\b",
+  "kind": "ai_tone",
+  "hint": "drop or specify the aspects",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\b(?:a )?myriad of\\b|\\bplethora of\\b",
+  "kind": "ai_tone",
+  "hint": "many / numerous / a number of",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0104_2019_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bfoster(?:s|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "promote / facilitate",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 5,
+   "per_10k_words": 0.081,
+   "sample_paper_ids": [
+    "0248_2008_TAES",
+    "0102_2017_TAES_2"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bempower(?:s|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "enable / allow",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\belevat(?:e|es|ed|ing) (?:the|its|our)\\b",
+  "kind": "ai_tone",
+  "hint": "improve / increase",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0114_2008_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bnavigat(?:e|es|ing) (?:the )?(?:complexit|challeng)\\w*",
+  "kind": "ai_tone",
+  "hint": "address / handle",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bboast(?:s|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "has / achieves",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bnotably,",
+  "kind": "ai_tone",
+  "hint": "In particular, / drop",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.028,
+   "hits": 3,
+   "per_10k_words": 0.049,
+   "sample_paper_ids": [
+    "0112_2023_TAES",
+    "0119_2022_TAES",
+    "0128_2023_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bimportantly,",
+  "kind": "ai_tone",
+  "hint": "drop or 'In particular,'",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0122_2020_TAES",
+    "0122_2021_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bkey takeaway|\\btakeaways?\\b",
+  "kind": "ai_tone",
+  "hint": "result / finding",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0104_2019_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\brobust and efficient\\b|\\befficient and robust\\b",
+  "kind": "ai_tone",
+  "hint": "state which metric shows robustness/efficiency",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0274_2016_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bholds (?:great|significant) (?:promise|potential)\\b",
+  "kind": "ai_tone",
+  "hint": "is applicable to",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bstreamlin(?:e|es|ed|ing)\\b",
+  "kind": "ai_tone",
+  "hint": "simplify",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bmeticulous(?:ly)?\\b",
+  "kind": "ai_tone",
+  "hint": "careful / detailed",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bembark\\w*\\b",
+  "kind": "ai_tone",
+  "hint": "begin / start",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bever-(?:evolving|growing|increasing)\\b",
+  "kind": "ai_tone",
+  "hint": "increasing",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bin today's\\b|\\bin the modern era\\b|\\bin recent years, there has been\\b",
+  "kind": "ai_tone",
+  "hint": "start with the technical problem",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bnuanced\\b",
+  "kind": "ai_tone",
+  "hint": "detailed / subtle",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bsynerg\\w*\\b",
+  "kind": "ai_tone",
+  "hint": "combination / coupling",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bparadigm shift\\b",
+  "kind": "ai_tone",
+  "hint": "remove",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bstands? as\\b|\\bserves? as a testament\\b|\\btestament to\\b",
+  "kind": "ai_tone",
+  "hint": "is / shows",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bthis (?:paper|article|study|work) (?:has|have) (?:several|some|certain) limitations\\b|\\blimitations? of (?:this|the present|our) (?:work|study|paper|article|approach)\\b",
+  "kind": "limitation",
+  "hint": "do not list limitations in the paper; move to limitations_internal.md",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bfurther (?:validation|verification|experiments?|investigation|testing) (?:is|are|will be) (?:needed|required|necessary)\\b",
+  "kind": "limitation",
+  "hint": "drop; if needed, phrase as future extension in one clause",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0116_2007_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bhas not (?:yet )?been (?:validated|verified|tested) (?:experimentally|in (?:flight|hardware|practice))\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\b(?:should|must) be (?:interpreted|taken) with caution\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bwe (?:acknowledge|admit|concede) that\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bthe results? (?:may|might) not generali[sz]e\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bonly (?:a )?(?:preliminary|initial) (?:step|attempt|study)\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bdisclaimer\\b|\\bno guarantee\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0151_2017_TAES",
+    "0160_2018_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bmay potentially\\b|\\bcould potentially\\b|\\bmight potentially\\b",
+  "kind": "hedge",
+  "hint": "may / can",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0116_2007_TAES",
+    "0210_2015_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bcould possibly\\b|\\bmay possibly\\b|\\bmight possibly\\b",
+  "kind": "hedge",
+  "hint": "may",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.028,
+   "hits": 3,
+   "per_10k_words": 0.049,
+   "sample_paper_ids": [
+    "0106_2017_TAES",
+    "0126_2020_TAES",
+    "0233_2009_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bto some extent\\b|\\bto a certain extent\\b",
+  "kind": "hedge",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 3,
+   "per_10k_words": 0.049,
+   "sample_paper_ids": [
+    "0108_2013_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bseems? to (?:suggest|indicate)\\b|\\bappears? to suggest\\b",
+  "kind": "hedge",
+  "hint": "indicates / shows",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bit (?:is|seems) (?:possible|plausible) that\\b",
+  "kind": "hedge",
+  "hint": "state the mechanism directly",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0125_2025_TAES",
+    "0129_2016_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\barguably\\b",
+  "kind": "hedge",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bencouraging\\b",
+  "kind": "hedge",
+  "hint": "satisfactory / good",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bas (?:depicted|illustrated|shown) in figure\\b",
+  "kind": "non_journal",
+  "hint": "as shown in Fig. [N]",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 4,
+   "per_10k_words": 0.065,
+   "sample_paper_ids": [
+    "0104_2019_TAES",
+    "0151_2017_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bkey (?:insight|idea|challenge)s?\\b",
+  "kind": "ai_tone",
+  "hint": "rephrase",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 3,
+   "per_10k_words": 0.049,
+   "sample_paper_ids": [
+    "0129_2022_TAES",
+    "0166_2021_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bvital\\b",
+  "kind": "ai_tone",
+  "hint": "important",
+  "corpus_freq": {
+   "papers": 3,
+   "papers_share": 0.028,
+   "hits": 3,
+   "per_10k_words": 0.049,
+   "sample_paper_ids": [
+    "0103_2018_TAES",
+    "0120_2018_TAES",
+    "0169_2016_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\binterestingly,",
+  "kind": "ai_tone",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0115_2012_TAES",
+    "0129_2016_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bsurprisingly,",
+  "kind": "ai_tone",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0114_2008_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\brealm\\b",
+  "kind": "ai_tone",
+  "hint": "field / area",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0124_2024_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bendeavou?r\\w*\\b",
+  "kind": "ai_tone",
+  "hint": "effort / attempt",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0124_2024_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bcommendable|laudable|impressive\\w*\\b",
+  "kind": "ai_tone",
+  "hint": "remove",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\b(?:don't|doesn't|can't|won't|isn't|aren't|it's|we're|that's|didn't)\\b",
+  "kind": "non_journal",
+  "hint": "no contractions: do not / cannot / it is",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bin a nutshell\\b",
+  "kind": "non_journal",
+  "hint": "In summary",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bvery unique\\b|\\bmost unique\\b",
+  "kind": "non_journal",
+  "hint": "unique",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bgame-?changing\\b",
+  "kind": "ai_tone",
+  "hint": "remove",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bat the end of the day\\b",
+  "kind": "non_journal",
+  "hint": "ultimately / finally",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bthis (?:paper|article|work) (?:is|has) (?:limited|restricted) to\\b",
+  "kind": "limitation",
+  "hint": "state scope in problem formulation as an assumption instead",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0151_2009_TAES",
+    "0229_2009_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\ba (?:major |main |key )?limitation (?:of|is)\\b",
+  "kind": "limitation",
+  "hint": "move to limitations_internal.md",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0127_2021_TAES",
+    "0218_2012_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bone limitation\\b|\\bthe main drawback of the proposed\\b",
+  "kind": "limitation",
+  "hint": "move to limitations_internal.md",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\b(?:is|are) left (?:for|to) future (?:work|research|study)\\b",
+  "kind": "limitation",
+  "hint": "one future-work sentence at most",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bshould be (?:further )?(?:investigated|validated|verified) in (?:future|real)\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bwe (?:note|stress|emphasize) that (?:these|our) results (?:are|were) (?:only|limited)\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bnot (?:been )?(?:tested|validated|verified) (?:on|with|in) (?:real|actual|hardware|flight)\\b",
+  "kind": "limitation",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bin the future, (?:it|this|the proposed)\\b",
+  "kind": "limitation",
+  "hint": "Future work will [extend X to Y].",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bmay (?:not )?be (?:suitable|applicable) for all\\b",
+  "kind": "hedge",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bpresumably\\b",
+  "kind": "hedge",
+  "hint": "drop",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bcomprehensive (?:analysis|study|review|framework|evaluation)\\b",
+  "kind": "ai_tone",
+  "hint": "detailed analysis / extensive simulations",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0169_2017_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\b(?:robust|novel|innovative) framework\\b",
+  "kind": "ai_tone",
+  "hint": "name the method (guidance law / observer / filter)",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0120_2018_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bcutting edge\\b|\\bstate of the art\\b",
+  "kind": "ai_tone",
+  "hint": "existing / recent",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0104_2019_TAES",
+    "0137_2017_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bit is (?:crucial|vital|imperative) to\\b",
+  "kind": "ai_tone",
+  "hint": "it is necessary to",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 2,
+   "per_10k_words": 0.033,
+   "sample_paper_ids": [
+    "0169_2017_TAES",
+    "0207_2021_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bin order to (?:effectively|efficiently|seamlessly)\\b",
+  "kind": "ai_tone",
+  "hint": "to",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0103_2018_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bboth (?:theoretically|theoretical) and (?:practically|practical)\\b",
+  "kind": "ai_tone",
+  "hint": "check",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ },
+ {
+  "pattern": "\\bsignificant(?:ly)? (?:enhance|boost|elevate)\\w*\\b",
+  "kind": "ai_tone",
+  "hint": "delete the word, or say in plain words what the figure or table shows; add a number only where the reader needs it",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0157_2017_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bboost(?:s|ed|ing)?\\b",
+  "kind": "ai_tone",
+  "hint": "improve / increase",
+  "corpus_freq": {
+   "papers": 2,
+   "papers_share": 0.019,
+   "hits": 6,
+   "per_10k_words": 0.098,
+   "sample_paper_ids": [
+    "0186_2015_TAES",
+    "0113_2016_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bwide range of applications\\b|\\bbroad range of applications\\b",
+  "kind": "ai_tone",
+  "hint": "check",
+  "corpus_freq": {
+   "papers": 1,
+   "papers_share": 0.009,
+   "hits": 1,
+   "per_10k_words": 0.016,
+   "sample_paper_ids": [
+    "0128_2011_TAES"
+   ]
+  },
+  "note": "rare in TAES corpus (≤3/107 papers)"
+ },
+ {
+  "pattern": "\\bas an? (?:AI|language model)\\b",
+  "kind": "ai_tone",
+  "hint": "remove",
+  "corpus_freq": {
+   "papers": 0,
+   "papers_share": 0.0,
+   "hits": 0,
+   "per_10k_words": 0.0,
+   "sample_paper_ids": []
+  },
+  "note": "absent from TAES corpus (0/107 papers)"
+ }
+]

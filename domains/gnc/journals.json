@@ -1,0 +1,10 @@
+[
+ {"id": "JGCD", "name": "Journal of Guidance, Control, and Dynamics", "family": "aiaa", "issn": "0731-5090", "openalex_source": "S25157213", "kind": "domain"},
+ {"id": "TAES", "name": "IEEE Transactions on Aerospace and Electronic Systems", "family": "ieee", "issn": "0018-9251", "openalex_source": "S193624734", "kind": "domain"},
+ {"id": "AST", "name": "Aerospace Science and Technology", "family": "elsevier", "issn": "1270-9638", "openalex_source": "S61564791", "kind": "domain"},
+ {"id": "AA", "name": "Acta Astronautica", "family": "elsevier", "issn": "0094-5765", "openalex_source": "S179591353", "kind": "domain"},
+ {"id": "AIAAJ", "name": "AIAA Journal", "family": "aiaa", "issn": "0001-1452", "openalex_source": "S53336109", "kind": "domain"},
+ {"id": "AUT", "name": "Automatica", "family": "elsevier", "issn": "0005-1098", "openalex_source": "S51360982", "kind": "general"},
+ {"id": "TAC", "name": "IEEE Transactions on Automatic Control", "family": "ieee", "issn": "0018-9286", "openalex_source": "S184954342", "kind": "general"},
+ {"id": "TCST", "name": "IEEE Transactions on Control Systems Technology", "family": "ieee", "issn": "1063-6536", "openalex_source": "S133363738", "kind": "general"}
+]

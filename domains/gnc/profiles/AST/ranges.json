@@ -1,0 +1,46 @@
+{
+ "pages": [
+  8.0,
+  16.0
+ ],
+ "n_refs": [
+  22.0,
+  48.0
+ ],
+ "n_figs": [
+  6.0,
+  18.0
+ ],
+ "n_tables": [
+  0.0,
+  4.0
+ ],
+ "words_abstract": [
+  105.0,
+  222.0
+ ],
+ "recent5_ref_share": [
+  0.267,
+  0.8
+ ],
+ "_note": "p10-p90 of 81 AST papers (highly cited, 2006-2022) from the source project's per-paper counts (not distributed)",
+ "_extra": {
+  "words_body": [
+   3312.0,
+   6720.0
+  ],
+  "n_eqs": [
+   20.0,
+   68.0
+  ],
+  "n_sections": [
+   5.0,
+   6.0
+  ],
+  "n_paragraphs": [
+   21.0,
+   51.0
+  ]
+ },
+ "n": 81
+}

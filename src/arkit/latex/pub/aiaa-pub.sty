@@ -1,0 +1,95 @@
+% aiaa-pub.sty -- published-look two-column layout for AIAA journals (arkit).
+% Geometry and type measured from a 2022 AIAA journal article (page 585x783 bp, two 240 bp
+% columns with a 23 bp gutter, 9/10.2 pt Times body, 8 pt bold abstract and captions).
+% Used with \documentclass[twocolumn]{article}; replaces aiaa-fallback.sty.
+% No journal volume, issue, DOI, dates or logos are printed: this is an author preprint.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{aiaa-pub}[2026/12/18 arkit AIAA published-look layout]
+\RequirePackage[paperwidth=585bp,paperheight=783bp,left=41bp,textwidth=503bp,
+  top=50bp,textheight=709bp,headheight=10bp,headsep=12bp,footskip=18bp,columnsep=23bp]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{newtxtext}
+\RequirePackage[protrusion=true,expansion=true]{microtype}
+\RequirePackage{lettrine}
+\RequirePackage{fancyhdr}
+\RequirePackage[explicit]{titlesec}
+\RequirePackage[labelsep=space,font={footnotesize,bf},labelfont=bf,justification=justified,
+  singlelinecheck=true,skip=4pt]{caption}
+\RequirePackage{array,etoolbox}
+\makeatletter
+% ---- type sizes (9 pt body) ----
+\renewcommand\normalsize{\@setfontsize\normalsize{9}{10.2}%
+  \abovedisplayskip 6pt plus 2pt minus 2pt\belowdisplayskip\abovedisplayskip
+  \abovedisplayshortskip 2pt plus 1pt\belowdisplayshortskip 4pt plus 2pt minus 1pt}
+\renewcommand\small{\@setfontsize\small{8.5}{9.8}}
+\renewcommand\footnotesize{\@setfontsize\footnotesize{8}{9.4}}
+\renewcommand\scriptsize{\@setfontsize\scriptsize{6.5}{7.5}}
+\renewcommand\tiny{\@setfontsize\tiny{5.5}{6.5}}
+\renewcommand\large{\@setfontsize\large{10}{12}}
+\renewcommand\Large{\@setfontsize\Large{12}{14}}
+\renewcommand\LARGE{\@setfontsize\LARGE{17.9}{21}}
+\normalsize
+\setlength\parindent{8bp}
+\setlength\parskip{0pt}
+\setlength\footnotesep{7pt}
+\renewcommand\footnoterule{\kern-3pt\hrule width 0.4\columnwidth height 0.4pt\kern 2.6pt}
+% ---- sections: I. Introduction (10 pt bold centred), A. (9 pt bold), 1. (9 pt italic) ----
+\renewcommand\thesection{\Roman{section}}
+\renewcommand\thesubsection{\Alph{subsection}}
+\renewcommand\thesubsubsection{\arabic{subsubsection}}
+\renewcommand\p@subsection{\thesection.}
+\renewcommand\p@subsubsection{\thesection.\thesubsection.}
+\titleformat{\section}{\centering\large\bfseries}{\thesection.}{0.6em}{#1}
+\titleformat{name=\section,numberless}{\centering\large\bfseries}{}{0em}{#1}
+\titleformat{\subsection}{\normalsize\bfseries\raggedright}{\thesubsection.}{0.5em}{#1}
+\titleformat{\subsubsection}{\normalsize\itshape\raggedright}{\thesubsubsection.}{0.5em}{#1}
+\titleformat{\paragraph}[runin]{\normalsize\itshape}{}{0em}{#1:}
+\titlespacing*{\section}{0pt}{12pt plus 3pt minus 2pt}{6pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 1pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{7pt plus 2pt minus 1pt}{3pt}
+\titlespacing*{\paragraph}{\parindent}{3pt}{0.5em}
+% ---- captions: "Fig. 2 Caption." bold 8 pt; "Table 1 Title" above the table ----
+\renewcommand\figurename{Fig.}
+\renewcommand\tablename{Table}
+\captionsetup[table]{position=top,justification=centering}
+\AtBeginEnvironment{tabular}{\footnotesize}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\setlength\abovecaptionskip{4pt}
+\setlength\textfloatsep{10pt plus 2pt minus 3pt}
+\setlength\dbltextfloatsep{10pt plus 2pt minus 3pt}
+\setlength\floatsep{8pt plus 2pt minus 2pt}
+\setlength\intextsep{8pt plus 2pt minus 2pt}
+% ---- running heads: page number outside, AUTHOR ET AL. centred ----
+\providecommand\pa@journalname{Journal}% set by the build from journals.json
+\newcommand\pa@runauthor{AUTHOR ET AL.}
+\newcommand\runningauthor[1]{\renewcommand\pa@runauthor{#1}}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand\headrulewidth{0pt}
+\fancyhead[C]{\footnotesize\pa@runauthor}
+\fancyhead[L]{\ifodd\value{page}\else\footnotesize\thepage\fi}
+\fancyhead[R]{\ifodd\value{page}\footnotesize\thepage\fi}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\footnotesize\thepage}%
+  \fancyhead[L]{\footnotesize\textsc{\pa@journalname}\\[-1pt]
+  \scriptsize Author preprint}}
+% ---- title block: spans both columns ----
+\renewcommand\thefootnote{\fnsymbol{footnote}}
+% The source calls \maketitle before the abstract; the title block and the abstract are
+% set together across both columns when the abstract ends.
+\newsavebox\pa@absbox
+\renewenvironment{abstract}{\global\setbox\pa@absbox\vbox\bgroup\hsize=385bp\fontsize{8}{10}\selectfont\bfseries
+  \parindent=8bp\ignorespaces}{\par\egroup\pa@emittitle}
+\renewcommand\maketitle{\setcounter{footnote}{0}}
+\def\pa@thanks{}
+\renewcommand\thanks[1]{\footnotemark\g@addto@macro\pa@thanks{\stepcounter{footnote}\footnotetext{#1}}}
+\newcommand\pa@titlefootnotes{\begingroup\setcounter{footnote}{0}\pa@thanks\endgroup}
+\newcommand\pa@emittitle{%
+  \twocolumn[{\setcounter{footnote}{0}\vskip 2pt
+    \begin{center}{\LARGE\bfseries\@title\par}\vskip 12pt
+    {\lineskip 4pt\begin{tabular}[t]{c}\normalfont\large\@author\end{tabular}\par}\end{center}
+    \vskip 4pt\begin{center}\usebox\pa@absbox\end{center}\vskip 14pt}]%
+  \thispagestyle{plain}\pa@titlefootnotes\setcounter{footnote}{0}%
+  \renewcommand\thefootnote{\arabic{footnote}}}
+% ---- references: 8 pt ----
+\pretocmd{\thebibliography}{\footnotesize}{}{}
+\makeatother
+\endinput

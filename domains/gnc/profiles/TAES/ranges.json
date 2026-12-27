@@ -1,0 +1,162 @@
+{
+ "journal": "TAES",
+ "generated": "2026-12-10",
+ "basis": "p10-p90 of the source project's per-paper counts, not distributed (n=107, high-cited TAES 2006-2025, mostly 2006-2022). pages uses final typeset papers only (n=87; 20 accepted-manuscript preprints excluded: 0102_2017_TAES_2, 0103_2018_TAES, 0104_2017_TAES, 0104_2018_TAES, 0104_2019_TAES, 0106_2017_TAES, 0109_2017_TAES, 0113_2018_TAES, 0120_2018_TAES, 0121_2017_TAES, 0127_2017_TAES, 0137_2017_TAES, 0138_2017_TAES, 0151_2017_TAES, 0153_2017_TAES, 0160_2018_TAES, 0162_2018_TAES, 0169_2017_TAES, 0215_2017_TAES, 0280_2018_TAES). words_abstract excludes zero (parse failure).",
+ "pages": [
+  10.0,
+  18.0
+ ],
+ "n_refs": [
+  16.8,
+  48.0
+ ],
+ "n_figs": [
+  5.0,
+  17.4
+ ],
+ "n_tables": [
+  0.0,
+  4.0
+ ],
+ "words_abstract": [
+  72.2,
+  200.8
+ ],
+ "recent5_ref_share": [
+  0.178,
+  0.776
+ ],
+ "n_eqs": [
+  16.0,
+  68.4
+ ],
+ "n_sections": [
+  5.0,
+  7.4
+ ],
+ "words_body": [
+  3294.8,
+  8753.4
+ ],
+ "by_stratum": {
+  "<=2012": {
+   "n": 33,
+   "pages": [
+    10.0,
+    17.0
+   ],
+   "n_refs": [
+    11.2,
+    32.8
+   ],
+   "n_figs": [
+    4.2,
+    14.8
+   ],
+   "n_tables": [
+    0.0,
+    4.0
+   ],
+   "words_abstract": [
+    75.2,
+    200.8
+   ],
+   "recent5_ref_share": [
+    0.133,
+    0.494
+   ],
+   "median": {
+    "pages": 14,
+    "n_refs": 23,
+    "n_figs": 9,
+    "n_tables": 1,
+    "words_abstract": 130,
+    "words_body": 5405,
+    "n_eqs": 33
+   }
+  },
+  "2013-2017": {
+   "n": 35,
+   "pages": [
+    11.2,
+    20.6
+   ],
+   "n_refs": [
+    22.0,
+    49.8
+   ],
+   "n_figs": [
+    5.4,
+    19.0
+   ],
+   "n_tables": [
+    0.0,
+    3.6
+   ],
+   "words_abstract": [
+    72.3,
+    195.6
+   ],
+   "recent5_ref_share": [
+    0.198,
+    0.614
+   ],
+   "median": {
+    "pages": 16,
+    "n_refs": 33,
+    "n_figs": 12,
+    "n_tables": 1,
+    "words_abstract": 119,
+    "words_body": 6245,
+    "n_eqs": 37
+   }
+  },
+  ">=2018": {
+   "n": 39,
+   "pages": [
+    9.0,
+    17.0
+   ],
+   "n_refs": [
+    29.0,
+    52.4
+   ],
+   "n_figs": [
+    6.8,
+    17.0
+   ],
+   "n_tables": [
+    0.0,
+    5.2
+   ],
+   "words_abstract": [
+    49.0,
+    189.0
+   ],
+   "recent5_ref_share": [
+    0.457,
+    0.845
+   ],
+   "median": {
+    "pages": 13,
+    "n_refs": 38,
+    "n_figs": 11,
+    "n_tables": 2,
+    "words_abstract": 123,
+    "words_body": 5064,
+    "n_eqs": 40
+   }
+  }
+ },
+ "recommended_target_for_new_paper": {
+  "note": "use >=2018 stratum medians as target, corpus p10-p90 as hard bounds",
+  "pages": 13,
+  "n_refs": 38,
+  "n_figs": 11,
+  "n_tables": 2,
+  "words_abstract": 123,
+  "words_body": 5064,
+  "n_eqs": 40
+ },
+ "n": 107
+}

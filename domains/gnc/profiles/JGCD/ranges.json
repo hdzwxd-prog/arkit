@@ -1,0 +1,206 @@
+{
+ "_note": "JGCD empirical [p10, p90] ranges from the source project's per-paper counts (not distributed). Top-level keys = Full Papers (typeset AIAA layout only; 6 non-typeset manuscripts/preprints excluded, 0181 cover page removed). Corpus = high-cited JGCD 2006-2022, <=2012-heavy. words_abstract excludes papers without an abstract. recent5_ref_share = share of refs published within 5 years of the paper.",
+ "excluded": {
+  "0113_2008_JGCD": "author manuscript",
+  "0121_2009_JGCD": "author manuscript",
+  "0134_2020_JGCD": "arXiv preprint (single column)",
+  "0151_2021_JGCD": "preprint",
+  "0153_2012_JGCD": "MS thesis version",
+  "0405": "accepted manuscript"
+ },
+ "pages": [
+  9.0,
+  17.5
+ ],
+ "n_refs": [
+  16.5,
+  51.5
+ ],
+ "n_figs": [
+  6.5,
+  19.0
+ ],
+ "n_tables": [
+  0.0,
+  5.0
+ ],
+ "words_abstract": [
+  126.1,
+  217.1
+ ],
+ "recent5_ref_share": [
+  0.207,
+  0.605
+ ],
+ "n_eqs": [
+  20.5,
+  86.0
+ ],
+ "n_sections": [
+  5.0,
+  8.0
+ ],
+ "words_body": [
+  4783.0,
+  10670.0
+ ],
+ "median": {
+  "pages": 13.0,
+  "n_refs": 32.0,
+  "n_figs": 12.0,
+  "n_tables": 2.0,
+  "words_abstract": 169.0,
+  "recent5_ref_share": 0.375,
+  "n_eqs": 47.0,
+  "n_sections": 6.0,
+  "words_body": 7366.5
+ },
+ "n": 166,
+ "engineering_note": {
+  "pages": [
+   4.0,
+   9.0
+  ],
+  "n_refs": [
+   8.0,
+   26.0
+  ],
+  "n_figs": [
+   2.0,
+   11.0
+  ],
+  "n_tables": [
+   0.0,
+   2.0
+  ],
+  "words_abstract": null,
+  "recent5_ref_share": [
+   0.238,
+   0.706
+  ],
+  "n_eqs": [
+   14.0,
+   54.0
+  ],
+  "n_sections": [
+   5.0,
+   6.6
+  ],
+  "words_body": [
+   2057.0,
+   4885.0
+  ],
+  "median": {
+   "pages": 6.0,
+   "n_refs": 15.0,
+   "n_figs": 7.0,
+   "n_tables": 0.0,
+   "words_abstract": null,
+   "recent5_ref_share": 0.429,
+   "n_eqs": 29.0,
+   "n_sections": 5.0,
+   "words_body": 2947.0
+  },
+  "n": 41
+ },
+ "all_types": {
+  "pages": [
+   6.0,
+   17.0
+  ],
+  "n_refs": [
+   13.0,
+   51.8
+  ],
+  "n_figs": [
+   4.0,
+   18.0
+  ],
+  "n_tables": [
+   0.0,
+   5.0
+  ],
+  "words_abstract": [
+   119.8,
+   218.8
+  ],
+  "recent5_ref_share": [
+   0.214,
+   0.617
+  ],
+  "n_eqs": [
+   20.0,
+   80.8
+  ],
+  "n_sections": [
+   5.0,
+   8.0
+  ],
+  "words_body": [
+   2951.2,
+   10695.6
+  ],
+  "median": {
+   "pages": 12.0,
+   "n_refs": 28.0,
+   "n_figs": 11.0,
+   "n_tables": 1.0,
+   "words_abstract": 169.0,
+   "recent5_ref_share": 0.383,
+   "n_eqs": 41.0,
+   "n_sections": 6.0,
+   "words_body": 6898.0
+  },
+  "n": 213
+ },
+ "full_paper_ge2013": {
+  "pages": [
+   11.0,
+   18.2
+  ],
+  "n_refs": [
+   20.9,
+   54.5
+  ],
+  "n_figs": [
+   7.9,
+   21.1
+  ],
+  "n_tables": [
+   0.0,
+   6.0
+  ],
+  "words_abstract": [
+   132.6,
+   201.6
+  ],
+  "recent5_ref_share": [
+   0.232,
+   0.614
+  ],
+  "n_eqs": [
+   23.1,
+   91.0
+  ],
+  "n_sections": [
+   5.0,
+   8.0
+  ],
+  "words_body": [
+   6076.3,
+   12021.0
+  ],
+  "median": {
+   "pages": 14.0,
+   "n_refs": 40.0,
+   "n_figs": 12.0,
+   "n_tables": 3.0,
+   "words_abstract": 169.0,
+   "recent5_ref_share": 0.37,
+   "n_eqs": 49.0,
+   "n_sections": 6.0,
+   "words_body": 8388.5
+  },
+  "n": 60
+ }
+}

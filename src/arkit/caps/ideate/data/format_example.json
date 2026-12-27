@@ -1,0 +1,46 @@
+{
+ "_note": "Shape only. Every paper, DOI and statement in this example is made up (a toy topic about scheduling a shared instrument). Never copy its content.",
+ "direction": "d00",
+ "found": {
+  "base_paper": "A. Example, \"Scheduling of a Shared Instrument with Setup Times\", Journal of Examples 1(1), 2015 (made up)",
+  "problem": "一句话说清这个方向研究的问题（用项目语言写）。",
+  "papers": [
+   {"title": "Made-Up Title of a Recent Paper on the Same Problem", "authors": "B. Sample, C. Sample",
+    "venue": "Journal of Examples, 9(2):100-115", "year": 2025, "doi": "10.0000/example.2025.001",
+    "url": "https://doi.org/10.0000/example.2025.001", "tier": "top",
+    "summary": "Two or three sentences: which problem and which method.",
+    "same_problem_because": "Why it is the same research problem as the direction.",
+    "verified_by": "Crossref API record for the DOI (title, authors, venue, year)"}
+  ],
+  "search_notes": "Which searches were run, with what, and how each paper was verified."
+ },
+ "map": {
+  "direction_name": "方向的简短名称",
+  "problem_statement": "两三句话的问题陈述。",
+  "general_dims": [{"id": "G8", "name": "不确定性与扰动", "values_seen": [{"value": "确定性", "papers": ["base", "Sample2025"]}]}],
+  "specific_dims": [{"name": "换线时间结构", "name_en": "Setup-time structure", "meaning": "这个维度指什么",
+                     "values_seen": [{"value": "与顺序无关", "papers": ["base"]}]}],
+  "open_cells": [{"change": "G8：确定性改为随机到达", "application": "谁需要这个变体", "new_difficulty": "新的技术难点",
+                  "already_done": "not found"}],
+  "common_structure": "几篇论文的问题共有的结构。"
+ },
+ "cards": [
+  {"title": "Shared-Instrument Scheduling with Random Arrivals and Sequence-Dependent Setup Times",
+   "title_local": "随机到达与顺序相关换线时间下的共享仪器调度",
+   "paradigm": "P1", "paradigm_name": "问题定义延拓",
+   "core": "For a shared instrument with sequence-dependent setup times, add random job arrivals to the deterministic problem and ask for a schedule policy whose expected waiting time stays within a stated bound.",
+   "core_local": "在顺序相关换线时间的共享仪器调度中加入随机到达，求期望等待时间有界的调度策略。",
+   "adjustable": [{"aspect": "到达过程", "suggested": "到达率与分布的假设"}, {"aspect": "规模", "suggested": "任务数与仪器数"}],
+   "extension_axes": [{"axis": "G8 不确定性与扰动", "from": "确定性", "to": "随机到达"}],
+   "instances": [],
+   "why": "谁需要、为什么值得做。",
+   "difficulty": "为什么已有设定或结果不能直接搬过来。",
+   "closest_diff": "最接近的是 Sample（2025）研究了确定性情形；本题加入随机到达。",
+   "baseline_route": "一条已有的技术路线（以后可以试，不是规定的方法）。",
+   "related_papers": [{"title": "Made-Up Title of a Recent Paper on the Same Problem", "year": 2025, "venue": "Journal of Examples",
+                       "doi": "10.0000/example.2025.001", "url": "", "relation": "最接近：同一问题的确定性情形",
+                       "verified_by": "Crossref API"}],
+   "evidence": "",
+   "risk": "最可能失败或已被做过的原因。"}
+ ]
+}

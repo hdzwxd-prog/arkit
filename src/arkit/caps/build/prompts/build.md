@@ -1,0 +1,11 @@
+{{BASE}}
+
+Step 2 of 3: build the package. Step 1 result: {{CHECK_JSON}}. Its details are in design.md and lit/.
+Deliver, in the layout and with the contract fields of work/kit/package_guide.md:
+- eval/: score.py (--tier K --solution DIR --out FILE, writing primary.value, secondary, hash_ok, isolation as in the template; the orchestrator's judge reads these), _common.py, model code, scen_tier0.json (and one easier tier for debugging if it helps), make_*.py, HASHES.json. The evaluator reads data files only, never runs route code, recomputes everything itself from the submitted data with its own model, and finishes within {{SCORE_MINUTES}} minutes on {{SCORE_PROCS}} processes or fewer (it runs with python -I; {{EVAL_LIBS}}). A missing, malformed or infeasible case gets a fixed penalty worse than any feasible one.
+- Baselines: implement the old method faithfully and give it a fair chance (its own best settings), plus the other comparison methods in design.md. Put the main baseline's solution files, in exactly the format a route submits, under baseline/solution/ (first tier; baseline/solution_t<K>/ for another tier K) with SOURCES.json. Put each one's score in contract.json baseline (per_tier for the main one, others under "alternatives") with how and why it fails.
+- An existence witness kept out of the package: show by a rough method that a clearly better score is reachable (state the size). If it is not, change the instances or metric honestly and say so.
+- contract.json: paradigm "{{PARADIGM}}"; of the budget write only good_enough (rel_improvement, plateau_route_rounds, why) when an early stop makes sense. The orchestrator fills the ids, the rest of the budget and the hashes itself; write no model names.
+- routes.json: {{N_ROUTES}} routes, all "guidance":"none", in genuinely different research directions: R0 (kind baseline, pair D0), R1 (kind domain, D1), R2 (kind cross, D2){{TWIN}}. Each card: idea, first experiment, success criterion, and the theorem or closed form it should try to obtain.
+- problem.md (at most 6 KB).
+Then run eval/make_hashes.py, score the baseline through score.py with python -I -B from a fresh copy of the package in another directory, and check that the number equals contract.json baseline.per_tier. The orchestrator repeats this check itself and refuses the package when it fails.

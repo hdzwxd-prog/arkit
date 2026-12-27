@@ -1,0 +1,5035 @@
+[
+ {
+  "paper_id": "0032_2022_AA",
+  "file": "0032_2022_AA.pdf",
+  "journal": "AA",
+  "year": 2022,
+  "title": "Optimisation of satellite geometries in Very Low Earth Orbits for drag minimisation and lifetime extension",
+  "doi": "10.1016/j.actaastro.2022.09.032",
+  "cites": 32
+ },
+ {
+  "paper_id": "0046_2021_AA",
+  "file": "0046_2021_AA.pdf",
+  "journal": "AA",
+  "year": 2021,
+  "title": "Drag reduction through shape optimisation for satellites in Very Low Earth Orbit",
+  "doi": "10.1016/j.actaastro.2020.09.018",
+  "cites": 46
+ },
+ {
+  "paper_id": "0102_2006_AA",
+  "file": "0102_2006_AA.pdf",
+  "journal": "AA",
+  "year": 2006,
+  "title": "Transfers between the Earth–Moon and Sun–Earth systems using manifolds and transit orbits",
+  "doi": "10.1016/j.actaastro.2006.02.010",
+  "cites": 102
+ },
+ {
+  "paper_id": "0102_2017_AA",
+  "file": "0102_2017_AA.pdf",
+  "journal": "AA",
+  "year": 2017,
+  "title": "Experiments and simulation of a net closing mechanism for tether-net capture of space debris",
+  "doi": "10.1016/j.actaastro.2017.07.026",
+  "cites": 102
+ },
+ {
+  "paper_id": "0103_2006_AA",
+  "file": "0103_2006_AA.pdf",
+  "journal": "AA",
+  "year": 2006,
+  "title": "Precise numerical simulations of electrodynamic tethers for an active debris removal system",
+  "doi": "10.1016/j.actaastro.2006.02.035",
+  "cites": 103
+ },
+ {
+  "paper_id": "0103_2010_AA",
+  "file": "0103_2010_AA.pdf",
+  "journal": "AA",
+  "year": 2010,
+  "title": "Development and experimentation of LQR/APF guidance and control for autonomous proximity maneuvers of multiple spacecraft",
+  "doi": "10.1016/j.actaastro.2010.08.012",
+  "cites": 103
+ },
+ {
+  "paper_id": "0103_2012_AA",
+  "file": "0103_2012_AA.pdf",
+  "journal": "AA",
+  "year": 2012,
+  "title": "PROBA-3: Precise formation flying demonstration mission",
+  "doi": "10.1016/j.actaastro.2012.05.029",
+  "cites": 103
+ },
+ {
+  "paper_id": "0103_2016_AA",
+  "file": "0103_2016_AA.pdf",
+  "journal": "AA",
+  "year": 2016,
+  "title": "In-orbit assembly mission for the Space Solar Power Station",
+  "doi": "10.1016/j.actaastro.2016.08.019",
+  "cites": 103
+ },
+ {
+  "paper_id": "0103_2017_AA",
+  "file": "0103_2017_AA.pdf",
+  "journal": "AA",
+  "year": 2017,
+  "title": "Reentry trajectory optimization with waypoint and no-fly zone constraints using multiphase convex programming",
+  "doi": "10.1016/j.actaastro.2017.04.013",
+  "cites": 103
+ },
+ {
+  "paper_id": "0104_2015_AA",
+  "file": "0104_2015_AA.pdf",
+  "journal": "AA",
+  "year": 2015,
+  "title": "Eddy currents applied to de-tumbling of space debris: Analysis and validation of approximate proposed methods",
+  "doi": "10.1016/j.actaastro.2015.04.012",
+  "cites": 104
+ },
+ {
+  "paper_id": "0105_2011_AA",
+  "file": "0105_2011_AA.pdf",
+  "journal": "AA",
+  "year": 2011,
+  "title": "Homotopic approach and pseudospectral method applied jointly to low thrust trajectory optimization",
+  "doi": "10.1016/j.actaastro.2011.08.008",
+  "cites": 105
+ },
+ {
+  "paper_id": "0106_2013_AA",
+  "file": "0106_2013_AA.pdf",
+  "journal": "AA",
+  "year": 2013,
+  "title": "Earth–Moon libration point orbit stationkeeping: Theory, modeling, and operations",
+  "doi": "10.1016/j.actaastro.2013.01.022",
+  "cites": 106
+ },
+ {
+  "paper_id": "0108_2016_AA",
+  "file": "0108_2016_AA.pdf",
+  "journal": "AA",
+  "year": 2016,
+  "title": "Orbital missions safety – A survey of kinetic hazards",
+  "doi": "10.1016/j.actaastro.2015.12.053",
+  "cites": 108
+ },
+ {
+  "paper_id": "0109_2014_AA",
+  "file": "0109_2014_AA.pdf",
+  "journal": "AA",
+  "year": 2014,
+  "title": "ICAN: A novel laser architecture for space debris removal",
+  "doi": "10.1016/j.actaastro.2014.09.004",
+  "cites": 109
+ },
+ {
+  "paper_id": "0111_2018_AA",
+  "file": "0111_2018_AA.pdf",
+  "journal": "AA",
+  "year": 2018,
+  "title": "Space debris collision probability analysis for proposed global broadband constellations",
+  "doi": "10.1016/j.actaastro.2018.06.036",
+  "cites": 111
+ },
+ {
+  "paper_id": "0112_2018_AA",
+  "file": "0112_2018_AA.pdf",
+  "journal": "AA",
+  "year": 2018,
+  "title": "Coordinated trajectory planning of dual-arm space robot using constrained particle swarm optimization",
+  "doi": "10.1016/j.actaastro.2018.03.012",
+  "cites": 112
+ },
+ {
+  "paper_id": "0112_2022_AA",
+  "file": "0112_2022_AA.pdf",
+  "journal": "AA",
+  "year": 2022,
+  "title": "Space debris removal – Review of technologies and techniques. Flexible or virtual connection between space debris and service spacecraft",
+  "doi": "10.1016/j.actaastro.2022.09.027",
+  "cites": 112
+ },
+ {
+  "paper_id": "0116_2013_AA",
+  "file": "0116_2013_AA.pdf",
+  "journal": "AA",
+  "year": 2013,
+  "title": "Astra: Interdisciplinary study on enhancement of the end-to-end accuracy for spacecraft tracking techniques",
+  "doi": "10.1016/j.actaastro.2013.06.011",
+  "cites": 116
+ },
+ {
+  "paper_id": "0117_2021_AA",
+  "file": "0117_2021_AA.pdf",
+  "journal": "AA",
+  "year": 2021,
+  "title": "Survey of machine learning techniques in spacecraft control design",
+  "doi": "10.1016/j.actaastro.2021.05.018",
+  "cites": 117
+ },
+ {
+  "paper_id": "0120_2014_AA",
+  "file": "0120_2014_AA.pdf",
+  "journal": "AA",
+  "year": 2014,
+  "title": "Uncooperative pose estimation with a LIDAR-based system",
+  "doi": "10.1016/j.actaastro.2014.11.003",
+  "cites": 120
+ },
+ {
+  "paper_id": "0120_2015_AA",
+  "file": "0120_2015_AA.pdf",
+  "journal": "AA",
+  "year": 2015,
+  "title": "Position-based visual servo control of autonomous robotic manipulators",
+  "doi": "10.1016/j.actaastro.2015.05.036",
+  "cites": 120
+ },
+ {
+  "paper_id": "0122_2010_AA",
+  "file": "0122_2010_AA.pdf",
+  "journal": "AA",
+  "year": 2010,
+  "title": "Pose measurement of large non-cooperative satellite based on collaborative cameras",
+  "doi": "10.1016/j.actaastro.2010.10.021",
+  "cites": 122
+ },
+ {
+  "paper_id": "0123_2016_AA",
+  "file": "0123_2016_AA.pdf",
+  "journal": "AA",
+  "year": 2016,
+  "title": "On the simulation of tether-nets for space debris capture with Vortex Dynamics",
+  "doi": "10.1016/j.actaastro.2016.02.012",
+  "cites": 123
+ },
+ {
+  "paper_id": "0133_2014_AA",
+  "file": "0133_2014_AA.pdf",
+  "journal": "AA",
+  "year": 2014,
+  "title": "Space traffic hazards from orbital debris mitigation strategies",
+  "doi": "10.1016/j.actaastro.2014.09.014",
+  "cites": 133
+ },
+ {
+  "paper_id": "0133_2021_AA",
+  "file": "0133_2021_AA.pdf",
+  "journal": "AA",
+  "year": 2021,
+  "title": "Identifying the 50 statistically-most-concerning derelict objects in LEO",
+  "doi": "10.1016/j.actaastro.2021.01.021",
+  "cites": 133
+ },
+ {
+  "paper_id": "0134_2011_AA",
+  "file": "0134_2011_AA.pdf",
+  "journal": "AA",
+  "year": 2011,
+  "title": "Quaternion-based finite time control for spacecraft attitude tracking",
+  "doi": "10.1016/j.actaastro.2011.03.001",
+  "cites": 134
+ },
+ {
+  "paper_id": "0134_2013_AA",
+  "file": "0134_2013_AA.pdf",
+  "journal": "AA",
+  "year": 2013,
+  "title": "Dynamics of large space debris removal using tethered space tug",
+  "doi": "10.1016/j.actaastro.2013.05.020",
+  "cites": 134
+ },
+ {
+  "paper_id": "0136_2008_AA",
+  "file": "0136_2008_AA.pdf",
+  "journal": "AA",
+  "year": 2008,
+  "title": "SMART-OLEV—An orbital life extension vehicle for servicing commercial spacecrafts in GEO",
+  "doi": "10.1016/j.actaastro.2007.12.053",
+  "cites": 136
+ },
+ {
+  "paper_id": "0136_2011_AA",
+  "file": "0136_2011_AA.pdf",
+  "journal": "AA",
+  "year": 2011,
+  "title": "Orbital mechanics about small bodies",
+  "doi": "10.1016/j.actaastro.2011.10.021",
+  "cites": 136
+ },
+ {
+  "paper_id": "0137_2008_AA",
+  "file": "0137_2008_AA.pdf",
+  "journal": "AA",
+  "year": 2008,
+  "title": "Dextre: Improving maintenance operations on the International Space Station",
+  "doi": "10.1016/j.actaastro.2008.11.011",
+  "cites": 137
+ },
+ {
+  "paper_id": "0151_2008_AA",
+  "file": "0151_2008_AA.pdf",
+  "journal": "AA",
+  "year": 2008,
+  "title": "Dynamics and control of tethered satellite systems",
+  "doi": "10.1016/j.actaastro.2008.06.020",
+  "cites": 151
+ },
+ {
+  "paper_id": "0155_2010_AA",
+  "file": "0155_2010_AA.pdf",
+  "journal": "AA",
+  "year": 2010,
+  "title": "Optimal guidance for reentry vehicles based on indirect Legendre pseudospectral method",
+  "doi": "10.1016/j.actaastro.2010.10.010",
+  "cites": 155
+ },
+ {
+  "paper_id": "0161_2008_AA",
+  "file": "0161_2008_AA.pdf",
+  "journal": "AA",
+  "year": 2008,
+  "title": "The case for robotic on-orbit servicing of spacecraft: Spacecraft reliability is a myth",
+  "doi": "10.1016/j.actaastro.2008.01.042",
+  "cites": 161
+ },
+ {
+  "paper_id": "0171_2011_AA",
+  "file": "0171_2011_AA.pdf",
+  "journal": "AA",
+  "year": 2011,
+  "title": "Active space debris removal—A preliminary mission analysis and design",
+  "doi": "10.1016/j.actaastro.2011.04.017",
+  "cites": 171
+ },
+ {
+  "paper_id": "0172_2011_AA",
+  "file": "0172_2011_AA.pdf",
+  "journal": "AA",
+  "year": 2011,
+  "title": "Survey of modeling, planning, and ground verification of space robotic systems",
+  "doi": "10.1016/j.actaastro.2010.12.004",
+  "cites": 172
+ },
+ {
+  "paper_id": "0173_2011_AA",
+  "file": "0173_2011_AA.pdf",
+  "journal": "AA",
+  "year": 2011,
+  "title": "6-DOF robust adaptive terminal sliding mode control for spacecraft formation flying",
+  "doi": "10.1016/j.actaastro.2011.12.005",
+  "cites": 173
+ },
+ {
+  "paper_id": "0178_2015_AA",
+  "file": "0178_2015_AA.pdf",
+  "journal": "AA",
+  "year": 2015,
+  "title": "Covariance matching based adaptive unscented Kalman filter for direct filtering in INS/GNSS integration",
+  "doi": "10.1016/j.actaastro.2015.12.014",
+  "cites": 178
+ },
+ {
+  "paper_id": "0191_2015_AA",
+  "file": "0191_2015_AA.pdf",
+  "journal": "AA",
+  "year": 2015,
+  "title": "Using CubeSat/micro-satellite technology to demonstrate the Autonomous Assembly of a Reconfigurable Space Telescope (AAReST)",
+  "doi": "10.1016/j.actaastro.2015.04.008",
+  "cites": 191
+ },
+ {
+  "paper_id": "0198_2017_AA",
+  "file": "0198_2017_AA.pdf",
+  "journal": "AA",
+  "year": 2017,
+  "title": "Deployment dynamics of tethered-net for space debris removal",
+  "doi": "10.1016/j.actaastro.2017.01.001",
+  "cites": 198
+ },
+ {
+  "paper_id": "0207_2021_AA",
+  "file": "0207_2021_AA.pdf",
+  "journal": "AA",
+  "year": 2021,
+  "title": "On the guidance, navigation and control of in-orbit space robotic missions: A survey and prospective vision",
+  "doi": "10.1016/j.actaastro.2021.03.029",
+  "cites": 207
+ },
+ {
+  "paper_id": "0220_2016_AA",
+  "file": "0220_2016_AA.pdf",
+  "journal": "AA",
+  "year": 2016,
+  "title": "Interactions of the space debris environment with mega constellations—Using the example of the OneWeb constellation",
+  "doi": "10.1016/j.actaastro.2016.11.021",
+  "cites": 220
+ },
+ {
+  "paper_id": "0245_2016_AA",
+  "file": "0245_2016_AA.pdf",
+  "journal": "AA",
+  "year": 2016,
+  "title": "RemoveDEBRIS: An in-orbit active debris removal demonstration mission",
+  "doi": "10.1016/j.actaastro.2016.06.018",
+  "cites": 245
+ },
+ {
+  "paper_id": "0249_2009_AA",
+  "file": "0249_2009_AA.pdf",
+  "journal": "AA",
+  "year": 2009,
+  "title": "Space debris removal system using a small satellite",
+  "doi": "10.1016/j.actaastro.2009.01.041",
+  "cites": 249
+ },
+ {
+  "paper_id": "0277_2009_AA",
+  "file": "0277_2009_AA.pdf",
+  "journal": "AA",
+  "year": 2009,
+  "title": "Spacecraft formation flying: A review and new results on state feedback control",
+  "doi": "10.1016/j.actaastro.2009.04.014",
+  "cites": 277
+ },
+ {
+  "paper_id": "0296_2013_AA",
+  "file": "0296_2013_AA.pdf",
+  "journal": "AA",
+  "year": 2013,
+  "title": "A critical assessment of satellite drag and atmospheric density modeling",
+  "doi": "10.1016/j.actaastro.2013.10.005",
+  "cites": 296
+ },
+ {
+  "paper_id": "0340_2009_AA",
+  "file": "0340_2009_AA.pdf",
+  "journal": "AA",
+  "year": 2009,
+  "title": "Controlling the growth of future LEO debris populations with active debris removal",
+  "doi": "10.1016/j.actaastro.2009.08.005",
+  "cites": 340
+ },
+ {
+  "paper_id": "0389_2013_AA",
+  "file": "0389_2013_AA.pdf",
+  "journal": "AA",
+  "year": 2013,
+  "title": "Active debris removal: Recent progress and current trends",
+  "doi": "10.1016/j.actaastro.2012.11.009",
+  "cites": 389
+ },
+ {
+  "paper_id": "0101_2013_AST",
+  "file": "0101_2013_AST.pdf",
+  "journal": "AST",
+  "year": 2013,
+  "title": "Terminal guidance laws of missile based on ISMC and NDOB with impact angle constraint",
+  "doi": "10.1016/j.ast.2013.09.003",
+  "cites": 101
+ },
+ {
+  "paper_id": "0101_2015_AST",
+  "file": "0101_2015_AST.pdf",
+  "journal": "AST",
+  "year": 2015,
+  "title": "Leader-following formation control of quadcopters with heading synchronization",
+  "doi": "10.1016/j.ast.2015.09.009",
+  "cites": 101
+ },
+ {
+  "paper_id": "0102_2015_AST",
+  "file": "0102_2015_AST.pdf",
+  "journal": "AST",
+  "year": 2015,
+  "title": "Fractional order adaptive fuzzy sliding mode controller for a position servo system subjected to aerodynamic loading and nonlinearities",
+  "doi": "10.1016/j.ast.2015.03.020",
+  "cites": 102
+ },
+ {
+  "paper_id": "0102_2016_AST",
+  "file": "0102_2016_AST.pdf",
+  "journal": "AST",
+  "year": 2016,
+  "title": "Extended State Observer based robust attitude control of spacecraft with input saturation",
+  "doi": "10.1016/j.ast.2015.12.031",
+  "cites": 102
+ },
+ {
+  "paper_id": "0102_2019_AST",
+  "file": "0102_2019_AST.pdf",
+  "journal": "AST",
+  "year": 2019,
+  "title": "A visual/inertial integrated landing guidance method for UAV landing on the ship",
+  "doi": "10.1016/j.ast.2018.12.030",
+  "cites": 102
+ },
+ {
+  "paper_id": "0103_2016_AST",
+  "file": "0103_2016_AST.pdf",
+  "journal": "AST",
+  "year": 2016,
+  "title": "Smooth finite-time fault-tolerant attitude tracking control for rigid spacecraft",
+  "doi": "10.1016/j.ast.2016.05.019",
+  "cites": 103
+ },
+ {
+  "paper_id": "0103_2018_AST",
+  "file": "0103_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "Low-complexity prescribed performance control for spacecraft attitude stabilization and tracking",
+  "doi": "10.1016/j.ast.2018.01.002",
+  "cites": 103
+ },
+ {
+  "paper_id": "0103_2019_AST",
+  "file": "0103_2019_AST.pdf",
+  "journal": "AST",
+  "year": 2019,
+  "title": "Task scheduling and attitude planning for agile earth observation satellite with intensive tasks",
+  "doi": "10.1016/j.ast.2019.04.007",
+  "cites": 103
+ },
+ {
+  "paper_id": "0103_2021_AST",
+  "file": "0103_2021_AST.pdf",
+  "journal": "AST",
+  "year": 2021,
+  "title": "Adaptive neural network-based active disturbance rejection flight control of an unmanned helicopter",
+  "doi": "10.1016/j.ast.2021.107062",
+  "cites": 103
+ },
+ {
+  "paper_id": "0104_2011_AST",
+  "file": "0104_2011_AST.pdf",
+  "journal": "AST",
+  "year": 2011,
+  "title": "Relative motion coupled control based on dual quaternion",
+  "doi": "10.1016/j.ast.2011.12.013",
+  "cites": 104
+ },
+ {
+  "paper_id": "0106_2019_AST",
+  "file": "0106_2019_AST.pdf",
+  "journal": "AST",
+  "year": 2019,
+  "title": "High-order ESO based output feedback dynamic surface control for quadrotors under position constraints and uncertainties",
+  "doi": "10.1016/j.ast.2019.04.003",
+  "cites": 106
+ },
+ {
+  "paper_id": "0108_2018_AST",
+  "file": "0108_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "Nonlinear disturbance observer-based robust control for spacecraft formation flying",
+  "doi": "10.1016/j.ast.2018.01.027",
+  "cites": 108
+ },
+ {
+  "paper_id": "0108_2021_AST",
+  "file": "0108_2021_AST.pdf",
+  "journal": "AST",
+  "year": 2021,
+  "title": "Adaptive leader-following performance guaranteed formation control for multiple spacecraft with collision avoidance and connectivity assurance",
+  "doi": "10.1016/j.ast.2021.107266",
+  "cites": 108
+ },
+ {
+  "paper_id": "0110_2017_AST",
+  "file": "0110_2017_AST.pdf",
+  "journal": "AST",
+  "year": 2017,
+  "title": "Fault-tolerant adaptive finite-time attitude synchronization and tracking control for multi-spacecraft formation",
+  "doi": "10.1016/j.ast.2017.12.004",
+  "cites": 110
+ },
+ {
+  "paper_id": "0111_2008_AST",
+  "file": "0111_2008_AST.pdf",
+  "journal": "AST",
+  "year": 2008,
+  "title": "Adaptive backstepping-based flight control system using integral filters",
+  "doi": "10.1016/j.ast.2008.05.002",
+  "cites": 111
+ },
+ {
+  "paper_id": "0111_2021_AST",
+  "file": "0111_2021_AST.pdf",
+  "journal": "AST",
+  "year": 2021,
+  "title": "Adaptive super-twisting non-singular terminal sliding mode control for tracking of quadrotor with bounded disturbances",
+  "doi": "10.1016/j.ast.2021.106616",
+  "cites": 111
+ },
+ {
+  "paper_id": "0112_2018_AST",
+  "file": "0112_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "Spacecraft attitude fault-tolerant control based on iterative learning observer and control allocation",
+  "doi": "10.1016/j.ast.2017.12.031",
+  "cites": 112
+ },
+ {
+  "paper_id": "0113_2012_AST",
+  "file": "0113_2012_AST.pdf",
+  "journal": "AST",
+  "year": 2012,
+  "title": "Quasi-continuous high-order sliding mode controller and observer design for flexible hypersonic vehicle",
+  "doi": "10.1016/j.ast.2012.07.004",
+  "cites": 113
+ },
+ {
+  "paper_id": "0113_2015_AST",
+  "file": "0113_2015_AST.pdf",
+  "journal": "AST",
+  "year": 2015,
+  "title": "Distributed cooperative guidance of multiple anti-ship missiles with arbitrary impact angle constraint",
+  "doi": "10.1016/j.ast.2015.08.002",
+  "cites": 113
+ },
+ {
+  "paper_id": "0113_2018_AST",
+  "file": "0113_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "Adaptive fault-tolerant attitude control for satellite reorientation under input saturation",
+  "doi": "10.1016/j.ast.2018.04.015",
+  "cites": 113
+ },
+ {
+  "paper_id": "0113_2022_AST",
+  "file": "0113_2022_AST.pdf",
+  "journal": "AST",
+  "year": 2022,
+  "title": "Event-triggered fractional-order sliding mode control technique for stabilization of disturbed quadrotor unmanned aerial vehicles",
+  "doi": "10.1016/j.ast.2022.107337",
+  "cites": 113
+ },
+ {
+  "paper_id": "0115_2010_AST",
+  "file": "0115_2010_AST.pdf",
+  "journal": "AST",
+  "year": 2010,
+  "title": "Nonlinear optimal control of spacecraft approaching a tumbling target",
+  "doi": "10.1016/j.ast.2010.05.009",
+  "cites": 115
+ },
+ {
+  "paper_id": "0116_2018_AST",
+  "file": "0116_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "Adaptive robust backstepping attitude control for a multi-rotor unmanned aerial vehicle with time-varying output constraints",
+  "doi": "10.1016/j.ast.2018.05.021",
+  "cites": 116
+ },
+ {
+  "paper_id": "0117_2019_AST",
+  "file": "0117_2019_AST.pdf",
+  "journal": "AST",
+  "year": 2019,
+  "title": "Fixed-time integral-type sliding mode control for the quadrotor UAV attitude stabilization under actuator failures",
+  "doi": "10.1016/j.ast.2019.105444",
+  "cites": 117
+ },
+ {
+  "paper_id": "0117_2021_AST",
+  "file": "0117_2021_AST.pdf",
+  "journal": "AST",
+  "year": 2021,
+  "title": "Hybrid path planning using positioning risk and artificial potential fields",
+  "doi": "10.1016/j.ast.2021.106640",
+  "cites": 117
+ },
+ {
+  "paper_id": "0118_2016_AST",
+  "file": "0118_2016_AST.pdf",
+  "journal": "AST",
+  "year": 2016,
+  "title": "Adaptive sensitivity decision based path planning algorithm for unmanned aerial vehicle with improved particle swarm optimization",
+  "doi": "10.1016/j.ast.2016.08.017",
+  "cites": 118
+ },
+ {
+  "paper_id": "0119_2016_AST",
+  "file": "0119_2016_AST.pdf",
+  "journal": "AST",
+  "year": 2016,
+  "title": "Neural network approximation-based nonsingular terminal sliding mode control for trajectory tracking of robotic airships",
+  "doi": "10.1016/j.ast.2016.04.021",
+  "cites": 119
+ },
+ {
+  "paper_id": "0120_2018_AST",
+  "file": "0120_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "A survey on moving mass control technology",
+  "doi": "10.1016/j.ast.2018.09.033",
+  "cites": 120
+ },
+ {
+  "paper_id": "0121_2020_AST",
+  "file": "0121_2020_AST.pdf",
+  "journal": "AST",
+  "year": 2020,
+  "title": "Consensus-based cooperative control of parallel fixed-wing UAV formations via adaptive backstepping",
+  "doi": "10.1016/j.ast.2020.106416",
+  "cites": 121
+ },
+ {
+  "paper_id": "0122_2015_AST",
+  "file": "0122_2015_AST.pdf",
+  "journal": "AST",
+  "year": 2015,
+  "title": "Continuous second-order sliding mode based impact angle guidance law",
+  "doi": "10.1016/j.ast.2014.11.020",
+  "cites": 122
+ },
+ {
+  "paper_id": "0122_2017_AST",
+  "file": "0122_2017_AST.pdf",
+  "journal": "AST",
+  "year": 2017,
+  "title": "Automatic carrier landing system based on active disturbance rejection control with a novel parameters optimizer",
+  "doi": "10.1016/j.ast.2017.06.026",
+  "cites": 122
+ },
+ {
+  "paper_id": "0123_2022_AST",
+  "file": "0123_2022_AST.pdf",
+  "journal": "AST",
+  "year": 2022,
+  "title": "Adaptive neural fault-tolerant control of a quadrotor UAV via fast terminal sliding mode",
+  "doi": "10.1016/j.ast.2022.107818",
+  "cites": 123
+ },
+ {
+  "paper_id": "0124_2006_AST",
+  "file": "0124_2006_AST.pdf",
+  "journal": "AST",
+  "year": 2006,
+  "title": "E/I-vector separation for safe switching of the GRACE formation",
+  "doi": "10.1016/j.ast.2006.04.001",
+  "cites": 124
+ },
+ {
+  "paper_id": "0129_2017_AST",
+  "file": "0129_2017_AST.pdf",
+  "journal": "AST",
+  "year": 2017,
+  "title": "Disturbance observer based attitude control for flexible spacecraft with input magnitude and rate constraints",
+  "doi": "10.1016/j.ast.2017.11.036",
+  "cites": 129
+ },
+ {
+  "paper_id": "0131_2017_AST",
+  "file": "0131_2017_AST.pdf",
+  "journal": "AST",
+  "year": 2017,
+  "title": "Finite-time formation control for a group of quadrotor aircraft",
+  "doi": "10.1016/j.ast.2017.07.012",
+  "cites": 131
+ },
+ {
+  "paper_id": "0132_2016_AST",
+  "file": "0132_2016_AST.pdf",
+  "journal": "AST",
+  "year": 2016,
+  "title": "Attitude takeover control for post-capture of target spacecraft using space robot",
+  "doi": "10.1016/j.ast.2016.02.006",
+  "cites": 132
+ },
+ {
+  "paper_id": "0135_2012_AST",
+  "file": "0135_2012_AST.pdf",
+  "journal": "AST",
+  "year": 2012,
+  "title": "A guidance law with finite time convergence accounting for autopilot lag",
+  "doi": "10.1016/j.ast.2011.12.016",
+  "cites": 135
+ },
+ {
+  "paper_id": "0136_2014_AST",
+  "file": "0136_2014_AST.pdf",
+  "journal": "AST",
+  "year": 2014,
+  "title": "Robust adaptive relative position tracking and attitude synchronization for spacecraft rendezvous",
+  "doi": "10.1016/j.ast.2014.11.013",
+  "cites": 136
+ },
+ {
+  "paper_id": "0136_2015_AST",
+  "file": "0136_2015_AST.pdf",
+  "journal": "AST",
+  "year": 2015,
+  "title": "Tracking control of spacecraft formation flying with collision avoidance",
+  "doi": "10.1016/j.ast.2014.12.031",
+  "cites": 136
+ },
+ {
+  "paper_id": "0137_2016_AST",
+  "file": "0137_2016_AST.pdf",
+  "journal": "AST",
+  "year": 2016,
+  "title": "Multi-UAVs tracking target in urban environment by model predictive control and Improved Grey Wolf Optimizer",
+  "doi": "10.1016/j.ast.2016.05.016",
+  "cites": 137
+ },
+ {
+  "paper_id": "0138_2020_AST",
+  "file": "0138_2020_AST.pdf",
+  "journal": "AST",
+  "year": 2020,
+  "title": "A new consensus theory-based method for formation control and obstacle avoidance of UAVs",
+  "doi": "10.1016/j.ast.2020.106332",
+  "cites": 138
+ },
+ {
+  "paper_id": "0140_2014_AST",
+  "file": "0140_2014_AST.pdf",
+  "journal": "AST",
+  "year": 2014,
+  "title": "Impact time control guidance law with field of view constraint",
+  "doi": "10.1016/j.ast.2014.10.002",
+  "cites": 140
+ },
+ {
+  "paper_id": "0140_2015_AST",
+  "file": "0140_2015_AST.pdf",
+  "journal": "AST",
+  "year": 2015,
+  "title": "Rigid spacecraft attitude control using adaptive integral second order sliding mode",
+  "doi": "10.1016/j.ast.2014.11.017",
+  "cites": 140
+ },
+ {
+  "paper_id": "0140_2019_AST",
+  "file": "0140_2019_AST.pdf",
+  "journal": "AST",
+  "year": 2019,
+  "title": "An iterative strategy for task assignment and path planning of distributed multiple unmanned aerial vehicles",
+  "doi": "10.1016/j.ast.2019.01.061",
+  "cites": 140
+ },
+ {
+  "paper_id": "0141_2017_AST",
+  "file": "0141_2017_AST.pdf",
+  "journal": "AST",
+  "year": 2017,
+  "title": "A potential game approach to multiple UAV cooperative search and surveillance",
+  "doi": "10.1016/j.ast.2017.05.031",
+  "cites": 141
+ },
+ {
+  "paper_id": "0144_2017_AST",
+  "file": "0144_2017_AST.pdf",
+  "journal": "AST",
+  "year": 2017,
+  "title": "Model predictive control for autonomous rendezvous and docking with a tumbling target",
+  "doi": "10.1016/j.ast.2017.07.022",
+  "cites": 144
+ },
+ {
+  "paper_id": "0144_2019_AST",
+  "file": "0144_2019_AST.pdf",
+  "journal": "AST",
+  "year": 2019,
+  "title": "Solar sailing technology challenges",
+  "doi": "10.1016/j.ast.2019.07.009",
+  "cites": 144
+ },
+ {
+  "paper_id": "0144_2020_AST",
+  "file": "0144_2020_AST.pdf",
+  "journal": "AST",
+  "year": 2020,
+  "title": "Reinforcement learning based two-level control framework of UAV swarm for cooperative persistent surveillance in an unknown urban area",
+  "doi": "10.1016/j.ast.2019.105671",
+  "cites": 144
+ },
+ {
+  "paper_id": "0150_2022_AST",
+  "file": "0150_2022_AST.pdf",
+  "journal": "AST",
+  "year": 2022,
+  "title": "UAV path planning and collision avoidance in 3D environments based on POMPD and improved grey wolf optimizer",
+  "doi": "10.1016/j.ast.2021.107314",
+  "cites": 150
+ },
+ {
+  "paper_id": "0151_2019_AST",
+  "file": "0151_2019_AST.pdf",
+  "journal": "AST",
+  "year": 2019,
+  "title": "Appointed-time prescribed performance attitude tracking control via double performance functions",
+  "doi": "10.1016/j.ast.2019.105337",
+  "cites": 151
+ },
+ {
+  "paper_id": "0154_2016_AST",
+  "file": "0154_2016_AST.pdf",
+  "journal": "AST",
+  "year": 2016,
+  "title": "Cooperative path planning with applications to target tracking and obstacle avoidance for multi-UAVs",
+  "doi": "10.1016/j.ast.2016.04.002",
+  "cites": 154
+ },
+ {
+  "paper_id": "0155_2017_AST",
+  "file": "0155_2017_AST.pdf",
+  "journal": "AST",
+  "year": 2017,
+  "title": "Feedback formation control of UAV swarm with multiple implicit leaders",
+  "doi": "10.1016/j.ast.2017.11.020",
+  "cites": 155
+ },
+ {
+  "paper_id": "0159_2019_AST",
+  "file": "0159_2019_AST.pdf",
+  "journal": "AST",
+  "year": 2019,
+  "title": "Adaptive fractional order sliding mode control for a quadrotor with a varying load",
+  "doi": "10.1016/j.ast.2019.01.053",
+  "cites": 159
+ },
+ {
+  "paper_id": "0161_2021_AST",
+  "file": "0161_2021_AST.pdf",
+  "journal": "AST",
+  "year": 2021,
+  "title": "Anti-saturation adaptive finite-time neural network based fault-tolerant tracking control for a quadrotor UAV with external disturbances",
+  "doi": "10.1016/j.ast.2021.106790",
+  "cites": 161
+ },
+ {
+  "paper_id": "0163_2018_AST",
+  "file": "0163_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "Optimal control based guidance law to control both impact time and impact angle",
+  "doi": "10.1016/j.ast.2018.10.036",
+  "cites": 163
+ },
+ {
+  "paper_id": "0163_2021_AST",
+  "file": "0163_2021_AST.pdf",
+  "journal": "AST",
+  "year": 2021,
+  "title": "Three-dimensional fixed-time robust cooperative guidance law for simultaneous attack with impact angle constraint",
+  "doi": "10.1016/j.ast.2021.106523",
+  "cites": 163
+ },
+ {
+  "paper_id": "0164_2022_AST",
+  "file": "0164_2022_AST.pdf",
+  "journal": "AST",
+  "year": 2022,
+  "title": "Adaptive finite-time backstepping control tracker for quadrotor UAV with model uncertainty and external disturbance",
+  "doi": "10.1016/j.ast.2022.108088",
+  "cites": 164
+ },
+ {
+  "paper_id": "0167_2021_AST",
+  "file": "0167_2021_AST.pdf",
+  "journal": "AST",
+  "year": 2021,
+  "title": "RFlySim: Automatic test platform for UAV autopilot systems with FPGA-based hardware-in-the-loop simulations",
+  "doi": "10.1016/j.ast.2021.106727",
+  "cites": 167
+ },
+ {
+  "paper_id": "0170_2021_AST",
+  "file": "0170_2021_AST.pdf",
+  "journal": "AST",
+  "year": 2021,
+  "title": "Distributed sliding mode control for time-varying formation tracking of multi-UAV system with a dynamic leader",
+  "doi": "10.1016/j.ast.2021.106549",
+  "cites": 170
+ },
+ {
+  "paper_id": "0171_2020_AST",
+  "file": "0171_2020_AST.pdf",
+  "journal": "AST",
+  "year": 2020,
+  "title": "A formation maintenance and reconstruction method of UAV swarm based on distributed control",
+  "doi": "10.1016/j.ast.2020.105981",
+  "cites": 171
+ },
+ {
+  "paper_id": "0172_2020_AST",
+  "file": "0172_2020_AST.pdf",
+  "journal": "AST",
+  "year": 2020,
+  "title": "Active fault-tolerant control for a quadrotor helicopter against actuator faults and model uncertainties",
+  "doi": "10.1016/j.ast.2020.105745",
+  "cites": 172
+ },
+ {
+  "paper_id": "0181_2009_AST",
+  "file": "0181_2009_AST.pdf",
+  "journal": "AST",
+  "year": 2009,
+  "title": "Stabilization of the attitude of a rigid spacecraft with external disturbances using finite-time control techniques",
+  "doi": "10.1016/j.ast.2009.05.001",
+  "cites": 181
+ },
+ {
+  "paper_id": "0189_2014_AST",
+  "file": "0189_2014_AST.pdf",
+  "journal": "AST",
+  "year": 2014,
+  "title": "Disturbance observer based finite-time attitude control for rigid spacecraft under input saturation",
+  "doi": "10.1016/j.ast.2014.08.009",
+  "cites": 189
+ },
+ {
+  "paper_id": "0196_2018_AST",
+  "file": "0196_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "Continuous finite-time extended state observer based fault tolerant control for attitude stabilization",
+  "doi": "10.1016/j.ast.2018.10.006",
+  "cites": 196
+ },
+ {
+  "paper_id": "0199_2020_AST",
+  "file": "0199_2020_AST.pdf",
+  "journal": "AST",
+  "year": 2020,
+  "title": "Nonsingular terminal sliding mode control for a quadrotor UAV with a total rotor failure",
+  "doi": "10.1016/j.ast.2020.105716",
+  "cites": 199
+ },
+ {
+  "paper_id": "0204_2016_AST",
+  "file": "0204_2016_AST.pdf",
+  "journal": "AST",
+  "year": 2016,
+  "title": "Attitude regulation for unmanned quadrotors using adaptive fuzzy gain-scheduling sliding mode control",
+  "doi": "10.1016/j.ast.2016.04.005",
+  "cites": 204
+ },
+ {
+  "paper_id": "0204_2018_AST",
+  "file": "0204_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "Fixed-time extended state observer based non-singular fast terminal sliding mode control for a VTVL reusable launch vehicle",
+  "doi": "10.1016/j.ast.2018.08.028",
+  "cites": 204
+ },
+ {
+  "paper_id": "0205_2020_AST",
+  "file": "0205_2020_AST.pdf",
+  "journal": "AST",
+  "year": 2020,
+  "title": "Reinforcement learning in dual-arm trajectory planning for a free-floating space robot",
+  "doi": "10.1016/j.ast.2019.105657",
+  "cites": 205
+ },
+ {
+  "paper_id": "0206_2017_AST",
+  "file": "0206_2017_AST.pdf",
+  "journal": "AST",
+  "year": 2017,
+  "title": "Three-dimensional cooperative guidance law for multiple missiles with finite-time convergence",
+  "doi": "10.1016/j.ast.2017.04.007",
+  "cites": 206
+ },
+ {
+  "paper_id": "0208_2015_AST",
+  "file": "0208_2015_AST.pdf",
+  "journal": "AST",
+  "year": 2015,
+  "title": "Real-time path planning of unmanned aerial vehicle for target tracking and obstacle avoidance in complex dynamic environment",
+  "doi": "10.1016/j.ast.2015.09.037",
+  "cites": 208
+ },
+ {
+  "paper_id": "0210_2017_AST",
+  "file": "0210_2017_AST.pdf",
+  "journal": "AST",
+  "year": 2017,
+  "title": "Distributed trajectory optimization for multiple solar-powered UAVs target tracking in urban environment by Adaptive Grasshopper Optimization Algorithm",
+  "doi": "10.1016/j.ast.2017.08.037",
+  "cites": 210
+ },
+ {
+  "paper_id": "0218_2018_AST",
+  "file": "0218_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "Cooperative load transportation using multiple UAVs",
+  "doi": "10.1016/j.ast.2018.10.027",
+  "cites": 218
+ },
+ {
+  "paper_id": "0221_2007_AST",
+  "file": "0221_2007_AST.pdf",
+  "journal": "AST",
+  "year": 2007,
+  "title": "Robust controllers design with finite time convergence for rigid spacecraft attitude tracking control",
+  "doi": "10.1016/j.ast.2007.08.001",
+  "cites": 221
+ },
+ {
+  "paper_id": "0243_2006_AST",
+  "file": "0243_2006_AST.pdf",
+  "journal": "AST",
+  "year": 2006,
+  "title": "An integrated GPS/MEMS-IMU navigation system for an autonomous helicopter",
+  "doi": "10.1016/j.ast.2006.04.002",
+  "cites": 243
+ },
+ {
+  "paper_id": "0247_2020_AST",
+  "file": "0247_2020_AST.pdf",
+  "journal": "AST",
+  "year": 2020,
+  "title": "An intelligent cooperative mission planning scheme of UAV swarm in uncertain dynamic environment",
+  "doi": "10.1016/j.ast.2020.105826",
+  "cites": 247
+ },
+ {
+  "paper_id": "0259_2018_AST",
+  "file": "0259_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "Cooperative search-attack mission planning for multi-UAV based on intelligent self-organized algorithm",
+  "doi": "10.1016/j.ast.2018.01.035",
+  "cites": 259
+ },
+ {
+  "paper_id": "0269_2010_AST",
+  "file": "0269_2010_AST.pdf",
+  "journal": "AST",
+  "year": 2010,
+  "title": "Optimization-based alignment for inertial navigation systems: Theory and algorithm",
+  "doi": "10.1016/j.ast.2010.05.004",
+  "cites": 269
+ },
+ {
+  "paper_id": "0288_2019_AST",
+  "file": "0288_2019_AST.pdf",
+  "journal": "AST",
+  "year": 2019,
+  "title": "Neural network-based adaptive sliding mode control design for position and attitude control of a quadrotor UAV",
+  "doi": "10.1016/j.ast.2019.04.055",
+  "cites": 288
+ },
+ {
+  "paper_id": "0297_2018_AST",
+  "file": "0297_2018_AST.pdf",
+  "journal": "AST",
+  "year": 2018,
+  "title": "A novel control scheme for quadrotor UAV based upon active disturbance rejection control",
+  "doi": "10.1016/j.ast.2018.06.017",
+  "cites": 297
+ },
+ {
+  "paper_id": "0300_2017_AST",
+  "file": "0300_2017_AST.pdf",
+  "journal": "AST",
+  "year": 2017,
+  "title": "Integral backstepping sliding mode control for quadrotor helicopter under external uncertain disturbances",
+  "doi": "10.1016/j.ast.2017.05.022",
+  "cites": 300
+ },
+ {
+  "paper_id": "0359_2019_AST",
+  "file": "0359_2019_AST.pdf",
+  "journal": "AST",
+  "year": 2019,
+  "title": "Robust adaptive backstepping fast terminal sliding mode controller for uncertain quadrotor UAV",
+  "doi": "10.1016/j.ast.2019.105306",
+  "cites": 359
+ },
+ {
+  "paper_id": "0101_2012_AUT",
+  "file": "0101_2012_AUT.pdf",
+  "journal": "AUT",
+  "year": 2012,
+  "title": "Integrated guidance and control for dual-control missiles based on small-gain theorem",
+  "doi": "10.1016/j.automatica.2012.06.084",
+  "cites": 101
+ },
+ {
+  "paper_id": "0102_2022_AUT",
+  "file": "0102_2022_AUT.pdf",
+  "journal": "AUT",
+  "year": 2022,
+  "title": "Adaptive quantized fault-tolerant control of a 2-DOF helicopter system with actuator fault and unknown dead zone",
+  "doi": "10.1016/j.automatica.2022.110792",
+  "cites": 102
+ },
+ {
+  "paper_id": "0103_2015_AUT",
+  "file": "0103_2015_AUT.pdf",
+  "journal": "AUT",
+  "year": 2015,
+  "title": "Inertia-free fault-tolerant spacecraft attitude tracking using control allocation",
+  "doi": "10.1016/j.automatica.2015.09.027",
+  "cites": 103
+ },
+ {
+  "paper_id": "0104_2019_AUT",
+  "file": "0104_2019_AUT.pdf",
+  "journal": "AUT",
+  "year": 2019,
+  "title": "A nonlinear observer-based approach to fault detection, isolation and estimation for satellite formation flight application",
+  "doi": "10.1016/j.automatica.2019.06.007",
+  "cites": 104
+ },
+ {
+  "paper_id": "0105_2018_AUT",
+  "file": "0105_2018_AUT.pdf",
+  "journal": "AUT",
+  "year": 2018,
+  "title": "Rigid-body attitude stabilization with attitude and angular rate constraints",
+  "doi": "10.1016/j.automatica.2017.12.029",
+  "cites": 105
+ },
+ {
+  "paper_id": "0109_2014_AUT",
+  "file": "0109_2014_AUT.pdf",
+  "journal": "AUT",
+  "year": 2014,
+  "title": "Rigid body attitude estimation based on the Lagrange–d’Alembert principle",
+  "doi": "10.1016/j.automatica.2014.08.010",
+  "cites": 109
+ },
+ {
+  "paper_id": "0110_2010_AUT",
+  "file": "0110_2010_AUT.pdf",
+  "journal": "AUT",
+  "year": 2010,
+  "title": "Path following for the PVTOL aircraft",
+  "doi": "10.1016/j.automatica.2010.05.014",
+  "cites": 110
+ },
+ {
+  "paper_id": "0114_2010_AUT",
+  "file": "0114_2010_AUT.pdf",
+  "journal": "AUT",
+  "year": 2010,
+  "title": "Range-only measurements based target following for wheeled mobile robots",
+  "doi": "10.1016/j.automatica.2010.10.025",
+  "cites": 114
+ },
+ {
+  "paper_id": "0115_2014_AUT",
+  "file": "0115_2014_AUT.pdf",
+  "journal": "AUT",
+  "year": 2014,
+  "title": "Globally exponentially stable attitude and gyro bias estimation with application to GNSS/INS integration",
+  "doi": "10.1016/j.automatica.2014.10.076",
+  "cites": 115
+ },
+ {
+  "paper_id": "0116_2012_AUT",
+  "file": "0116_2012_AUT.pdf",
+  "journal": "AUT",
+  "year": 2012,
+  "title": "Relay pursuit of a maneuvering target using dynamic Voronoi diagrams",
+  "doi": "10.1016/j.automatica.2012.06.003",
+  "cites": 116
+ },
+ {
+  "paper_id": "0141_2016_AUT",
+  "file": "0141_2016_AUT.pdf",
+  "journal": "AUT",
+  "year": 2016,
+  "title": "Continuous-time model predictive control of under-actuated spacecraft with bounded control torques",
+  "doi": "10.1016/j.automatica.2016.09.024",
+  "cites": 141
+ },
+ {
+  "paper_id": "0141_2019_AUT",
+  "file": "0141_2019_AUT.pdf",
+  "journal": "AUT",
+  "year": 2019,
+  "title": "Event-triggered cooperative unscented Kalman filtering and its application in multi-UAV systems",
+  "doi": "10.1016/j.automatica.2019.03.029",
+  "cites": 141
+ },
+ {
+  "paper_id": "0162_2019_AUT",
+  "file": "0162_2019_AUT.pdf",
+  "journal": "AUT",
+  "year": 2019,
+  "title": "Fixed-time attitude tracking control for rigid spacecraft",
+  "doi": "10.1016/j.automatica.2019.108792",
+  "cites": 162
+ },
+ {
+  "paper_id": "0170_2009_AUT",
+  "file": "0170_2009_AUT.pdf",
+  "journal": "AUT",
+  "year": 2009,
+  "title": "Design and implementation of an autonomous flight control law for a UAV helicopter",
+  "doi": "10.1016/j.automatica.2009.06.016",
+  "cites": 170
+ },
+ {
+  "paper_id": "0176_2016_AUT",
+  "file": "0176_2016_AUT.pdf",
+  "journal": "AUT",
+  "year": 2016,
+  "title": "Multi-player pursuit–evasion games with one superior evader",
+  "doi": "10.1016/j.automatica.2016.04.012",
+  "cites": 176
+ },
+ {
+  "paper_id": "0180_2013_AUT",
+  "file": "0180_2013_AUT.pdf",
+  "journal": "AUT",
+  "year": 2013,
+  "title": "Attitude synchronization control for a group of flexible spacecraft",
+  "doi": "10.1016/j.automatica.2013.11.022",
+  "cites": 180
+ },
+ {
+  "paper_id": "0183_2013_AUT",
+  "file": "0183_2013_AUT.pdf",
+  "journal": "AUT",
+  "year": 2013,
+  "title": "Immersion and invariance based command-filtered adaptive backstepping control of VTOL vehicles",
+  "doi": "10.1016/j.automatica.2013.03.019",
+  "cites": 183
+ },
+ {
+  "paper_id": "0206_2019_AUT",
+  "file": "0206_2019_AUT.pdf",
+  "journal": "AUT",
+  "year": 2019,
+  "title": "A differential game for cooperative target defense",
+  "doi": "10.1016/j.automatica.2018.12.034",
+  "cites": 206
+ },
+ {
+  "paper_id": "0223_2007_AUT",
+  "file": "0223_2007_AUT.pdf",
+  "journal": "AUT",
+  "year": 2007,
+  "title": "Robust full degree-of-freedom tracking control of a helicopter",
+  "doi": "10.1016/j.automatica.2007.03.028",
+  "cites": 223
+ },
+ {
+  "paper_id": "0230_2008_AUT",
+  "file": "0230_2008_AUT.pdf",
+  "journal": "AUT",
+  "year": 2008,
+  "title": "Spacecraft coordination control in 6DOF: Integrator backstepping vs passivity-based control",
+  "doi": "10.1016/j.automatica.2008.04.019",
+  "cites": 230
+ },
+ {
+  "paper_id": "0230_2010_AUT",
+  "file": "0230_2010_AUT.pdf",
+  "journal": "AUT",
+  "year": 2010,
+  "title": "Global trajectory tracking control of VTOL-UAVs without linear velocity measurements",
+  "doi": "10.1016/j.automatica.2010.03.010",
+  "cites": 230
+ },
+ {
+  "paper_id": "0247_2012_AUT",
+  "file": "0247_2012_AUT.pdf",
+  "journal": "AUT",
+  "year": 2012,
+  "title": "Adaptive restricted trajectory tracking for a non-minimum phase hypersonic vehicle model",
+  "doi": "10.1016/j.automatica.2012.04.006",
+  "cites": 247
+ },
+ {
+  "paper_id": "0253_2014_AUT",
+  "file": "0253_2014_AUT.pdf",
+  "journal": "AUT",
+  "year": 2014,
+  "title": "The leader-following attitude control of multiple rigid spacecraft systems",
+  "doi": "10.1016/j.automatica.2014.01.003",
+  "cites": 253
+ },
+ {
+  "paper_id": "0256_2016_AUT",
+  "file": "0256_2016_AUT.pdf",
+  "journal": "AUT",
+  "year": 2016,
+  "title": "Distributed finite-time velocity-free attitude coordination control for spacecraft formations",
+  "doi": "10.1016/j.automatica.2015.12.029",
+  "cites": 256
+ },
+ {
+  "paper_id": "0372_2011_AUT",
+  "file": "0372_2011_AUT.pdf",
+  "journal": "AUT",
+  "year": 2011,
+  "title": "Formation control of VTOL Unmanned Aerial Vehicles with communication delays",
+  "doi": "10.1016/j.automatica.2011.08.042",
+  "cites": 372
+ },
+ {
+  "paper_id": "0408_2007_AUT",
+  "file": "0408_2007_AUT.pdf",
+  "journal": "AUT",
+  "year": 2007,
+  "title": "Adaptive actuator failure compensation for nonlinear MIMO systems with an aircraft control application",
+  "doi": "10.1016/j.automatica.2007.03.019",
+  "cites": 408
+ },
+ {
+  "paper_id": "0516_2013_AUT",
+  "file": "0516_2013_AUT.pdf",
+  "journal": "AUT",
+  "year": 2013,
+  "title": "Adaptive attitude tracking control for rigid spacecraft with finite-time convergence",
+  "doi": "10.1016/j.automatica.2013.09.001",
+  "cites": 516
+ },
+ {
+  "paper_id": "0729_2007_AUT",
+  "file": "0729_2007_AUT.pdf",
+  "journal": "AUT",
+  "year": 2007,
+  "title": "Smooth second-order sliding modes: Missile guidance application",
+  "doi": "10.1016/j.automatica.2007.01.008",
+  "cites": 729
+ },
+ {
+  "paper_id": "0896_2009_AUT",
+  "file": "0896_2009_AUT.pdf",
+  "journal": "AUT",
+  "year": 2009,
+  "title": "An integral predictive/nonlinear H ∞ control structure for a quadrotor helicopter",
+  "doi": "10.1016/j.automatica.2009.10.018",
+  "cites": 896
+ },
+ {
+  "paper_id": "0005_2022_JGCD",
+  "file": "0005_2022_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2022,
+  "title": "Low-Thrust Guidance for Geocentric Transfers Using Single-Rotation-Axis Steering",
+  "doi": "10.2514/1.G006759",
+  "cites": 5
+ },
+ {
+  "paper_id": "0064_2007_JGCD",
+  "file": "0064_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Near-Optimal Very Low-Thrust Earth-Orbit Transfers and Guidance Schemes",
+  "doi": "10.2514/1.24836",
+  "cites": 64
+ },
+ {
+  "paper_id": "0101_2008_JGCD",
+  "file": "0101_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Multiple Method 2-D Trajectory Optimization Satisfying Waypoints and No-Fly Zone Constraints",
+  "doi": "10.2514/1.32354",
+  "cites": 101
+ },
+ {
+  "paper_id": "0101_2011_JGCD",
+  "file": "0101_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Derivative-Free Model Reference Adaptive Control",
+  "doi": "10.2514/1.53234",
+  "cites": 101
+ },
+ {
+  "paper_id": "0101_2015_JGCD",
+  "file": "0101_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Spacecraft Attitude Control with Input Quantization",
+  "doi": "10.2514/1.g001427",
+  "cites": 101
+ },
+ {
+  "paper_id": "0101_2017_JGCD",
+  "file": "0101_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Survey of Station-Keeping Techniques for Libration Point Orbits",
+  "doi": "10.2514/1.g001850",
+  "cites": 101
+ },
+ {
+  "paper_id": "0101_2018_JGCD",
+  "file": "0101_2018_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2018,
+  "title": "Anti-Unwinding Attitude Control of Spacecraft with Forbidden Pointing Constraints",
+  "doi": "10.2514/1.g003606",
+  "cites": 101
+ },
+ {
+  "paper_id": "0101_2018_JGCD_2",
+  "file": "0101_2018_JGCD_2.pdf",
+  "journal": "JGCD",
+  "year": 2018,
+  "title": "Nonsingular Sliding-Mode Control for Field-of-View Constrained Impact Time Guidance",
+  "doi": "10.2514/1.g003146",
+  "cites": 101
+ },
+ {
+  "paper_id": "0102_2010_JGCD",
+  "file": "0102_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Fault Tolerant Reconfigurable Satellite Formations Using Adaptive Variable Structure Techniques",
+  "doi": "10.2514/1.38580",
+  "cites": 102
+ },
+ {
+  "paper_id": "0102_2014_JGCD",
+  "file": "0102_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Explicit Model Predictive Control Approach for Low-Thrust Spacecraft Proximity Operations",
+  "doi": "10.2514/1.g000477",
+  "cites": 102
+ },
+ {
+  "paper_id": "0102_2017_JGCD",
+  "file": "0102_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Curvature-Constrained Lyapunov Vector Field for Standoff Target Tracking",
+  "doi": "10.2514/1.g002281",
+  "cites": 102
+ },
+ {
+  "paper_id": "0103_2007_JGCD",
+  "file": "0103_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Robust Attitude Tracking Control of Spacecraft in the Presence of Disturbances",
+  "doi": "10.2514/1.26230",
+  "cites": 103
+ },
+ {
+  "paper_id": "0103_2009_JGCD",
+  "file": "0103_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Optimal Orbital Rendezvous Maneuvering for Angles-Only Navigation",
+  "doi": "10.2514/1.45006",
+  "cites": 103
+ },
+ {
+  "paper_id": "0103_2014_JGCD",
+  "file": "0103_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Two-Line-Elements-Based Maneuver Detection Methods for Satellites in Low Earth Orbit",
+  "doi": "10.2514/1.61300",
+  "cites": 103
+ },
+ {
+  "paper_id": "0104_2007_JGCD",
+  "file": "0104_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Adaptive Variable Structure and Commanding Shaped Vibration Control of Flexible Spacecraft",
+  "doi": "10.2514/1.24441",
+  "cites": 104
+ },
+ {
+  "paper_id": "0104_2009_JGCD",
+  "file": "0104_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Autonomous Navigation in Three-Dimensional Urban Environments Using Wide-Field Integration of Optic Flow",
+  "doi": "10.2514/1.43778",
+  "cites": 104
+ },
+ {
+  "paper_id": "0105_2009_JGCD",
+  "file": "0105_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Attitude Determination from Light Curves",
+  "doi": "10.2514/1.44254",
+  "cites": 105
+ },
+ {
+  "paper_id": "0105_2009_JGCD_2",
+  "file": "0105_2009_JGCD_2.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Nonlinear Hierarchical Flight Controller for Unmanned Rotorcraft: Design, Stability, and Experiments",
+  "doi": "10.2514/1.43768",
+  "cites": 105
+ },
+ {
+  "paper_id": "0105_2012_JGCD",
+  "file": "0105_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Analytical Nonlinear Propagation of Uncertainty in the Two-Body Problem",
+  "doi": "10.2514/1.54385",
+  "cites": 105
+ },
+ {
+  "paper_id": "0105_2016_JGCD",
+  "file": "0105_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Verification of a Fully Numerical Entry Guidance Algorithm",
+  "doi": "10.2514/1.g000327",
+  "cites": 105
+ },
+ {
+  "paper_id": "0105_2017_JGCD",
+  "file": "0105_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Rapid Generation of Time-Optimal Trajectories for Asteroid Landing via Convex Optimization",
+  "doi": "10.2514/1.g002170",
+  "cites": 105
+ },
+ {
+  "paper_id": "0106_2007_JGCD",
+  "file": "0106_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Gauss's Variational Equation-Based Dynamics and Control for Formation Flying Spacecraft",
+  "doi": "10.2514/1.22649",
+  "cites": 106
+ },
+ {
+  "paper_id": "0106_2008_JGCD",
+  "file": "0106_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Optimal Feedback Control: Foundations, Examples, and Experimental Results for a New Approach",
+  "doi": "10.2514/1.29532",
+  "cites": 106
+ },
+ {
+  "paper_id": "0106_2013_JGCD",
+  "file": "0106_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Guidance and Control Design for a Class of Spin-Stabilized Fin-Controlled Projectiles",
+  "doi": "10.2514/1.56520",
+  "cites": 106
+ },
+ {
+  "paper_id": "0106_2013_JGCD_2",
+  "file": "0106_2013_JGCD_2.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Modified Command to Line-of-Sight Intercept Guidance for Aircraft Defense",
+  "doi": "10.2514/1.58566",
+  "cites": 106
+ },
+ {
+  "paper_id": "0106_2020_JGCD",
+  "file": "0106_2020_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2020,
+  "title": "Hop Reachable Domain on Irregularly Shaped Asteroids",
+  "doi": "10.2514/1.g004682",
+  "cites": 106
+ },
+ {
+  "paper_id": "0107_2008_JGCD",
+  "file": "0107_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Development of an Active Fault-Tolerant Flight Control Strategy",
+  "doi": "10.2514/1.30551",
+  "cites": 107
+ },
+ {
+  "paper_id": "0107_2008_JGCD_2",
+  "file": "0107_2008_JGCD_2.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Dynamics and Control of Gravity Tractor Spacecraft for Asteroid Deflection",
+  "doi": "10.2514/1.32735",
+  "cites": 107
+ },
+ {
+  "paper_id": "0107_2013_JGCD",
+  "file": "0107_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Applications of Generalized Zero-Effort-Miss/Zero-Effort-Velocity Feedback Guidance Algorithm",
+  "doi": "10.2514/1.58099",
+  "cites": 107
+ },
+ {
+  "paper_id": "0107_2017_JGCD",
+  "file": "0107_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Adaptive Impact Time Control Via Look-Angle Shaping Under Varying Velocity",
+  "doi": "10.2514/1.g002981",
+  "cites": 107
+ },
+ {
+  "paper_id": "0108_2010_JGCD",
+  "file": "0108_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Control of Electromagnetic Satellite Formations in Near-Earth Orbits",
+  "doi": "10.2514/1.47637",
+  "cites": 108
+ },
+ {
+  "paper_id": "0109_2006_JGCD",
+  "file": "0109_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Design and Flight Testing of an H00 Controller for a Robotic Helicopter",
+  "doi": "10.2514/1.15796",
+  "cites": 109
+ },
+ {
+  "paper_id": "0109_2009_JGCD",
+  "file": "0109_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Multiple-Model Adaptive Fault-Tolerant Control of a Planetary Lander",
+  "doi": "10.2514/1.42719",
+  "cites": 109
+ },
+ {
+  "paper_id": "0110_2012_JGCD",
+  "file": "0110_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Attitude-Independent Magnetometer Calibration with Time-Varying Bias",
+  "doi": "10.2514/1.56726",
+  "cites": 110
+ },
+ {
+  "paper_id": "0110_2013_JGCD",
+  "file": "0110_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Time-Critical Cooperative Path Following of Multiple Unmanned Aerial Vehicles over Time-Varying Networks",
+  "doi": "10.2514/1.56538",
+  "cites": 110
+ },
+ {
+  "paper_id": "0110_2016_JGCD",
+  "file": "0110_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Impact Time and Angle Control Based on Constrained Optimal Solutions",
+  "doi": "10.2514/1.g000414",
+  "cites": 110
+ },
+ {
+  "paper_id": "0110_2016_JGCD_2",
+  "file": "0110_2016_JGCD_2.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Solar-Sail Trajectory Design for a Multiple Near-Earth-Asteroid Rendezvous Mission",
+  "doi": "10.2514/1.g000470",
+  "cites": 110
+ },
+ {
+  "paper_id": "0111_2010_JGCD",
+  "file": "0111_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Distributed Control of Spacecraft Formations via Cyclic Pursuit: Theory and Experiments",
+  "doi": "10.2514/1.46511",
+  "cites": 111
+ },
+ {
+  "paper_id": "0111_2010_JGCD_2",
+  "file": "0111_2010_JGCD_2.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Modeling and Model Reference Adaptive Control of Aircraft with Asymmetric Damage",
+  "doi": "10.2514/1.47996",
+  "cites": 111
+ },
+ {
+  "paper_id": "0111_2014_JGCD",
+  "file": "0111_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Robust Saturated Finite Time Output Feedback Attitude Stabilization for Rigid Spacecraft",
+  "doi": "10.2514/1.g000153",
+  "cites": 111
+ },
+ {
+  "paper_id": "0111_2021_JGCD",
+  "file": "0111_2021_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2021,
+  "title": "Nonlinear Optimal Impact-Angle-Constrained Guidance with Large Initial Heading Error",
+  "doi": "10.2514/1.g005868",
+  "cites": 111
+ },
+ {
+  "paper_id": "0112_2008_JGCD",
+  "file": "0112_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Skip Entry Trajectory Planning and Guidance",
+  "doi": "10.2514/1.35055",
+  "cites": 112
+ },
+ {
+  "paper_id": "0112_2009_JGCD",
+  "file": "0112_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Motion and Parameter Estimation of Space Objects Using Laser-Vision Data",
+  "doi": "10.2514/1.37129",
+  "cites": 112
+ },
+ {
+  "paper_id": "0112_2009_JGCD_2",
+  "file": "0112_2009_JGCD_2.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Nonlinear Reconfiguring Flight Control Based on Online Physical Model Identification",
+  "doi": "10.2514/1.40788",
+  "cites": 112
+ },
+ {
+  "paper_id": "0113_2006_JGCD",
+  "file": "0113_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Optimal Fighter Pursuit-Evasion Maneuvers Found Via Two-Sided Optimization",
+  "doi": "10.2514/1.3960",
+  "cites": 113
+ },
+ {
+  "paper_id": "0113_2008_JGCD",
+  "file": "0113_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Optimal Impact Strategies for Asteroid Deflection",
+  "doi": "10.2514/1.33432",
+  "cites": "113"
+ },
+ {
+  "paper_id": "0113_2008_JGCD_2",
+  "file": "0113_2008_JGCD_2.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Nonlinear Dynamic Equations of Satellite Relative Motion Around an Oblate Earth",
+  "doi": "10.2514/1.33616",
+  "cites": 113
+ },
+ {
+  "paper_id": "0113_2017_JGCD",
+  "file": "0113_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Safety Control for Spacecraft Autonomous Rendezvous and Docking Under Motion Constraints",
+  "doi": "10.2514/1.g002322",
+  "cites": 113
+ },
+ {
+  "paper_id": "0113_2022_JGCD",
+  "file": "0113_2022_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2022,
+  "title": "Varying-Gain Proportional Navigation Guidance for Precise Impact Time Control",
+  "doi": "10.2514/1.g007174",
+  "cites": 113
+ },
+ {
+  "paper_id": "0114_2008_JGCD",
+  "file": "0114_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "On-Orbit Assembly Using Superquadric Potential Fields",
+  "doi": "10.2514/1.28865",
+  "cites": 114
+ },
+ {
+  "paper_id": "0114_2015_JGCD",
+  "file": "0114_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Extended Kalman Filter for Spacecraft Pose Estimation Using Dual Quaternions",
+  "doi": "10.2514/1.g000977",
+  "cites": 114
+ },
+ {
+  "paper_id": "0114_2021_JGCD",
+  "file": "0114_2021_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2021,
+  "title": "Impact-Angle-Constrained Cooperative Guidance for Salvo Attack",
+  "doi": "10.2514/1.g006342",
+  "cites": 114
+ },
+ {
+  "paper_id": "0115_2008_JGCD",
+  "file": "0115_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Rapid Optimal Multiburn Ascent Planning and Guidance",
+  "doi": "10.2514/1.36084",
+  "cites": 115
+ },
+ {
+  "paper_id": "0115_2008_JGCD_2",
+  "file": "0115_2008_JGCD_2.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Unmanned Aerial Vehicles Cooperative Tracking of Moving Ground Target in Urban Environments",
+  "doi": "10.2514/1.33721",
+  "cites": 115
+ },
+ {
+  "paper_id": "0115_2009_JGCD",
+  "file": "0115_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Numerical State-Dependent Riccati Equation Approach for Missile Integrated Guidance Control",
+  "doi": "10.2514/1.34291",
+  "cites": 115
+ },
+ {
+  "paper_id": "0115_2011_JGCD",
+  "file": "0115_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Fault-Tolerant Attitude Control for Flexible Spacecraft Without Angular Velocity Magnitude Measurement",
+  "doi": "10.2514/1.51148",
+  "cites": 115
+ },
+ {
+  "paper_id": "0115_2016_JGCD",
+  "file": "0115_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Double-Homotopy Method for Solving Optimal Control Problems",
+  "doi": "10.2514/1.g001553",
+  "cites": 115
+ },
+ {
+  "paper_id": "0115_2018_JGCD",
+  "file": "0115_2018_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2018,
+  "title": "Exploration of Alternative State Vector Choices for Low-Thrust Trajectory Optimization",
+  "doi": "10.2514/1.g003686",
+  "cites": 115
+ },
+ {
+  "paper_id": "0116_2008_JGCD",
+  "file": "0116_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Trajectory Optimization Using Multiresolution Techniques",
+  "doi": "10.2514/1.32220",
+  "cites": 116
+ },
+ {
+  "paper_id": "0116_2012_JGCD",
+  "file": "0116_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Magnetic Detumbling of a Rigid Spacecraft",
+  "doi": "10.2514/1.53074",
+  "cites": 116
+ },
+ {
+  "paper_id": "0116_2014_JGCD",
+  "file": "0116_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Accurate Time-to-Go Estimation for Proportional Navigation Guidance",
+  "doi": "10.2514/1.g000082",
+  "cites": 116
+ },
+ {
+  "paper_id": "0117_2006_JGCD",
+  "file": "0117_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Model-Predictive Dynamic Control Allocation Scheme for Reentry Vehicles",
+  "doi": "10.2514/1.25473",
+  "cites": 117
+ },
+ {
+  "paper_id": "0117_2008_JGCD",
+  "file": "0117_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Multicriteria Comparison Among Several Mitigation Strategies for Dangerous Near-Earth Objects",
+  "doi": "10.2514/1.36774",
+  "cites": 117
+ },
+ {
+  "paper_id": "0118_2006_JGCD",
+  "file": "0118_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Nonlinear Model Predictive Control Technique for Unmanned Air Vehicles",
+  "doi": "10.2514/1.21531",
+  "cites": 118
+ },
+ {
+  "paper_id": "0118_2013_JGCD",
+  "file": "0118_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Three-Player Pursuit and Evasion Conflict",
+  "doi": "10.2514/1.61832",
+  "cites": 118
+ },
+ {
+  "paper_id": "0118_2014_JGCD",
+  "file": "0118_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Generalized Model Predictive Static Programming and Angle-Constrained Guidance of Air-to-Ground Missiles",
+  "doi": "10.2514/1.g000038",
+  "cites": 118
+ },
+ {
+  "paper_id": "0119_2014_JGCD",
+  "file": "0119_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Optical Navigation Using Planet’s Centroid and Apparent Diameter in Image",
+  "doi": "10.2514/1.g000872",
+  "cites": 119
+ },
+ {
+  "paper_id": "0120_2016_JGCD",
+  "file": "0120_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Leader–Following Attitude Consensus for Spacecraft Formation with Rigid and Flexible Spacecraft",
+  "doi": "10.2514/1.g001273",
+  "cites": 120
+ },
+ {
+  "paper_id": "0121_2009_JGCD",
+  "file": "0121_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Modeling Human Multimodal Perception and Control Using Genetic Maximum Likelihood Estimation",
+  "doi": "10.2514/1.42843",
+  "cites": "121"
+ },
+ {
+  "paper_id": "0121_2014_JGCD",
+  "file": "0121_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Fractional-Order Tension Control Law for Deployment of Space Tether System",
+  "doi": "10.2514/1.g000496",
+  "cites": 121
+ },
+ {
+  "paper_id": "0122_2008_JGCD",
+  "file": "0122_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Efficient Nonlinear Actuator Fault Detection and Isolation System for Unmanned Aerial Vehicles",
+  "doi": "10.2514/1.31693",
+  "cites": 122
+ },
+ {
+  "paper_id": "0122_2015_JGCD",
+  "file": "0122_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Analysis of Two-Stage Proportional Navigation with Heading Constraints",
+  "doi": "10.2514/1.g001262",
+  "cites": 122
+ },
+ {
+  "paper_id": "0123_2007_JGCD",
+  "file": "0123_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Autonomous Interplanetary Orbit Determination Using Satellite-to-Satellite Tracking",
+  "doi": "10.2514/1.24574",
+  "cites": 123
+ },
+ {
+  "paper_id": "0126_2008_JGCD",
+  "file": "0126_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Correlation of Optical Observations of Objects in Earth Orbit",
+  "doi": "10.2514/1.36398",
+  "cites": 126
+ },
+ {
+  "paper_id": "0126_2009_JGCD",
+  "file": "0126_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Effect of Kinematic Rotation-Translation Coupling on Relative Spacecraft Translational Dynamics",
+  "doi": "10.2514/1.39320",
+  "cites": 126
+ },
+ {
+  "paper_id": "0131_2007_JGCD",
+  "file": "0131_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Optimal Path Planning with a Kinematic Airplane Model",
+  "doi": "10.2514/1.25042",
+  "cites": 131
+ },
+ {
+  "paper_id": "0131_2008_JGCD",
+  "file": "0131_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "On-Orbit Identification of Inertia Properties of Spacecraft Using a Robotic Arm",
+  "doi": "10.2514/1.35188",
+  "cites": 131
+ },
+ {
+  "paper_id": "0131_2010_JGCD",
+  "file": "0131_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Endgame Problem Part 2: Multibody Technique and the Tisserand-Poincare Graph",
+  "doi": "10.2514/1.44290",
+  "cites": 131
+ },
+ {
+  "paper_id": "0131_2015_JGCD",
+  "file": "0131_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Optimal Aerocapture Guidance",
+  "doi": "10.2514/1.g000713",
+  "cites": 131
+ },
+ {
+  "paper_id": "0131_2016_JGCD",
+  "file": "0131_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Contact Dynamics Modeling and Simulation of Tether Nets for Space-Debris Capture",
+  "doi": "10.2514/1.g000677",
+  "cites": 131
+ },
+ {
+  "paper_id": "0132_2015_JGCD",
+  "file": "0132_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Cooperative Strategies for Optimal Aircraft Defense from an Attacking Missile",
+  "doi": "10.2514/1.g001083",
+  "cites": 132
+ },
+ {
+  "paper_id": "0132_2022_JGCD",
+  "file": "0132_2022_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2022,
+  "title": "Fast Analysis of Multi-Asteroid Exploration Mission Using Multiple Electric Sails",
+  "doi": "10.2514/1.g006972",
+  "cites": 132
+ },
+ {
+  "paper_id": "0133_2018_JGCD",
+  "file": "0133_2018_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2018,
+  "title": "New Impact Time and Angle Guidance Strategy via Virtual Target Approach",
+  "doi": "10.2514/1.g003436",
+  "cites": 133
+ },
+ {
+  "paper_id": "0134_2010_JGCD",
+  "file": "0134_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Improved Shaping Approach to the Preliminary Design of Low-Thrust Trajectories",
+  "doi": "10.2514/1.50434",
+  "cites": 134
+ },
+ {
+  "paper_id": "0134_2013_JGCD",
+  "file": "0134_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Linear Quadratic Optimal Cooperative Strategies for Active Aircraft Protection",
+  "doi": "10.2514/1.58531",
+  "cites": 134
+ },
+ {
+  "paper_id": "0134_2020_JGCD",
+  "file": "0134_2020_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2020,
+  "title": "Dual Quaternion-Based Powered Descent Guidance with State-Triggered Constraints",
+  "doi": "10.2514/1.g004536",
+  "cites": "134"
+ },
+ {
+  "paper_id": "0135_2011_JGCD",
+  "file": "0135_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Lyapunov Differential Equation Approach to Elliptical Orbital Rendezvous with Constrained Controls",
+  "doi": "10.2514/1.52372",
+  "cites": 135
+ },
+ {
+  "paper_id": "0136_2015_JGCD",
+  "file": "0136_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Guidance, Navigation, and Control Technology Assessment for Future Planetary Science Missions",
+  "doi": "10.2514/1.g000525",
+  "cites": 136
+ },
+ {
+  "paper_id": "0137_2007_JGCD",
+  "file": "0137_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Real-Time Nonlinear Embedded Control for an Autonomous Quadrotor Helicopter",
+  "doi": "10.2514/1.27882",
+  "cites": 137
+ },
+ {
+  "paper_id": "0137_2009_JGCD",
+  "file": "0137_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "L1 Adaptive Output-Feedback Controller for Non-Strictly-Positive-Real Reference Systems: Missile Longitudinal Autopilot Design",
+  "doi": "10.2514/1.40877",
+  "cites": 137
+ },
+ {
+  "paper_id": "0138_2013_JGCD",
+  "file": "0138_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Asteroid Precision Landing via Multiple Sliding Surfaces Guidance Techniques",
+  "doi": "10.2514/1.58246",
+  "cites": 138
+ },
+ {
+  "paper_id": "0139_2012_JGCD",
+  "file": "0139_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Decentralized Finite Time Attitude Synchronization Control of Satellite Formation Flying",
+  "doi": "10.2514/1.56740",
+  "cites": 139
+ },
+ {
+  "paper_id": "0140_2007_JGCD",
+  "file": "0140_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Relative Angles-Only Navigation and Pose Estimation For Autonomous Orbital Rendezvous",
+  "doi": "10.2514/1.28216",
+  "cites": 140
+ },
+ {
+  "paper_id": "0140_2019_JGCD",
+  "file": "0140_2019_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2019,
+  "title": "Optimal Rocket Landing Guidance Using Convex Optimization and Model Predictive Control",
+  "doi": "10.2514/1.g003518",
+  "cites": 140
+ },
+ {
+  "paper_id": "0141_2008_JGCD",
+  "file": "0141_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Rendezvous Maneuvers of Multiple Spacecraft Using Differential Drag Under J2 Perturbation",
+  "doi": "10.2514/1.36362",
+  "cites": 141
+ },
+ {
+  "paper_id": "0142_2006_JGCD",
+  "file": "0142_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Trajectory Tracking Controller for Vision-Based Probe and Drogue Autonomous Aerial Refueling",
+  "doi": "10.2514/1.19694",
+  "cites": 142
+ },
+ {
+  "paper_id": "0142_2016_JGCD",
+  "file": "0142_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Implementation and Experimental Demonstration of Onboard Powered-Descent Guidance",
+  "doi": "10.2514/1.g000399",
+  "cites": 142
+ },
+ {
+  "paper_id": "0142_2019_JGCD",
+  "file": "0142_2019_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2019,
+  "title": "Generalized hp Pseudospectral-Convex Programming for Powered Descent and Landing",
+  "doi": "10.2514/1.g003731",
+  "cites": 142
+ },
+ {
+  "paper_id": "0143_2018_JGCD",
+  "file": "0143_2018_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2018,
+  "title": "Sliding-Mode Impact Time Guidance Law Design for Various Target Motions",
+  "doi": "10.2514/1.g003620",
+  "cites": 143
+ },
+ {
+  "paper_id": "0144_2012_JGCD",
+  "file": "0144_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Nonlinear Mapping of Uncertainties in Celestial Mechanics",
+  "doi": "10.2514/1.58068",
+  "cites": 144
+ },
+ {
+  "paper_id": "0144_2014_JGCD",
+  "file": "0144_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Fault-Tolerant Tracking Control of Spacecraft with Attitude-Only Measurement Under Actuator Failures",
+  "doi": "10.2514/1.61369",
+  "cites": 144
+ },
+ {
+  "paper_id": "0145_2007_JGCD",
+  "file": "0145_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Periodic Orbits Above the Ecliptic in the Solar-Sail Restricted Three-Body Problem",
+  "doi": "10.2514/1.26232",
+  "cites": 145
+ },
+ {
+  "paper_id": "0146_2006_JGCD",
+  "file": "0146_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Parametric Model and Optimal Control of Solar Sails with Optical Degradation",
+  "doi": "10.2514/1.20313",
+  "cites": 146
+ },
+ {
+  "paper_id": "0147_2008_JGCD",
+  "file": "0147_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Structured H-Infinity Command and Control-Loop Design for Unmanned Helicopters",
+  "doi": "10.2514/1.31377",
+  "cites": 147
+ },
+ {
+  "paper_id": "0148_2010_JGCD",
+  "file": "0148_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Low-Thrust Transfers in the Earth-Moon System, Including Applications to Libration Point Orbits",
+  "doi": "10.2514/1.43179",
+  "cites": 148
+ },
+ {
+  "paper_id": "0148_2011_JGCD",
+  "file": "0148_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Decentralized Robust Adaptive Control for Attitude Synchronization Under Directed Communication Topology",
+  "doi": "10.2514/1.50189",
+  "cites": 148
+ },
+ {
+  "paper_id": "0148_2013_JGCD",
+  "file": "0148_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Adaptive Reactionless Motion and Parameter Identification in Postcapture of Space Debris",
+  "doi": "10.2514/1.57856",
+  "cites": 148
+ },
+ {
+  "paper_id": "0149_2006_JGCD",
+  "file": "0149_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Necessary and Sufficient Conditions for H-Infinity Static Output-Feedback Control",
+  "doi": "10.2514/1.16794",
+  "cites": 149
+ },
+ {
+  "paper_id": "0149_2013_JGCD",
+  "file": "0149_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Kalman Filter-Based Integrity Monitoring Against Sensor Faults",
+  "doi": "10.2514/1.59480",
+  "cites": 149
+ },
+ {
+  "paper_id": "0150_2006_JGCD",
+  "file": "0150_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Modeling Air Combat by a Moving Horizon Influence Diagram Game",
+  "doi": "10.2514/1.17168",
+  "cites": 150
+ },
+ {
+  "paper_id": "0150_2018_JGCD",
+  "file": "0150_2018_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2018,
+  "title": "Fuel-Optimal Rocket Landing with Aerodynamic Controls",
+  "doi": "10.2514/1.g003537",
+  "cites": 150
+ },
+ {
+  "paper_id": "0151_2012_JGCD",
+  "file": "0151_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Orbit Mechanics About Asteroids and Comets",
+  "doi": "10.2514/1.57247",
+  "cites": 151
+ },
+ {
+  "paper_id": "0151_2015_JGCD",
+  "file": "0151_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Cooperative Optimal Guidance Laws for Imposing a Relative Intercept Angle",
+  "doi": "10.2514/1.g000568",
+  "cites": 151
+ },
+ {
+  "paper_id": "0151_2021_JGCD",
+  "file": "0151_2021_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2021,
+  "title": "Real-Time Guidance for Low-Thrust Transfers Using Deep Neural Networks",
+  "doi": "10.2514/1.g005254",
+  "cites": "151"
+ },
+ {
+  "paper_id": "0152_2007_JGCD",
+  "file": "0152_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Autonomous and Distributed Motion Planning for Satellite Swarm",
+  "doi": "10.2514/1.22736",
+  "cites": 152
+ },
+ {
+  "paper_id": "0153_2008_JGCD",
+  "file": "0153_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Nonlinear Control of Motion Synchronization for Satellite Proximity Operations",
+  "doi": "10.2514/1.34248",
+  "cites": 153
+ },
+ {
+  "paper_id": "0153_2012_JGCD",
+  "file": "0153_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Swarm-Keeping Strategies for Spacecraft Under J2 and Atmospheric Drag Perturbations",
+  "doi": "10.2514/1.55705",
+  "cites": "153"
+ },
+ {
+  "paper_id": "0153_2016_JGCD",
+  "file": "0153_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Constrained Autonomous Precision Landing via Dual Quaternions and Model Predictive Control",
+  "doi": "10.2514/1.g001879",
+  "cites": 153
+ },
+ {
+  "paper_id": "0154_2011_JGCD",
+  "file": "0154_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Line-of-Sight Interceptor Guidance for Defending an Aircraft",
+  "doi": "10.2514/1.50572",
+  "cites": 154
+ },
+ {
+  "paper_id": "0155_2017_JGCD",
+  "file": "0155_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "New State Transition Matrices for Spacecraft Relative Motion in Perturbed Orbits",
+  "doi": "10.2514/1.g002409",
+  "cites": 155
+ },
+ {
+  "paper_id": "0156_2012_JGCD",
+  "file": "0156_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Finite-Time Control for Spacecraft Formation with Dual-Number-Based Description",
+  "doi": "10.2514/1.54277",
+  "cites": 156
+ },
+ {
+  "paper_id": "0159_2015_JGCD",
+  "file": "0159_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Adaptive Postcapture Backstepping Control for Tumbling Tethered Space Robot–Target Combination",
+  "doi": "10.2514/1.g001309",
+  "cites": 159
+ },
+ {
+  "paper_id": "0160_2011_JGCD",
+  "file": "0160_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Survey of Highly Non-Keplerian Orbits with Low-Thrust Propulsion",
+  "doi": "10.2514/1.52133",
+  "cites": 160
+ },
+ {
+  "paper_id": "0160_2017_JGCD",
+  "file": "0160_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Polynomial Shaping of the Look Angle for Impact-Time Control",
+  "doi": "10.2514/1.g002751",
+  "cites": 160
+ },
+ {
+  "paper_id": "0162_2014_JGCD",
+  "file": "0162_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Asymptotic Tracking Control for Spacecraft Formation Flying with Decentralized Collision Avoidance",
+  "doi": "10.2514/1.g000101",
+  "cites": 162
+ },
+ {
+  "paper_id": "0162_2016_JGCD",
+  "file": "0162_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Enhanced Smoothing Technique for Indirect Optimization of Minimum-Fuel Low-Thrust Trajectories",
+  "doi": "10.2514/1.g000379",
+  "cites": 162
+ },
+ {
+  "paper_id": "0163_2011_JGCD",
+  "file": "0163_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Optimal Rendezvous Trajectories of a Controlled Spacecraft and a Tumbling Object",
+  "doi": "10.2514/1.47645",
+  "cites": 163
+ },
+ {
+  "paper_id": "0164_2006_JGCD",
+  "file": "0164_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Combined Feedback Linearization and Constrained Model Predictive Control for Entry Flight",
+  "doi": "10.2514/1.14511",
+  "cites": 164
+ },
+ {
+  "paper_id": "0167_2012_JGCD",
+  "file": "0167_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Automated Mission Planning via Evolutionary Algorithms",
+  "doi": "10.2514/1.54101",
+  "cites": 167
+ },
+ {
+  "paper_id": "0167_2014_JGCD",
+  "file": "0167_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Adaptive Attitude-Tracking Control of Spacecraft with Uncertain Time-Varying Inertia Parameters",
+  "doi": "10.2514/1.g000457",
+  "cites": 167
+ },
+ {
+  "paper_id": "0169_2014_JGCD",
+  "file": "0169_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Switched-Gain Guidance for Impact Angle Control Under Physical Constraints",
+  "doi": "10.2514/1.g000766",
+  "cites": 169
+ },
+ {
+  "paper_id": "0170_2007_JGCD",
+  "file": "0170_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Integrated Sliding Mode Autopilot-Guidance for Dual-Control Missiles",
+  "doi": "10.2514/1.24953",
+  "cites": 170
+ },
+ {
+  "paper_id": "0172_2015_JGCD",
+  "file": "0172_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Lyapunov-Based Guidance Law for Impact Time Control and Simultaneous Arrival",
+  "doi": "10.2514/1.g001349",
+  "cites": 172
+ },
+ {
+  "paper_id": "0173_2012_JGCD",
+  "file": "0173_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Impact-Angle-Constrained Suboptimal Model Predictive Static Programming Guidance of Air-to-Ground Missiles",
+  "doi": "10.2514/1.53647",
+  "cites": 173
+ },
+ {
+  "paper_id": "0175_2017_JGCD",
+  "file": "0175_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Propellant-Optimal Powered Descent Guidance",
+  "doi": "10.2514/1.g003243",
+  "cites": 175
+ },
+ {
+  "paper_id": "0176_2009_JGCD",
+  "file": "0176_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Backstepping Control Design with Actuator Torque Bound for Spacecraft Attitude Maneuver",
+  "doi": "10.2514/1.45541",
+  "cites": 176
+ },
+ {
+  "paper_id": "0177_2008_JGCD",
+  "file": "0177_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "High-Performance Spacecraft Adaptive Attitude-Tracking Control Through Attracting-Manifold Design",
+  "doi": "10.2514/1.33308",
+  "cites": 177
+ },
+ {
+  "paper_id": "0178_2006_JGCD",
+  "file": "0178_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Circular-Navigation-Guidance Law for Precision Missile/Target Engagements",
+  "doi": "10.2514/1.13275",
+  "cites": 178
+ },
+ {
+  "paper_id": "0178_2008_JGCD",
+  "file": "0178_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Integrated Higher-Order Sliding Mode Guidance and Autopilot for Dual Control Missiles",
+  "doi": "10.2514/1.36961",
+  "cites": 178
+ },
+ {
+  "paper_id": "0178_2009_JGCD",
+  "file": "0178_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Minimum-Time Path Planning for Unmanned Aerial Vehicles in Steady Uniform Winds",
+  "doi": "10.2514/1.44580",
+  "cites": 178
+ },
+ {
+  "paper_id": "0180_2007_JGCD",
+  "file": "0180_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Survey of Theory and Steering Laws of Single-Gimbal Control Moment Gyros",
+  "doi": "10.2514/1.27316",
+  "cites": 180
+ },
+ {
+  "paper_id": "0180_2010_JGCD",
+  "file": "0180_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Constrained Predictor-Corrector Entry Guidance",
+  "doi": "10.2514/1.49557",
+  "cites": 180
+ },
+ {
+  "paper_id": "0180_2013_JGCD",
+  "file": "0180_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Bias-Shaping Method for Biased Proportional Navigation with Terminal-Angle Constraint",
+  "doi": "10.2514/1.59252",
+  "cites": 180
+ },
+ {
+  "paper_id": "0181_2008_JGCD",
+  "file": "0181_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Pseudospectral Methods for Infinite-Horizon Nonlinear Optimal Control Problems",
+  "doi": "10.2514/1.33117",
+  "cites": "181"
+ },
+ {
+  "paper_id": "0182_2016_JGCD",
+  "file": "0182_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Customized Real-Time Interior-Point Methods for Onboard Powered-Descent Guidance",
+  "doi": "10.2514/1.g001480",
+  "cites": 182
+ },
+ {
+  "paper_id": "0183_2011_JGCD",
+  "file": "0183_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Intercept-Angle Guidance",
+  "doi": "10.2514/1.51026",
+  "cites": 183
+ },
+ {
+  "paper_id": "0184_2018_JGCD",
+  "file": "0184_2018_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2018,
+  "title": "Generic Smoothing for Optimal Bang-Off-Bang Spacecraft Maneuvers",
+  "doi": "10.2514/1.g003604",
+  "cites": 184
+ },
+ {
+  "paper_id": "0188_2008_JGCD",
+  "file": "0188_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "State-Dependent Riccati-Equation-Based Guidance Law for Impact-Angle-Constrained Trajectories",
+  "doi": "10.2514/1.37876",
+  "cites": 188
+ },
+ {
+  "paper_id": "0190_2008_JGCD",
+  "file": "0190_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Predictor-Corrector Entry Guidance for Low-Lifting Vehicles",
+  "doi": "10.2514/1.32055",
+  "cites": 190
+ },
+ {
+  "paper_id": "0192_2006_JGCD",
+  "file": "0192_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Generalized Vector Explicit Guidance",
+  "doi": "10.2514/1.14956",
+  "cites": 192
+ },
+ {
+  "paper_id": "0192_2013_JGCD",
+  "file": "0192_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Probabilistic Initial Orbit Determination Using Gaussian Mixture Models",
+  "doi": "10.2514/1.59844",
+  "cites": 192
+ },
+ {
+  "paper_id": "0193_2008_JGCD",
+  "file": "0193_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Optimal Reconfiguration of Spacecraft Formations Using the Gauss Pseudospectral Method",
+  "doi": "10.2514/1.31083",
+  "cites": 193
+ },
+ {
+  "paper_id": "0195_2006_JGCD",
+  "file": "0195_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Linear Covariance Techniques for Orbital Rendezvous Analysis and Autonomous Onboard Mission Planning",
+  "doi": "10.2514/1.19447",
+  "cites": 195
+ },
+ {
+  "paper_id": "0197_2012_JGCD",
+  "file": "0197_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Spaceborne Autonomous Formation-Flying Experiment on the PRISMA Mission",
+  "doi": "10.2514/1.55638",
+  "cites": 197
+ },
+ {
+  "paper_id": "0197_2014_JGCD",
+  "file": "0197_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Flight Control of a Quadrotor Vehicle Subsequent to a Rotor Failure",
+  "doi": "10.2514/1.59869",
+  "cites": 197
+ },
+ {
+  "paper_id": "0199_2017_JGCD",
+  "file": "0199_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Pseudospectral Convex Optimization for Powered Descent and Landing",
+  "doi": "10.2514/1.g002818",
+  "cites": 199
+ },
+ {
+  "paper_id": "0202_2009_JGCD",
+  "file": "0202_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Numerical Solution of the Three-Dimensional Orbital Pursuit-Evasion Game",
+  "doi": "10.2514/1.37962",
+  "cites": 202
+ },
+ {
+  "paper_id": "0205_2017_JGCD",
+  "file": "0205_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Comprehensive Survey and Assessment of Spacecraft Relative Motion Dynamics Models",
+  "doi": "10.2514/1.g002309",
+  "cites": 205
+ },
+ {
+  "paper_id": "0206_2006_JGCD",
+  "file": "0206_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Adaptive Terminal Guidance for Hypervelocity Impact in Specified Direction",
+  "doi": "10.2514/1.14367",
+  "cites": 206
+ },
+ {
+  "paper_id": "0206_2008_JGCD",
+  "file": "0206_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Spectral Algorithm for Pseudospectral Methods in Optimal Control",
+  "doi": "10.2514/1.32908",
+  "cites": 206
+ },
+ {
+  "paper_id": "0206_2010_JGCD",
+  "file": "0206_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Path Following for Small Unmanned Aerial Vehicles Using L1 Adaptive Augmentation of Commercial Autopilots",
+  "doi": "10.2514/1.42056",
+  "cites": 206
+ },
+ {
+  "paper_id": "0206_2013_JGCD",
+  "file": "0206_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Nonlinear Propagation of Orbit Uncertainty Using Non-Intrusive Polynomial Chaos",
+  "doi": "10.2514/1.57599",
+  "cites": 206
+ },
+ {
+  "paper_id": "0208_2012_JGCD",
+  "file": "0208_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Finite-Time Attitude Stabilization for a Spacecraft Using Homogeneous Method",
+  "doi": "10.2514/1.56262",
+  "cites": 208
+ },
+ {
+  "paper_id": "0210_2013_JGCD",
+  "file": "0210_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Interception Angle Control Guidance Using Proportional Navigation with Error Feedback",
+  "doi": "10.2514/1.58454",
+  "cites": 210
+ },
+ {
+  "paper_id": "0211_2009_JGCD",
+  "file": "0211_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Three-Dimensional Trajectory Optimization Satisfying Waypoint and No-Fly Zone Constraints",
+  "doi": "10.2514/1.37030",
+  "cites": 211
+ },
+ {
+  "paper_id": "0211_2010_JGCD",
+  "file": "0211_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Cooperative Multiple-Model Adaptive Guidance for an Aircraft Defending Missile",
+  "doi": "10.2514/1.49515",
+  "cites": 211
+ },
+ {
+  "paper_id": "0212_2007_JGCD",
+  "file": "0212_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Primer Vector Theory Applied to Global Low-Thrust Trade Studies",
+  "doi": "10.2514/1.22984",
+  "cites": 212
+ },
+ {
+  "paper_id": "0219_2011_JGCD",
+  "file": "0219_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Theory and Flight-Test Validation of a Concurrent-Learning Adaptive Controller",
+  "doi": "10.2514/1.46866",
+  "cites": 219
+ },
+ {
+  "paper_id": "0219_2016_JGCD",
+  "file": "0219_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Distributed Guidance Law Design for Cooperative Simultaneous Attacks with Multiple Missiles",
+  "doi": "10.2514/1.g001609",
+  "cites": 219
+ },
+ {
+  "paper_id": "0220_2008_JGCD",
+  "file": "0220_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Coordinated Standoff Tracking of Moving Targets: Control Laws and Information Architectures",
+  "doi": "10.2514/1.37212",
+  "cites": 220
+ },
+ {
+  "paper_id": "0226_2017_JGCD",
+  "file": "0226_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Survey on Guidance Navigation and Control Requirements for Spacecraft Formation-Flying Missions",
+  "doi": "10.2514/1.g002868",
+  "cites": 226
+ },
+ {
+  "paper_id": "0227_2008_JGCD",
+  "file": "0227_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Shape-Based Approach to Low-Thrust Rendezvous Trajectory Design",
+  "doi": "10.2514/1.36848",
+  "cites": 227
+ },
+ {
+  "paper_id": "0229_2016_JGCD",
+  "file": "0229_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Impact-Time-Control Guidance with Generalized Proportional Navigation Based on Nonlinear Formulation",
+  "doi": "10.2514/1.g001681",
+  "cites": 229
+ },
+ {
+  "paper_id": "0230_2006_JGCD",
+  "file": "0230_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Unmanned Aerial Vehicle Path Following for Target Observation in Wind",
+  "doi": "10.2514/1.19101",
+  "cites": 230
+ },
+ {
+  "paper_id": "0239_2016_JGCD",
+  "file": "0239_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Modified Pure Proportional Navigation Guidance Law for Impact Time Control",
+  "doi": "10.2514/1.g001618",
+  "cites": 239
+ },
+ {
+  "paper_id": "0242_2009_JGCD",
+  "file": "0242_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Impact Angle Constrained Guidance Against Nonstationary Nonmaneuvering Targets",
+  "doi": "10.2514/1.45026",
+  "cites": 242
+ },
+ {
+  "paper_id": "0244_2011_JGCD",
+  "file": "0244_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Cooperative Differential Games Strategies for Active Aircraft Protection from a Homing Missile",
+  "doi": "10.2514/1.51611",
+  "cites": 244
+ },
+ {
+  "paper_id": "0249_2010_JGCD",
+  "file": "0249_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Particle Swarm Optimization Applied to Space Trajectories",
+  "doi": "10.2514/1.48475",
+  "cites": 249
+ },
+ {
+  "paper_id": "0254_2008_JGCD",
+  "file": "0254_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Lyapunov Vector Fields for Autonomous Unmanned Aircraft Flight Control",
+  "doi": "10.2514/1.34896",
+  "cites": 254
+ },
+ {
+  "paper_id": "0261_2009_JGCD",
+  "file": "0261_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Extension of the Cucker-Smale Control Law to Space Flight Formations",
+  "doi": "10.2514/1.36269",
+  "cites": 261
+ },
+ {
+  "paper_id": "0262_2017_JGCD",
+  "file": "0262_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Constrained Trajectory Optimization for Planetary Entry via Sequential Convex Programming",
+  "doi": "10.2514/1.g002150",
+  "cites": 262
+ },
+ {
+  "paper_id": "0264_2006_JGCD",
+  "file": "0264_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Decentralized Coordinated Attitude Control Within a Formation of Spacecraft",
+  "doi": "10.2514/1.17857",
+  "cites": 264
+ },
+ {
+  "paper_id": "0271_2012_JGCD",
+  "file": "0271_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Indirect Impact-Angle-Control Against Stationary Targets Using Biased Pure Proportional Navigation",
+  "doi": "10.2514/1.52105",
+  "cites": 271
+ },
+ {
+  "paper_id": "0275_2011_JGCD",
+  "file": "0275_2011_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2011,
+  "title": "Optimal Cooperative Pursuit and Evasion Strategies Against a Homing Missile",
+  "doi": "10.2514/1.51765",
+  "cites": 275
+ },
+ {
+  "paper_id": "0280_2006_JGCD",
+  "file": "0280_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Sliding Mode Disturbance Observer-Based Control for a Reusable Launch Vehicle",
+  "doi": "10.2514/1.20151",
+  "cites": 280
+ },
+ {
+  "paper_id": "0281_2008_JGCD",
+  "file": "0281_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Safe Trajectories for Autonomous Rendezvous of Spacecraft",
+  "doi": "10.2514/1.29590",
+  "cites": 281
+ },
+ {
+  "paper_id": "0286_2007_JGCD",
+  "file": "0286_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Nonlinear Flight Control Design Using Constrained Adaptive Backstepping",
+  "doi": "10.2514/1.25834",
+  "cites": 286
+ },
+ {
+  "paper_id": "0291_2015_JGCD",
+  "file": "0291_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Nonsingular Sliding Mode Guidance for Impact Time Control",
+  "doi": "10.2514/1.g001167",
+  "cites": 291
+ },
+ {
+  "paper_id": "0297_2008_JGCD",
+  "file": "0297_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Robust Linear Output Feedback Control of an Airbreathing Hypersonic Vehicle",
+  "doi": "10.2514/1.32300",
+  "cites": 297
+ },
+ {
+  "paper_id": "0299_2008_JGCD",
+  "file": "0299_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Linear Quadratic Guidance Laws for Imposing a Terminal Intercept Angle",
+  "doi": "10.2514/1.32836",
+  "cites": 299
+ },
+ {
+  "paper_id": "0312_2007_JGCD",
+  "file": "0312_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Formation Keeping and Attitude Alignment for Multiple Spacecraft Through Local Interactions",
+  "doi": "10.2514/1.25629",
+  "cites": 312
+ },
+ {
+  "paper_id": "0312_2008_JGCD",
+  "file": "0312_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Impact Angle Constrained Interception of Stationary Targets",
+  "doi": "10.2514/1.37864",
+  "cites": 312
+ },
+ {
+  "paper_id": "0314_2006_JGCD",
+  "file": "0314_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Adaptive Output Feedback Control for Spacecraft Rendezvous and Docking Under Measurement Uncertainty",
+  "doi": "10.2514/1.17498",
+  "cites": 314
+ },
+ {
+  "paper_id": "0327_2013_JGCD",
+  "file": "0327_2013_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2013,
+  "title": "Autonomous Trajectory Planning for Rendezvous and Proximity Operations by Conic Optimization",
+  "doi": "10.2514/1.58436",
+  "cites": 327
+ },
+ {
+  "paper_id": "0337_2016_JGCD",
+  "file": "0337_2016_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2016,
+  "title": "Entry Trajectory Optimization by Second-Order Cone Programming",
+  "doi": "10.2514/1.G001210",
+  "cites": 337
+ },
+ {
+  "paper_id": "0345_2012_JGCD",
+  "file": "0345_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Sliding-Mode Guidance and Control for All-Aspect Interceptors with Terminal Angle Constraints",
+  "doi": "10.2514/1.55242",
+  "cites": 345
+ },
+ {
+  "paper_id": "0356_2012_JGCD",
+  "file": "0356_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Survey of State-Dependent Riccati Equation in Nonlinear Optimal Feedback Control Synthesis",
+  "doi": "10.2514/1.55821",
+  "cites": 356
+ },
+ {
+  "paper_id": "0368_2006_JGCD",
+  "file": "0368_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Sliding-Mode Control for Integrated Missile Autopilot Guidance",
+  "doi": "10.2514/1.14951",
+  "cites": 368
+ },
+ {
+  "paper_id": "0382_2008_JGCD",
+  "file": "0382_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Coordinated Standoff Tracking of Moving Targets Using Lyapunov Guidance Vector Fields",
+  "doi": "10.2514/1.30507",
+  "cites": 382
+ },
+ {
+  "paper_id": "0389_2014_JGCD",
+  "file": "0389_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Solving Nonconvex Optimal Control Problems by Convex Optimization",
+  "doi": "10.2514/1.62110",
+  "cites": 389
+ },
+ {
+  "paper_id": "0393_2014_JGCD",
+  "file": "0393_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Nonsingular Terminal Sliding Mode Guidance with Impact Angle Constraints",
+  "doi": "10.2514/1.62737",
+  "cites": 393
+ },
+ {
+  "paper_id": "0395_2006_JGCD",
+  "file": "0395_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Spacecraft Navigation Using X-Ray Pulsars",
+  "doi": "10.2514/1.13331",
+  "cites": 395
+ },
+ {
+  "paper_id": "0402_2006_JGCD",
+  "file": "0402_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Proximity Operations of Formation-Flying Spacecraft Using an Eccentricity/Inclination Vector Separation",
+  "doi": "10.2514/1.15114",
+  "cites": 402
+ },
+ {
+  "paper_id": "0405_2015_JGCD",
+  "file": "0405_2015_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2015,
+  "title": "Adaptive Incremental Nonlinear Dynamic Inversion for Attitude Control of Micro Air Vehicles",
+  "doi": "10.2514/1.g001490",
+  "cites": "405",
+  "source_id": "0405"
+ },
+ {
+  "paper_id": "0407_2012_JGCD",
+  "file": "0407_2012_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2012,
+  "title": "Practical Techniques for Low-Thrust Trajectory Optimization with Homotopic Approach",
+  "doi": "10.2514/1.52476",
+  "cites": 407
+ },
+ {
+  "paper_id": "0416_2014_JGCD",
+  "file": "0416_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Entry Guidance: A Unified Method",
+  "doi": "10.2514/1.62605",
+  "cites": 416
+ },
+ {
+  "paper_id": "0426_2010_JGCD",
+  "file": "0426_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Minimum-Landing-Error Powered-Descent Guidance for Mars Landing Using Convex Optimization",
+  "doi": "10.2514/1.47202",
+  "cites": 426
+ },
+ {
+  "paper_id": "0429_2014_JGCD",
+  "file": "0429_2014_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2014,
+  "title": "Model Predictive Control of Swarms of Spacecraft Using Sequential Convex Programming",
+  "doi": "10.2514/1.g000218",
+  "cites": 429
+ },
+ {
+  "paper_id": "0453_2008_JGCD",
+  "file": "0453_2008_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2008,
+  "title": "Indirect Robust Adaptive Fault -Tolerant Control for Attitude Tracking of Spacecraft",
+  "doi": "10.2514/1.31158",
+  "cites": 453
+ },
+ {
+  "paper_id": "0464_2007_JGCD",
+  "file": "0464_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Averaging Quaternions",
+  "doi": "10.2514/1.28949",
+  "cites": 464
+ },
+ {
+  "paper_id": "0473_2007_JGCD",
+  "file": "0473_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Performance and Lyapunov Stability of a Nonlinear Path Following Guidance Method",
+  "doi": "10.2514/1.28957",
+  "cites": 473
+ },
+ {
+  "paper_id": "0474_2017_JGCD",
+  "file": "0474_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Model Predictive Control in Aerospace Systems: Current State and Opportunities",
+  "doi": "10.2514/1.g002507",
+  "cites": 474
+ },
+ {
+  "paper_id": "0569_2010_JGCD",
+  "file": "0569_2010_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2010,
+  "title": "Robust Flight Control Using Incremental Nonlinear Dynamic Inversion and Angular Acceleration Prediction",
+  "doi": "10.2514/1.49978",
+  "cites": "569",
+  "source_id": "0569"
+ },
+ {
+  "paper_id": "0571_2009_JGCD",
+  "file": "0571_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Nonlinear Robust Adaptive Control of Flexible Air-Breathing Hypersonic Vehicles",
+  "doi": "10.2514/1.39210",
+  "cites": 571
+ },
+ {
+  "paper_id": "0640_2017_JGCD",
+  "file": "0640_2017_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2017,
+  "title": "Model Predictive Path Integral Control: From Theory to Parallel Computation",
+  "doi": "10.2514/1.g001921",
+  "cites": 640
+ },
+ {
+  "paper_id": "0648_2009_JGCD",
+  "file": "0648_2009_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2009,
+  "title": "Homing Guidance Law for Cooperative Attack of Multiple Missiles",
+  "doi": "10.2514/1.40136",
+  "cites": 648
+ },
+ {
+  "paper_id": "0694_2006_JGCD",
+  "file": "0694_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Direct Trajectory Optimization and Costate Estimation via an Orthogonal Collocation Method",
+  "doi": "10.2514/1.20478",
+  "cites": 694
+ },
+ {
+  "paper_id": "0802_2007_JGCD",
+  "file": "0802_2007_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2007,
+  "title": "Convex Programming Approach to Powered Descent Guidance for Mars Landing",
+  "doi": "10.2514/1.27553",
+  "cites": 802
+ },
+ {
+  "paper_id": "1239_2006_JGCD",
+  "file": "1239_2006_JGCD.pdf",
+  "journal": "JGCD",
+  "year": 2006,
+  "title": "Survey of Nonlinear Attitude Estimation Methods",
+  "doi": "10.2514/1.22452",
+  "cites": 1239
+ },
+ {
+  "paper_id": "0102_2010_TAC",
+  "file": "0102_2010_TAC.pdf",
+  "journal": "TAC",
+  "year": 2010,
+  "title": "Simple Tracking Controllers for Autonomous VTOL Aircraft With Bounded Inputs",
+  "doi": "10.1109/tac.2010.2040493",
+  "cites": 102
+ },
+ {
+  "paper_id": "0120_2020_TAC",
+  "file": "0120_2020_TAC.pdf",
+  "journal": "TAC",
+  "year": 2020,
+  "title": "Analysis of Role Switch for Cooperative Target Defense Differential Game",
+  "doi": "10.1109/tac.2020.2987701",
+  "cites": 120
+ },
+ {
+  "paper_id": "0124_2022_TAC",
+  "file": "0124_2022_TAC.pdf",
+  "journal": "TAC",
+  "year": 2022,
+  "title": "Multiplayer Pursuit-Evasion Differential Games With Malicious Pursuers",
+  "doi": "10.1109/tac.2022.3168430",
+  "cites": 124
+ },
+ {
+  "paper_id": "0127_2022_TAC",
+  "file": "0127_2022_TAC.pdf",
+  "journal": "TAC",
+  "year": 2022,
+  "title": "A Nonlinear Observer-Based Approach to Robust Cooperative Tracking for Heterogeneous Spacecraft Attitude Control and Formation Applications",
+  "doi": "10.1109/tac.2022.3143082",
+  "cites": 127
+ },
+ {
+  "paper_id": "0141_2016_TAC",
+  "file": "0141_2016_TAC.pdf",
+  "journal": "TAC",
+  "year": 2016,
+  "title": "Attitude Synchronization for Flexible Spacecraft With Communication Delays",
+  "doi": "10.1109/tac.2016.2525933",
+  "cites": 141
+ },
+ {
+  "paper_id": "0171_2021_TAC",
+  "file": "0171_2021_TAC.pdf",
+  "journal": "TAC",
+  "year": 2021,
+  "title": "Data-Driven Fault-Tolerant Control for Attitude Synchronization of Nonlinear Quadrotors",
+  "doi": "10.1109/tac.2021.3053194",
+  "cites": 171
+ },
+ {
+  "paper_id": "0172_2018_TAC",
+  "file": "0172_2018_TAC.pdf",
+  "journal": "TAC",
+  "year": 2018,
+  "title": "Design and Analysis of State-Feedback Optimal Strategies for the Differential Game of Active Defense",
+  "doi": "10.1109/tac.2018.2828088",
+  "cites": 172
+ },
+ {
+  "paper_id": "0200_2011_TAC",
+  "file": "0200_2011_TAC.pdf",
+  "journal": "TAC",
+  "year": 2011,
+  "title": "Attitude Estimation Using Biased Gyro and Vector Measurements With Time-Varying Reference Vectors",
+  "doi": "10.1109/tac.2011.2173415",
+  "cites": 200
+ },
+ {
+  "paper_id": "0292_2014_TAC",
+  "file": "0292_2014_TAC.pdf",
+  "journal": "TAC",
+  "year": 2014,
+  "title": "Localization and Circumnavigation of a Slowly Moving Target Using Bearing Measurements",
+  "doi": "10.1109/tac.2014.2299011",
+  "cites": 292
+ },
+ {
+  "paper_id": "0317_2009_TAC",
+  "file": "0317_2009_TAC.pdf",
+  "journal": "TAC",
+  "year": 2009,
+  "title": "Attitude Synchronization of a Group of Spacecraft Without Velocity Measurements",
+  "doi": "10.1109/tac.2009.2031567",
+  "cites": 317
+ },
+ {
+  "paper_id": "0348_2009_TAC",
+  "file": "0348_2009_TAC.pdf",
+  "journal": "TAC",
+  "year": 2009,
+  "title": "Attitude Tracking and Disturbance Rejection of Rigid Spacecraft by Adaptive Control",
+  "doi": "10.1109/tac.2008.2008350",
+  "cites": 348
+ },
+ {
+  "paper_id": "0774_2011_TAC",
+  "file": "0774_2011_TAC.pdf",
+  "journal": "TAC",
+  "year": 2011,
+  "title": "Finite-Time Attitude Tracking Control of Spacecraft With Application to Attitude Synchronization",
+  "doi": "10.1109/tac.2011.2159419",
+  "cites": 774
+ },
+ {
+  "paper_id": "0101_2007_TAES",
+  "file": "0101_2007_TAES.pdf",
+  "journal": "TAES",
+  "year": 2007,
+  "title": "GPS C/N/sub 0/ estimation in the presence of interference and limited quantization levels",
+  "doi": "10.1109/taes.2007.357129",
+  "cites": 101
+ },
+ {
+  "paper_id": "0101_2014_TAES",
+  "file": "0101_2014_TAES.pdf",
+  "journal": "TAES",
+  "year": 2014,
+  "title": "Relative pose estimation for cylinder-shaped spacecrafts using single image",
+  "doi": "10.1109/taes.2014.120757",
+  "cites": 101
+ },
+ {
+  "paper_id": "0101_2015_TAES",
+  "file": "0101_2015_TAES.pdf",
+  "journal": "TAES",
+  "year": 2015,
+  "title": "6-DOF integrated adaptive backstepping control for spacecraft proximity operations",
+  "doi": "10.1109/taes.2015.140339",
+  "cites": 101
+ },
+ {
+  "paper_id": "0102_2017_TAES_2",
+  "file": "0102_2017_TAES_2.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Attitude Control for Flexible Spacecraft With Disturbance Rejection",
+  "doi": "10.1109/taes.2017.2649259",
+  "cites": 102
+ },
+ {
+  "paper_id": "0103_2018_TAES",
+  "file": "0103_2018_TAES.pdf",
+  "journal": "TAES",
+  "year": 2018,
+  "title": "Optimal Cooperative Guidance Law for Salvo Attack: An MPC-Based Consensus Perspective",
+  "doi": "10.1109/taes.2018.2816880",
+  "cites": 103
+ },
+ {
+  "paper_id": "0104_2017_TAES",
+  "file": "0104_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Adaptive Finite-Time Attitude Tracking Control for Spacecraft With Disturbances",
+  "doi": "10.1109/taes.2017.2780638",
+  "cites": 104
+ },
+ {
+  "paper_id": "0104_2018_TAES",
+  "file": "0104_2018_TAES.pdf",
+  "journal": "TAES",
+  "year": 2018,
+  "title": "Distributed Attitude Coordinated Control of Multiple Spacecraft With Attitude Constraints",
+  "doi": "10.1109/taes.2018.2812438",
+  "cites": 104
+ },
+ {
+  "paper_id": "0104_2019_TAES",
+  "file": "0104_2019_TAES.pdf",
+  "journal": "TAES",
+  "year": 2019,
+  "title": "Cooperative Aerial–Ground Vehicle Route Planning With Fuel Constraints for Coverage Applications",
+  "doi": "10.1109/taes.2019.2917578",
+  "cites": 104
+ },
+ {
+  "paper_id": "0106_2017_TAES",
+  "file": "0106_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Cooperative Missile Guidance for Active Defense of Air Vehicles",
+  "doi": "10.1109/taes.2017.2764269",
+  "cites": 106
+ },
+ {
+  "paper_id": "0106_2019_TAES",
+  "file": "0106_2019_TAES.pdf",
+  "journal": "TAES",
+  "year": 2019,
+  "title": "Look-Angle-Shaping Guidance Law for Impact Angle and Time Control With Field-of-View Constraint",
+  "doi": "10.1109/taes.2019.2924175",
+  "cites": 106
+ },
+ {
+  "paper_id": "0108_2013_TAES",
+  "file": "0108_2013_TAES.pdf",
+  "journal": "TAES",
+  "year": 2013,
+  "title": "Robust Autopilot Design for Bank-to-Turn Missiles using Disturbance Observers",
+  "doi": "10.1109/taes.2013.6404120",
+  "cites": 108
+ },
+ {
+  "paper_id": "0109_2017_TAES",
+  "file": "0109_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Autonomous Landing of a Quadrotor on a Moving Platform",
+  "doi": "10.1109/taes.2017.2671698",
+  "cites": 109
+ },
+ {
+  "paper_id": "0112_2010_TAES",
+  "file": "0112_2010_TAES.pdf",
+  "journal": "TAES",
+  "year": 2010,
+  "title": "Pseudo-Correlation-Function-Based Unambiguous Tracking Technique for Sine-BOC Signals",
+  "doi": "10.1109/taes.2010.5595594",
+  "cites": 112
+ },
+ {
+  "paper_id": "0112_2023_TAES",
+  "file": "0112_2023_TAES.pdf",
+  "journal": "TAES",
+  "year": 2023,
+  "title": "Fixed-Time Antisaturation Cooperative Control for Networked Fixed-Wing Unmanned Aerial Vehicles Considering Actuator Failures",
+  "doi": "10.1109/taes.2023.3311420",
+  "cites": 112
+ },
+ {
+  "paper_id": "0113_2011_TAES",
+  "file": "0113_2011_TAES.pdf",
+  "journal": "TAES",
+  "year": 2011,
+  "title": "Rapid Fine Strapdown INS Alignment Method under Marine Mooring Condition",
+  "doi": "10.1109/taes.2011.6034671",
+  "cites": 113
+ },
+ {
+  "paper_id": "0113_2016_TAES",
+  "file": "0113_2016_TAES.pdf",
+  "journal": "TAES",
+  "year": 2016,
+  "title": "Chi-square and SPRT combined fault detection for multisensor navigation",
+  "doi": "10.1109/taes.2016.140860",
+  "cites": 113
+ },
+ {
+  "paper_id": "0113_2018_TAES",
+  "file": "0113_2018_TAES.pdf",
+  "journal": "TAES",
+  "year": 2018,
+  "title": "Fractional-Order Fuzzy Sliding Mode Control for the Deployment of Tethered Satellite System Under Input Saturation",
+  "doi": "10.1109/taes.2018.2864767",
+  "cites": 113
+ },
+ {
+  "paper_id": "0113_2022_TAES",
+  "file": "0113_2022_TAES.pdf",
+  "journal": "TAES",
+  "year": 2022,
+  "title": "Dynamic Reallocation Model of Multiple Unmanned Aerial Vehicle Tasks in Emergent Adjustment Scenarios",
+  "doi": "10.1109/taes.2022.3195478",
+  "cites": 113
+ },
+ {
+  "paper_id": "0114_2008_TAES",
+  "file": "0114_2008_TAES.pdf",
+  "journal": "TAES",
+  "year": 2008,
+  "title": "Carrier loop architectures for tracking weak GPS signals",
+  "doi": "10.1109/taes.2008.4560215",
+  "cites": 114
+ },
+ {
+  "paper_id": "0114_2011_TAES",
+  "file": "0114_2011_TAES.pdf",
+  "journal": "TAES",
+  "year": 2011,
+  "title": "X-Ray Pulsar-Based Relative Navigation using Epoch Folding",
+  "doi": "10.1109/taes.2011.6034635",
+  "cites": 114
+ },
+ {
+  "paper_id": "0114_2019_TAES",
+  "file": "0114_2019_TAES.pdf",
+  "journal": "TAES",
+  "year": 2019,
+  "title": "Robust Tracking for Hypersonic Reentry Vehicles via Disturbance Estimation-Triggered Control",
+  "doi": "10.1109/taes.2019.2928605",
+  "cites": 114
+ },
+ {
+  "paper_id": "0115_2012_TAES",
+  "file": "0115_2012_TAES.pdf",
+  "journal": "TAES",
+  "year": 2012,
+  "title": "Flight-Test Evaluation of Sensor Fusion Algorithms for Attitude Estimation",
+  "doi": "10.1109/taes.2012.6237583",
+  "cites": 115
+ },
+ {
+  "paper_id": "0115_2016_TAES",
+  "file": "0115_2016_TAES.pdf",
+  "journal": "TAES",
+  "year": 2016,
+  "title": "Range-to-go weighted optimal guidance with impact angle constraint and seeker's look angle limits",
+  "doi": "10.1109/taes.2016.150415",
+  "cites": 115
+ },
+ {
+  "paper_id": "0116_2007_TAES",
+  "file": "0116_2007_TAES.pdf",
+  "journal": "TAES",
+  "year": 2007,
+  "title": "Satellite fault diagnosis using a bank of interacting Kalman filters",
+  "doi": "10.1109/taes.2007.4407462",
+  "cites": 116
+ },
+ {
+  "paper_id": "0118_2023_TAES",
+  "file": "0118_2023_TAES.pdf",
+  "journal": "TAES",
+  "year": 2023,
+  "title": "Fixed-Time Distributed Adaptive Formation Control for Multiple QUAVs With Full-State Constraints",
+  "doi": "10.1109/taes.2023.3237784",
+  "cites": 118
+ },
+ {
+  "paper_id": "0119_2022_TAES",
+  "file": "0119_2022_TAES.pdf",
+  "journal": "TAES",
+  "year": 2022,
+  "title": "Dynamic Mission Planning Algorithm for UAV Formation in Battlefield Environment",
+  "doi": "10.1109/taes.2022.3231244",
+  "cites": 119
+ },
+ {
+  "paper_id": "0120_2018_TAES",
+  "file": "0120_2018_TAES.pdf",
+  "journal": "TAES",
+  "year": 2018,
+  "title": "Fuel-Optimal Low-Thrust Trajectory Optimization Using Indirect Method and Successive Convex Programming",
+  "doi": "10.1109/taes.2018.2803558",
+  "cites": 120
+ },
+ {
+  "paper_id": "0120_2020_TAES",
+  "file": "0120_2020_TAES.pdf",
+  "journal": "TAES",
+  "year": 2020,
+  "title": "Multiconstrained Real-Time Entry Guidance Using Deep Neural Networks",
+  "doi": "10.1109/taes.2020.3015321",
+  "cites": 120
+ },
+ {
+  "paper_id": "0121_2011_TAES",
+  "file": "0121_2011_TAES.pdf",
+  "journal": "TAES",
+  "year": 2011,
+  "title": "Defending an Asset: A Linear Quadratic Game Approach",
+  "doi": "10.1109/taes.2011.5751240",
+  "cites": 121
+ },
+ {
+  "paper_id": "0121_2017_TAES",
+  "file": "0121_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Impact-Time-Control Guidance Law With Constraints on Seeker Look Angle",
+  "doi": "10.1109/taes.2017.2698837",
+  "cites": 121
+ },
+ {
+  "paper_id": "0122_2020_TAES",
+  "file": "0122_2020_TAES.pdf",
+  "journal": "TAES",
+  "year": 2020,
+  "title": "Fault-Tolerant Quantized Control for Flexible Air-Breathing Hypersonic Vehicles With Appointed-Time Tracking Performances",
+  "doi": "10.1109/taes.2020.3040519",
+  "cites": 122
+ },
+ {
+  "paper_id": "0122_2021_TAES",
+  "file": "0122_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Prescribed Time Attitude Tracking Control of Spacecraft With Arbitrary Disturbance",
+  "doi": "10.1109/taes.2021.3135372",
+  "cites": 122
+ },
+ {
+  "paper_id": "0124_2021_TAES",
+  "file": "0124_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Fixed-Time Observer Based Safety Control for a Quadrotor UAV",
+  "doi": "10.1109/taes.2021.3068434",
+  "cites": 124
+ },
+ {
+  "paper_id": "0124_2021_TAES_2",
+  "file": "0124_2021_TAES_2.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Low-Thrust Reconfiguration Strategy and Optimization for Formation Flying Using Jordan Normal Form",
+  "doi": "10.1109/taes.2021.3074204",
+  "cites": 124
+ },
+ {
+  "paper_id": "0124_2024_TAES",
+  "file": "0124_2024_TAES.pdf",
+  "journal": "TAES",
+  "year": 2024,
+  "title": "Uncertain Iterative Optimal Attitude Control Method for Periodic Satellite With Reliability Constraint",
+  "doi": "10.1109/taes.2024.3404915",
+  "cites": 124
+ },
+ {
+  "paper_id": "0125_2025_TAES",
+  "file": "0125_2025_TAES.pdf",
+  "journal": "TAES",
+  "year": 2025,
+  "title": "Reliability-Constrained Uncertain Spacecraft Sliding Mode Attitude Tracking Control With Interval Parameters",
+  "doi": "10.1109/taes.2025.3529798",
+  "cites": 125
+ },
+ {
+  "paper_id": "0126_2020_TAES",
+  "file": "0126_2020_TAES.pdf",
+  "journal": "TAES",
+  "year": 2020,
+  "title": "Supertwisting Control-Based Cooperative Salvo Guidance Using Leader–Follower Approach",
+  "doi": "10.1109/taes.2020.2974044",
+  "cites": 126
+ },
+ {
+  "paper_id": "0127_2017_TAES",
+  "file": "0127_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Nonlinear Control for Spacecraft Pursuit-Evasion Game Using the State-Dependent Riccati Equation Method",
+  "doi": "10.1109/taes.2017.2725498",
+  "cites": 127
+ },
+ {
+  "paper_id": "0127_2021_TAES",
+  "file": "0127_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Decentralized Autonomous Navigation of a UAV Network for Road Traffic Monitoring",
+  "doi": "10.1109/taes.2021.3053115",
+  "cites": 127
+ },
+ {
+  "paper_id": "0128_2011_TAES",
+  "file": "0128_2011_TAES.pdf",
+  "journal": "TAES",
+  "year": 2011,
+  "title": "Fault Diagnosis and Fault-Tolerant Control Strategy for the Aerosonde UAV",
+  "doi": "10.1109/taes.2011.5937287",
+  "cites": 128
+ },
+ {
+  "paper_id": "0128_2023_TAES",
+  "file": "0128_2023_TAES.pdf",
+  "journal": "TAES",
+  "year": 2023,
+  "title": "Observer-Based Adaptive Fuzzy Finite-Time Attitude Control for Quadrotor UAVs",
+  "doi": "10.1109/taes.2023.3308552",
+  "cites": 128
+ },
+ {
+  "paper_id": "0129_2016_TAES",
+  "file": "0129_2016_TAES.pdf",
+  "journal": "TAES",
+  "year": 2016,
+  "title": "Exact convex relaxation for optimal flight of aerodynamically controlled missiles",
+  "doi": "10.1109/taes.2016.150741",
+  "cites": 129
+ },
+ {
+  "paper_id": "0129_2022_TAES",
+  "file": "0129_2022_TAES.pdf",
+  "journal": "TAES",
+  "year": 2022,
+  "title": "Continuous Nonsingular Terminal Sliding-Mode Control With Integral-Type Sliding Surface for Disturbed Systems: Application to Attitude Control for Quadrotor UAVs Under External Disturbances",
+  "doi": "10.1109/taes.2022.3177580",
+  "cites": 129
+ },
+ {
+  "paper_id": "0133_2007_TAES",
+  "file": "0133_2007_TAES.pdf",
+  "journal": "TAES",
+  "year": 2007,
+  "title": "User-level reliability monitoring in urban personal satellite-navigation",
+  "doi": "10.1109/taes.2007.4407460",
+  "cites": 133
+ },
+ {
+  "paper_id": "0135_2009_TAES",
+  "file": "0135_2009_TAES.pdf",
+  "journal": "TAES",
+  "year": 2009,
+  "title": "Coherent, Noncoherent, and Differentially Coherent Combining Techniques for Acquisition of New Composite GNSS Signals",
+  "doi": "10.1109/taes.2009.5259196",
+  "cites": 135
+ },
+ {
+  "paper_id": "0135_2021_TAES",
+  "file": "0135_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Adaptive Finite-Time Backstepping Global Sliding Mode Tracker of Quad-Rotor UAVs Under Model Uncertainty, Wind Perturbation, and Input Saturation",
+  "doi": "10.1109/taes.2021.3098168",
+  "cites": 135
+ },
+ {
+  "paper_id": "0136_2010_TAES",
+  "file": "0136_2010_TAES.pdf",
+  "journal": "TAES",
+  "year": 2010,
+  "title": "RAIM with Optimal Integrity and Continuity Allocations Under Multiple Failures",
+  "doi": "10.1109/taes.2010.5545186",
+  "cites": 136
+ },
+ {
+  "paper_id": "0136_2011_TAES",
+  "file": "0136_2011_TAES.pdf",
+  "journal": "TAES",
+  "year": 2011,
+  "title": "Comparison of EKF and UKF for Spacecraft Localization via Angle Measurements",
+  "doi": "10.1109/taes.2011.5705660",
+  "cites": 136
+ },
+ {
+  "paper_id": "0136_2012_TAES",
+  "file": "0136_2012_TAES.pdf",
+  "journal": "TAES",
+  "year": 2012,
+  "title": "INS/GPS Integration System using Adaptive Filter for Estimating Measurement Noise Variance",
+  "doi": "10.1109/taes.2012.6178100",
+  "cites": 136
+ },
+ {
+  "paper_id": "0137_2017_TAES",
+  "file": "0137_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Pose Estimation for Spacecraft Relative Navigation Using Model-Based Algorithms",
+  "doi": "10.1109/taes.2017.2650785",
+  "cites": 137
+ },
+ {
+  "paper_id": "0138_2017_TAES",
+  "file": "0138_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Consensus-Based Two-Stage Salvo Attack Guidance",
+  "doi": "10.1109/taes.2017.2773272",
+  "cites": 138
+ },
+ {
+  "paper_id": "0140_2014_TAES",
+  "file": "0140_2014_TAES.pdf",
+  "journal": "TAES",
+  "year": 2014,
+  "title": "Augmented L1 adaptive tracking control of quad-rotor unmanned aircrafts",
+  "doi": "10.1109/taes.2014.120705",
+  "cites": 140
+ },
+ {
+  "paper_id": "0141_2006_TAES",
+  "file": "0141_2006_TAES.pdf",
+  "journal": "TAES",
+  "year": 2006,
+  "title": "Paired overbounding for nonideal LAAS and WAAS error distributions",
+  "doi": "10.1109/taes.2006.314579",
+  "cites": 141
+ },
+ {
+  "paper_id": "0145_2006_TAES",
+  "file": "0145_2006_TAES.pdf",
+  "journal": "TAES",
+  "year": 2006,
+  "title": "Global magnetic attitude control of spacecraft in the presence of gravity gradient",
+  "doi": "10.1109/taes.2006.248214",
+  "cites": 145
+ },
+ {
+  "paper_id": "0145_2018_TAES",
+  "file": "0145_2018_TAES.pdf",
+  "journal": "TAES",
+  "year": 2018,
+  "title": "Fixed-Time Attitude Tracking Control for Spacecraft With Input Quantization",
+  "doi": "10.1109/taes.2018.2849158",
+  "cites": 145
+ },
+ {
+  "paper_id": "0148_2008_TAES",
+  "file": "0148_2008_TAES.pdf",
+  "journal": "TAES",
+  "year": 2008,
+  "title": "Geometric voting algorithm for star trackers",
+  "doi": "10.1109/taes.2008.4560198",
+  "cites": 148
+ },
+ {
+  "paper_id": "0150_2014_TAES",
+  "file": "0150_2014_TAES.pdf",
+  "journal": "TAES",
+  "year": 2014,
+  "title": "Feedback control for spacecraft reorientation under attitude constraints via convex potentials",
+  "doi": "10.1109/taes.2014.120240",
+  "cites": 150
+ },
+ {
+  "paper_id": "0150_2021_TAES",
+  "file": "0150_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Fixed-Time Terminal Angle-Constrained Cooperative Guidance Law Against Maneuvering Target",
+  "doi": "10.1109/taes.2021.3113292",
+  "cites": 150
+ },
+ {
+  "paper_id": "0151_2009_TAES",
+  "file": "0151_2009_TAES.pdf",
+  "journal": "TAES",
+  "year": 2009,
+  "title": "Generalized Theory of Code Tracking with an Early-Late Discriminator Part II: Noncoherent Processing and Numerical Results",
+  "doi": "10.1109/taes.2009.5310317",
+  "cites": 151
+ },
+ {
+  "paper_id": "0151_2017_TAES",
+  "file": "0151_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Airborne Magnetic Anomaly Navigation",
+  "doi": "10.1109/taes.2017.2649238",
+  "cites": 151
+ },
+ {
+  "paper_id": "0153_2017_TAES",
+  "file": "0153_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Observer-Based Fault-Tolerant Attitude Control for Rigid Spacecraft",
+  "doi": "10.1109/taes.2017.2705318",
+  "cites": 153
+ },
+ {
+  "paper_id": "0154_2016_TAES",
+  "file": "0154_2016_TAES.pdf",
+  "journal": "TAES",
+  "year": 2016,
+  "title": "Fault detection and exclusion using solution separation and chi-squared ARAIM",
+  "doi": "10.1109/taes.2015.140589",
+  "cites": 154
+ },
+ {
+  "paper_id": "0157_2017_TAES",
+  "file": "0157_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "An INS Monitor to Detect GNSS Spoofers Capable of Tracking Vehicle Position",
+  "doi": "10.1109/taes.2017.2739924",
+  "cites": 157
+ },
+ {
+  "paper_id": "0159_2012_TAES",
+  "file": "0159_2012_TAES.pdf",
+  "journal": "TAES",
+  "year": 2012,
+  "title": "Initial Orbit Determination using Short-Arc Angle and Angle Rate Data",
+  "doi": "10.1109/taes.2012.6237613",
+  "cites": 159
+ },
+ {
+  "paper_id": "0159_2012_TAES_2",
+  "file": "0159_2012_TAES_2.pdf",
+  "journal": "TAES",
+  "year": 2012,
+  "title": "UAV Route Planning for Joint Search and Track Missions—An Information-Value Approach",
+  "doi": "10.1109/taes.2012.6237608",
+  "cites": 159
+ },
+ {
+  "paper_id": "0160_2018_TAES",
+  "file": "0160_2018_TAES.pdf",
+  "journal": "TAES",
+  "year": 2018,
+  "title": "Real-Time Optimal Control for Spacecraft Orbit Transfer via Multiscale Deep Neural Networks",
+  "doi": "10.1109/taes.2018.2889571",
+  "cites": 160
+ },
+ {
+  "paper_id": "0162_2018_TAES",
+  "file": "0162_2018_TAES.pdf",
+  "journal": "TAES",
+  "year": 2018,
+  "title": "Minimum-Fuel Low-Thrust Transfers for Spacecraft: A Convex Approach",
+  "doi": "10.1109/taes.2018.2812558",
+  "cites": 162
+ },
+ {
+  "paper_id": "0166_2012_TAES",
+  "file": "0166_2012_TAES.pdf",
+  "journal": "TAES",
+  "year": 2012,
+  "title": "Distributed Attitude Coordination Control for Spacecraft Formation Flying",
+  "doi": "10.1109/taes.2012.6178065",
+  "cites": 166
+ },
+ {
+  "paper_id": "0166_2021_TAES",
+  "file": "0166_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Active Disturbance Rejection Control for Delayed Electromagnetic Docking of Spacecraft in Elliptical Orbits",
+  "doi": "10.1109/taes.2021.3130830",
+  "cites": 166
+ },
+ {
+  "paper_id": "0169_2016_TAES",
+  "file": "0169_2016_TAES.pdf",
+  "journal": "TAES",
+  "year": 2016,
+  "title": "Fixed-time rendezvous control of spacecraft with a tumbling target under loss of actuator effectiveness",
+  "doi": "10.1109/taes.2016.140406",
+  "cites": 169
+ },
+ {
+  "paper_id": "0169_2017_TAES",
+  "file": "0169_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Dexterous Tethered Space Robot: Design, Measurement, Control, and Experiment",
+  "doi": "10.1109/taes.2017.2671558",
+  "cites": 169
+ },
+ {
+  "paper_id": "0171_2021_TAES",
+  "file": "0171_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Adaptive Fractional-Order Nonsingular Fast Terminal Sliding Mode Based Robust Tracking Control of Quadrotor UAV With Gaussian Random Disturbances and Uncertainties",
+  "doi": "10.1109/taes.2021.3053109",
+  "cites": 171
+ },
+ {
+  "paper_id": "0175_2010_TAES",
+  "file": "0175_2010_TAES.pdf",
+  "journal": "TAES",
+  "year": 2010,
+  "title": "Modeling the Effects of Ionospheric Scintillation on GPS Carrier Phase Tracking",
+  "doi": "10.1109/taes.2010.5595583",
+  "cites": 175
+ },
+ {
+  "paper_id": "0177_2020_TAES",
+  "file": "0177_2020_TAES.pdf",
+  "journal": "TAES",
+  "year": 2020,
+  "title": "Finite-Time Cooperative Guidance Strategy for Impact Angle and Time Control",
+  "doi": "10.1109/taes.2020.3037958",
+  "cites": 177
+ },
+ {
+  "paper_id": "0178_2015_TAES",
+  "file": "0178_2015_TAES.pdf",
+  "journal": "TAES",
+  "year": 2015,
+  "title": "Lyapunov-based impact time control guidance laws against stationary targets",
+  "doi": "10.1109/taes.2014.130717",
+  "cites": 178
+ },
+ {
+  "paper_id": "0182_2023_TAES",
+  "file": "0182_2023_TAES.pdf",
+  "journal": "TAES",
+  "year": 2023,
+  "title": "Human-in-the-Loop Consensus Tracking Control for UAV Systems via an Improved Prescribed Performance Approach",
+  "doi": "10.1109/taes.2023.3304283",
+  "cites": 182
+ },
+ {
+  "paper_id": "0183_2022_TAES",
+  "file": "0183_2022_TAES.pdf",
+  "journal": "TAES",
+  "year": 2022,
+  "title": "NN-Based Fixed-Time Attitude Tracking Control for Multiple Unmanned Aerial Vehicles with Nonlinear Faults",
+  "doi": "10.1109/taes.2022.3205566",
+  "cites": 183
+ },
+ {
+  "paper_id": "0186_2015_TAES",
+  "file": "0186_2015_TAES.pdf",
+  "journal": "TAES",
+  "year": 2015,
+  "title": "Impact time guidance for large heading errors using sliding mode control",
+  "doi": "10.1109/taes.2015.140137",
+  "cites": 186
+ },
+ {
+  "paper_id": "0187_2009_TAES",
+  "file": "0187_2009_TAES.pdf",
+  "journal": "TAES",
+  "year": 2009,
+  "title": "Terminal Sliding Mode Control for Spacecraft Formation Flying",
+  "doi": "10.1109/taes.2009.5259168",
+  "cites": 187
+ },
+ {
+  "paper_id": "0189_2012_TAES",
+  "file": "0189_2012_TAES.pdf",
+  "journal": "TAES",
+  "year": 2012,
+  "title": "UAV Path Planning for Passive Emitter Localization",
+  "doi": "10.1109/taes.2012.6178054",
+  "cites": 189
+ },
+ {
+  "paper_id": "0191_2013_TAES",
+  "file": "0191_2013_TAES.pdf",
+  "journal": "TAES",
+  "year": 2013,
+  "title": "Polynomial Guidance Laws Considering Terminal Impact Angle and Acceleration Constraints",
+  "doi": "10.1109/taes.2013.6404092",
+  "cites": 191
+ },
+ {
+  "paper_id": "0194_2021_TAES",
+  "file": "0194_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Acquisition, Doppler Tracking, and Positioning With Starlink LEO Satellites: First Results",
+  "doi": "10.1109/taes.2021.3127488",
+  "cites": 194
+ },
+ {
+  "paper_id": "0195_2021_TAES",
+  "file": "0195_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "The First Carrier Phase Tracking and Positioning Results With Starlink LEO Satellite Signals",
+  "doi": "10.1109/taes.2021.3113880",
+  "cites": 195
+ },
+ {
+  "paper_id": "0198_2020_TAES",
+  "file": "0198_2020_TAES.pdf",
+  "journal": "TAES",
+  "year": 2020,
+  "title": "Disturbance Observer-Based Finite-Time Control Design for a Quadrotor UAV With External Disturbance",
+  "doi": "10.1109/taes.2020.3046087",
+  "cites": 198
+ },
+ {
+  "paper_id": "0202_2013_TAES",
+  "file": "0202_2013_TAES.pdf",
+  "journal": "TAES",
+  "year": 2013,
+  "title": "Augmented Polynomial Guidance With Impact Time and Angle Constraints",
+  "doi": "10.1109/taes.2013.6621856",
+  "cites": 202
+ },
+ {
+  "paper_id": "0207_2021_TAES",
+  "file": "0207_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Appointed Fixed Time Observer-Based Sliding Mode Control for a Quadrotor UAV Under External Disturbances",
+  "doi": "10.1109/taes.2021.3101562",
+  "cites": 207
+ },
+ {
+  "paper_id": "0208_2009_TAES",
+  "file": "0208_2009_TAES.pdf",
+  "journal": "TAES",
+  "year": 2009,
+  "title": "Adaptive Two-Stage Extended Kalman Filter for a Fault-Tolerant INS-GPS Loosely Coupled System",
+  "doi": "10.1109/taes.2009.4805268",
+  "cites": 208
+ },
+ {
+  "paper_id": "0210_2013_TAES",
+  "file": "0210_2013_TAES.pdf",
+  "journal": "TAES",
+  "year": 2013,
+  "title": "GPS Spoofing Detection via Dual-Receiver Correlation of Military Signals",
+  "doi": "10.1109/taes.2013.6621814",
+  "cites": 210
+ },
+ {
+  "paper_id": "0210_2015_TAES",
+  "file": "0210_2015_TAES.pdf",
+  "journal": "TAES",
+  "year": 2015,
+  "title": "Finite-time fault-tolerant attitude stabilization for spacecraft with actuator saturation",
+  "doi": "10.1109/taes.2015.130725",
+  "cites": 210
+ },
+ {
+  "paper_id": "0215_2017_TAES",
+  "file": "0215_2017_TAES.pdf",
+  "journal": "TAES",
+  "year": 2017,
+  "title": "Continuous Finite-Time Attitude Control for Rigid Spacecraft Based on Angular Velocity Observer",
+  "doi": "10.1109/taes.2017.2773340",
+  "cites": 215
+ },
+ {
+  "paper_id": "0218_2012_TAES",
+  "file": "0218_2012_TAES.pdf",
+  "journal": "TAES",
+  "year": 2012,
+  "title": "Flatness-Based Trajectory Planning/Replanning for a Quadrotor Unmanned Aerial Vehicle",
+  "doi": "10.1109/taes.2012.6324664",
+  "cites": 218
+ },
+ {
+  "paper_id": "0224_2021_TAES",
+  "file": "0224_2021_TAES.pdf",
+  "journal": "TAES",
+  "year": 2021,
+  "title": "Predefined-Time Predefined-Bounded Attitude Tracking Control for Rigid Spacecraft",
+  "doi": "10.1109/taes.2021.3103258",
+  "cites": 224
+ },
+ {
+  "paper_id": "0226_2013_TAES",
+  "file": "0226_2013_TAES.pdf",
+  "journal": "TAES",
+  "year": 2013,
+  "title": "UAV Path Planning with Tangent-plus-Lyapunov Vector Field Guidance and Obstacle Avoidance",
+  "doi": "10.1109/taes.2013.6494384",
+  "cites": 226
+ },
+ {
+  "paper_id": "0229_2009_TAES",
+  "file": "0229_2009_TAES.pdf",
+  "journal": "TAES",
+  "year": 2009,
+  "title": "Generalized Theory of Code Tracking with an Early-Late Discriminator Part I: Lower Bound and Coherent Processing",
+  "doi": "10.1109/taes.2009.5310316",
+  "cites": 229
+ },
+ {
+  "paper_id": "0233_2009_TAES",
+  "file": "0233_2009_TAES.pdf",
+  "journal": "TAES",
+  "year": 2009,
+  "title": "Observability Criteria for Angles-Only Navigation",
+  "doi": "10.1109/taes.2009.5259193",
+  "cites": 233
+ },
+ {
+  "paper_id": "0242_2024_TAES",
+  "file": "0242_2024_TAES.pdf",
+  "journal": "TAES",
+  "year": 2024,
+  "title": "Predefined-Time Fault-Tolerant Consensus Tracking Control for Multi-UAV Systems With Prescribed Performance and Attitude Constraints",
+  "doi": "10.1109/taes.2024.3371406",
+  "cites": 242
+ },
+ {
+  "paper_id": "0248_2008_TAES",
+  "file": "0248_2008_TAES.pdf",
+  "journal": "TAES",
+  "year": 2008,
+  "title": "Extension of a two-step calibration methodology to include nonorthogonal sensor axes",
+  "doi": "10.1109/taes.2008.4655364",
+  "cites": 248
+ },
+ {
+  "paper_id": "0253_2013_TAES",
+  "file": "0253_2013_TAES.pdf",
+  "journal": "TAES",
+  "year": 2013,
+  "title": "UAV Path Planning in a Dynamic Environment via Partially Observable Markov Decision Process",
+  "doi": "10.1109/taes.2013.6621824",
+  "cites": 253
+ },
+ {
+  "paper_id": "0274_2016_TAES",
+  "file": "0274_2016_TAES.pdf",
+  "journal": "TAES",
+  "year": 2016,
+  "title": "Model-free–based terminal SMC of quadrotor attitude and position",
+  "doi": "10.1109/taes.2016.150303",
+  "cites": 274
+ },
+ {
+  "paper_id": "0280_2018_TAES",
+  "file": "0280_2018_TAES.pdf",
+  "journal": "TAES",
+  "year": 2018,
+  "title": "Fast Genetic Algorithm Path Planner for Fixed-Wing Military UAV Using GPU",
+  "doi": "10.1109/taes.2018.2807558",
+  "cites": 280
+ },
+ {
+  "paper_id": "0298_2015_TAES",
+  "file": "0298_2015_TAES.pdf",
+  "journal": "TAES",
+  "year": 2015,
+  "title": "Baseline advanced RAIM user algorithm and possible improvements",
+  "doi": "10.1109/taes.2014.130739",
+  "cites": 298
+ },
+ {
+  "paper_id": "0305_2013_TAES",
+  "file": "0305_2013_TAES.pdf",
+  "journal": "TAES",
+  "year": 2013,
+  "title": "Detection Strategy for Cryptographic GNSS Anti-Spoofing",
+  "doi": "10.1109/taes.2013.6494400",
+  "cites": 305
+ },
+ {
+  "paper_id": "0324_2009_TAES",
+  "file": "0324_2009_TAES.pdf",
+  "journal": "TAES",
+  "year": 2009,
+  "title": "Guidance and Control of Missile Interceptor using Second-Order Sliding Modes",
+  "doi": "10.1109/taes.2009.4805267",
+  "cites": 324
+ },
+ {
+  "paper_id": "0345_2013_TAES",
+  "file": "0345_2013_TAES.pdf",
+  "journal": "TAES",
+  "year": 2013,
+  "title": "Nonlinear-Disturbance-Observer-Based Robust Flight Control for Airbreathing Hypersonic Vehicles",
+  "doi": "10.1109/taes.2013.6494412",
+  "cites": 345
+ },
+ {
+  "paper_id": "0351_2011_TAES",
+  "file": "0351_2011_TAES.pdf",
+  "journal": "TAES",
+  "year": 2011,
+  "title": "Geometric Approach to Strapdown Magnetometer Calibration in Sensor Frame",
+  "doi": "10.1109/taes.2011.5751259",
+  "cites": 351
+ },
+ {
+  "paper_id": "0392_2006_TAES",
+  "file": "0392_2006_TAES.pdf",
+  "journal": "TAES",
+  "year": 2006,
+  "title": "Sigma-point Kalman filtering for integrated GPS and inertial navigation",
+  "doi": "10.1109/taes.2006.1642588",
+  "cites": 392
+ },
+ {
+  "paper_id": "0480_2007_TAES",
+  "file": "0480_2007_TAES.pdf",
+  "journal": "TAES",
+  "year": 2007,
+  "title": "Guidance law to control impact time and angle",
+  "doi": "10.1109/taes.2007.357135",
+  "cites": 480
+ },
+ {
+  "paper_id": "0101_2010_TCST",
+  "file": "0101_2010_TCST.pdf",
+  "journal": "TCST",
+  "year": 2010,
+  "title": "Accelerometer Calibration and Dynamic Bias and Gravity Estimation: Analysis, Design, and Experimental Evaluation",
+  "doi": "10.1109/tcst.2010.2076321",
+  "cites": 101
+ },
+ {
+  "paper_id": "0102_2010_TCST",
+  "file": "0102_2010_TCST.pdf",
+  "journal": "TCST",
+  "year": 2010,
+  "title": "Relative Navigation Between Two Spacecraft Using X-ray Pulsars",
+  "doi": "10.1109/tcst.2010.2068049",
+  "cites": 102
+ },
+ {
+  "paper_id": "0102_2017_TCST",
+  "file": "0102_2017_TCST.pdf",
+  "journal": "TCST",
+  "year": 2017,
+  "title": "Robust Control of an Equipment-Added Multirotor Using Disturbance Observer",
+  "doi": "10.1109/tcst.2017.2711602",
+  "cites": 102
+ },
+ {
+  "paper_id": "0105_2011_TCST",
+  "file": "0105_2011_TCST.pdf",
+  "journal": "TCST",
+  "year": 2011,
+  "title": "Switched and Symmetric Pursuit/Evasion Games Using Online Model Predictive Control With Application to Autonomous Aircraft",
+  "doi": "10.1109/tcst.2011.2136435",
+  "cites": 105
+ },
+ {
+  "paper_id": "0105_2016_TCST",
+  "file": "0105_2016_TCST.pdf",
+  "journal": "TCST",
+  "year": 2016,
+  "title": "3-D Trajectory Planning of Aerial Vehicles Using RRT*",
+  "doi": "10.1109/tcst.2016.2582144",
+  "cites": 105
+ },
+ {
+  "paper_id": "0109_2008_TCST",
+  "file": "0109_2008_TCST.pdf",
+  "journal": "TCST",
+  "year": 2008,
+  "title": "A Model Predictive Decentralized Control Scheme With Reduced Communication Requirement for Spacecraft Formation",
+  "doi": "10.1109/tcst.2007.903389",
+  "cites": 109
+ },
+ {
+  "paper_id": "0110_2007_TCST",
+  "file": "0110_2007_TCST.pdf",
+  "journal": "TCST",
+  "year": 2007,
+  "title": "Cooperative Tracking Using Vision Measurements on SeaScan UAVs",
+  "doi": "10.1109/tcst.2007.899177",
+  "cites": 110
+ },
+ {
+  "paper_id": "0110_2011_TCST",
+  "file": "0110_2011_TCST.pdf",
+  "journal": "TCST",
+  "year": 2011,
+  "title": "Attitude Coordination Control for a Group of Spacecraft Without Velocity Measurements",
+  "doi": "10.1109/tcst.2011.2163312",
+  "cites": 110
+ },
+ {
+  "paper_id": "0110_2015_TCST",
+  "file": "0110_2015_TCST.pdf",
+  "journal": "TCST",
+  "year": 2015,
+  "title": "UAV State Estimation Using Adaptive Complementary Filters",
+  "doi": "10.1109/tcst.2015.2480012",
+  "cites": 110
+ },
+ {
+  "paper_id": "0112_2007_TCST",
+  "file": "0112_2007_TCST.pdf",
+  "journal": "TCST",
+  "year": 2007,
+  "title": "Cascaded Kalman Filters for Accurate Estimation of Multiple Biases, Dead-Reckoning Navigation, and Full State Feedback Control of Ground Vehicles",
+  "doi": "10.1109/tcst.2006.883311",
+  "cites": 112
+ },
+ {
+  "paper_id": "0116_2008_TCST",
+  "file": "0116_2008_TCST.pdf",
+  "journal": "TCST",
+  "year": 2008,
+  "title": "Adaptive Neural Network Control for Helicopters in Vertical Flight",
+  "doi": "10.1109/tcst.2007.912242",
+  "cites": 116
+ },
+ {
+  "paper_id": "0117_2015_TCST",
+  "file": "0117_2015_TCST.pdf",
+  "journal": "TCST",
+  "year": 2015,
+  "title": "A Robust Adaptive RBFNN Augmenting Backstepping Control Approach for a Model-Scaled Helicopter",
+  "doi": "10.1109/tcst.2015.2396851",
+  "cites": 117
+ },
+ {
+  "paper_id": "0118_2014_TCST",
+  "file": "0118_2014_TCST.pdf",
+  "journal": "TCST",
+  "year": 2014,
+  "title": "Finite-Time Attitude Tracking of Spacecraft With Fault-Tolerant Capability",
+  "doi": "10.1109/tcst.2014.2364124",
+  "cites": 118
+ },
+ {
+  "paper_id": "0118_2017_TCST",
+  "file": "0118_2017_TCST.pdf",
+  "journal": "TCST",
+  "year": 2017,
+  "title": "Robust Team Formation Control for Quadrotors",
+  "doi": "10.1109/tcst.2017.2705072",
+  "cites": 118
+ },
+ {
+  "paper_id": "0121_2017_TCST",
+  "file": "0121_2017_TCST.pdf",
+  "journal": "TCST",
+  "year": 2017,
+  "title": "Optimal UAV Route Planning for Coverage Search of Stationary Target in River",
+  "doi": "10.1109/tcst.2017.2781655",
+  "cites": 121
+ },
+ {
+  "paper_id": "0131_2015_TCST",
+  "file": "0131_2015_TCST.pdf",
+  "journal": "TCST",
+  "year": 2015,
+  "title": "Solving Multi-UAV Dynamic Encirclement via Model Predictive Control",
+  "doi": "10.1109/tcst.2015.2411632",
+  "cites": 131
+ },
+ {
+  "paper_id": "0133_2013_TCST",
+  "file": "0133_2013_TCST.pdf",
+  "journal": "TCST",
+  "year": 2013,
+  "title": "Attitude Stabilization of Spacecrafts Under Actuator Saturation and Partial Loss of Control Effectiveness",
+  "doi": "10.1109/tcst.2012.2236327",
+  "cites": 133
+ },
+ {
+  "paper_id": "0133_2014_TCST",
+  "file": "0133_2014_TCST.pdf",
+  "journal": "TCST",
+  "year": 2014,
+  "title": "Sliding Mode Control-Based Autopilots for Leaderless Consensus of Unmanned Aerial Vehicles",
+  "doi": "10.1109/tcst.2013.2291784",
+  "cites": 133
+ },
+ {
+  "paper_id": "0135_2016_TCST",
+  "file": "0135_2016_TCST.pdf",
+  "journal": "TCST",
+  "year": 2016,
+  "title": "Robust Control Allocation for Spacecraft Attitude Tracking Under Actuator Faults",
+  "doi": "10.1109/tcst.2016.2574763",
+  "cites": 135
+ },
+ {
+  "paper_id": "0136_2020_TCST",
+  "file": "0136_2020_TCST.pdf",
+  "journal": "TCST",
+  "year": 2020,
+  "title": "Modified Line-of-Sight Guidance Law With Adaptive Neural Network Control of Underactuated Marine Vehicles With State and Input Constraints",
+  "doi": "10.1109/tcst.2020.2998798",
+  "cites": 136
+ },
+ {
+  "paper_id": "0137_2012_TCST",
+  "file": "0137_2012_TCST.pdf",
+  "journal": "TCST",
+  "year": 2012,
+  "title": "Active Target Tracking and Cooperative Localization for Teams of Aerial Vehicles",
+  "doi": "10.1109/tcst.2012.2221092",
+  "cites": 137
+ },
+ {
+  "paper_id": "0138_2020_TCST",
+  "file": "0138_2020_TCST.pdf",
+  "journal": "TCST",
+  "year": 2020,
+  "title": "Adaptive Pose Control for Spacecraft Proximity Operations With Prescribed Performance Under Spatial Motion Constraints",
+  "doi": "10.1109/tcst.2020.3005966",
+  "cites": 138
+ },
+ {
+  "paper_id": "0141_2015_TCST",
+  "file": "0141_2015_TCST.pdf",
+  "journal": "TCST",
+  "year": 2015,
+  "title": "Robust Disturbance Rejection Control for Attitude Tracking of an Aircraft",
+  "doi": "10.1109/tcst.2015.2398811",
+  "cites": 141
+ },
+ {
+  "paper_id": "0142_2013_TCST",
+  "file": "0142_2013_TCST.pdf",
+  "journal": "TCST",
+  "year": 2013,
+  "title": "Implementation of a Nonlinear Attitude Estimator for Aerial Robotic Vehicles",
+  "doi": "10.1109/tcst.2013.2251635",
+  "cites": 142
+ },
+ {
+  "paper_id": "0147_2017_TCST",
+  "file": "0147_2017_TCST.pdf",
+  "journal": "TCST",
+  "year": 2017,
+  "title": "Nonlinear Adaptive Fault-Tolerant Quadrotor Altitude and Attitude Tracking With Multiple Actuator Faults",
+  "doi": "10.1109/tcst.2017.2670522",
+  "cites": 147
+ },
+ {
+  "paper_id": "0147_2017_TCST_2",
+  "file": "0147_2017_TCST_2.pdf",
+  "journal": "TCST",
+  "year": 2017,
+  "title": "Observer-Based Output Feedback Attitude Stabilization for Spacecraft With Finite-Time Convergence",
+  "doi": "10.1109/tcst.2017.2780061",
+  "cites": 147
+ },
+ {
+  "paper_id": "0147_2018_TCST",
+  "file": "0147_2018_TCST.pdf",
+  "journal": "TCST",
+  "year": 2018,
+  "title": "Adaptive Fixed-Time Six-DOF Tracking Control for Noncooperative Spacecraft Fly-Around Mission",
+  "doi": "10.1109/tcst.2018.2812758",
+  "cites": 147
+ },
+ {
+  "paper_id": "0148_2016_TCST",
+  "file": "0148_2016_TCST.pdf",
+  "journal": "TCST",
+  "year": 2016,
+  "title": "Decentralized Multi-UAV Flight Autonomy for Moving Convoys Search and Track",
+  "doi": "10.1109/tcst.2016.2601287",
+  "cites": 148
+ },
+ {
+  "paper_id": "0150_2017_TCST",
+  "file": "0150_2017_TCST.pdf",
+  "journal": "TCST",
+  "year": 2017,
+  "title": "Quadrotor Actuator Fault Diagnosis and Accommodation Using Nonlinear Adaptive Estimators",
+  "doi": "10.1109/tcst.2016.2640941",
+  "cites": 150
+ },
+ {
+  "paper_id": "0151_2008_TCST",
+  "file": "0151_2008_TCST.pdf",
+  "journal": "TCST",
+  "year": 2008,
+  "title": "Parameter Estimation-Based Fault Detection, Isolation and Recovery for Nonlinear Satellite Models",
+  "doi": "10.1109/tcst.2007.906317",
+  "cites": 151
+ },
+ {
+  "paper_id": "0156_2009_TCST",
+  "file": "0156_2009_TCST.pdf",
+  "journal": "TCST",
+  "year": 2009,
+  "title": "Path Generation and Tracking in 3-D for UAVs",
+  "doi": "10.1109/tcst.2009.2014359",
+  "cites": 156
+ },
+ {
+  "paper_id": "0175_2014_TCST",
+  "file": "0175_2014_TCST.pdf",
+  "journal": "TCST",
+  "year": 2014,
+  "title": "Fixed Wing UAV Path Following in Wind With Input Constraints",
+  "doi": "10.1109/tcst.2014.2303787",
+  "cites": 175
+ },
+ {
+  "paper_id": "0176_2017_TCST",
+  "file": "0176_2017_TCST.pdf",
+  "journal": "TCST",
+  "year": 2017,
+  "title": "Gain Scheduled Attitude Control of Fixed-Wing UAV With Automatic Controller Tuning",
+  "doi": "10.1109/tcst.2017.2709274",
+  "cites": 176
+ },
+ {
+  "paper_id": "0181_2013_TCST",
+  "file": "0181_2013_TCST.pdf",
+  "journal": "TCST",
+  "year": 2013,
+  "title": "Stereovision-Based Estimation of Relative Dynamics Between Noncooperative Satellites: Theory and Experiments",
+  "doi": "10.1109/tcst.2013.2255288",
+  "cites": 181
+ },
+ {
+  "paper_id": "0196_2006_TCST",
+  "file": "0196_2006_TCST.pdf",
+  "journal": "TCST",
+  "year": 2006,
+  "title": "Integrated Guidance and Control of Missiles With$theta hbox - D$Method",
+  "doi": "10.1109/tcst.2006.876903",
+  "cites": 196
+ },
+ {
+  "paper_id": "0199_2008_TCST",
+  "file": "0199_2008_TCST.pdf",
+  "journal": "TCST",
+  "year": 2008,
+  "title": "Hover Control of an UAV With Backstepping Design Including Input Saturations",
+  "doi": "10.1109/tcst.2007.908209",
+  "cites": 199
+ },
+ {
+  "paper_id": "0201_2008_TCST",
+  "file": "0201_2008_TCST.pdf",
+  "journal": "TCST",
+  "year": 2008,
+  "title": "Fault Detection and Fault-Tolerant Control of a Civil Aircraft Using a Sliding-Mode-Based Scheme",
+  "doi": "10.1109/tcst.2007.906311",
+  "cites": 201
+ },
+ {
+  "paper_id": "0201_2014_TCST",
+  "file": "0201_2014_TCST.pdf",
+  "journal": "TCST",
+  "year": 2014,
+  "title": "Finite-Time Output Feedback Attitude Tracking Control for Rigid Spacecraft",
+  "doi": "10.1109/tcst.2013.2246836",
+  "cites": 201
+ },
+ {
+  "paper_id": "0208_2010_TCST",
+  "file": "0208_2010_TCST.pdf",
+  "journal": "TCST",
+  "year": 2010,
+  "title": "A Novel Nonlinear Backstepping Controller Design for Helicopters Using the Rotation Matrix",
+  "doi": "10.1109/tcst.2010.2042450",
+  "cites": 208
+ },
+ {
+  "paper_id": "0210_2018_TCST",
+  "file": "0210_2018_TCST.pdf",
+  "journal": "TCST",
+  "year": 2018,
+  "title": "Distributed Fault-Tolerant Cooperative Control for Multi-UAVs Under Actuator Fault and Input Saturation",
+  "doi": "10.1109/tcst.2018.2868038",
+  "cites": 210
+ },
+ {
+  "paper_id": "0212_2022_TCST",
+  "file": "0212_2022_TCST.pdf",
+  "journal": "TCST",
+  "year": 2022,
+  "title": "Autonomous Vehicle Kinematics and Dynamics Synthesis for Sideslip Angle Estimation Based on Consensus Kalman Filter",
+  "doi": "10.1109/tcst.2022.3174511",
+  "cites": 212
+ },
+ {
+  "paper_id": "0217_2016_TCST",
+  "file": "0217_2016_TCST.pdf",
+  "journal": "TCST",
+  "year": 2016,
+  "title": "Distributed Formation and Reconfiguration Control of VTOL UAVs",
+  "doi": "10.1109/tcst.2016.2547952",
+  "cites": 217
+ },
+ {
+  "paper_id": "0226_2017_TCST",
+  "file": "0226_2017_TCST.pdf",
+  "journal": "TCST",
+  "year": 2017,
+  "title": "Active Disturbance Rejection Attitude Control for a Dual Closed-Loop Quadrotor Under Gust Wind",
+  "doi": "10.1109/tcst.2017.2710951",
+  "cites": 226
+ },
+ {
+  "paper_id": "0247_2015_TCST",
+  "file": "0247_2015_TCST.pdf",
+  "journal": "TCST",
+  "year": 2015,
+  "title": "Inner–Outer Loop Control for Quadrotor UAVs With Input and State Constraints",
+  "doi": "10.1109/tcst.2015.2505642",
+  "cites": 247
+ },
+ {
+  "paper_id": "0258_2009_TCST",
+  "file": "0258_2009_TCST.pdf",
+  "journal": "TCST",
+  "year": 2009,
+  "title": "Linear Tracking for a Fixed-Wing UAV Using Nonlinear Model Predictive Control",
+  "doi": "10.1109/tcst.2008.2004878",
+  "cites": 258
+ },
+ {
+  "paper_id": "0261_2008_TCST",
+  "file": "0261_2008_TCST.pdf",
+  "journal": "TCST",
+  "year": 2008,
+  "title": "Satellite Attitude Control by Quaternion-Based Backstepping",
+  "doi": "10.1109/tcst.2008.924576",
+  "cites": 261
+ },
+ {
+  "paper_id": "0263_2007_TCST",
+  "file": "0263_2007_TCST.pdf",
+  "journal": "TCST",
+  "year": 2007,
+  "title": "Kalman Filter-Based Integration of DGPS and Vehicle Sensors for Localization",
+  "doi": "10.1109/tcst.2006.886439",
+  "cites": 263
+ },
+ {
+  "paper_id": "0289_2018_TCST",
+  "file": "0289_2018_TCST.pdf",
+  "journal": "TCST",
+  "year": 2018,
+  "title": "Fault-Tolerant Prescribed Performance Attitude Tracking Control for Spacecraft Under Input Saturation",
+  "doi": "10.1109/tcst.2018.2875426",
+  "cites": 289
+ },
+ {
+  "paper_id": "0303_2016_TCST",
+  "file": "0303_2016_TCST.pdf",
+  "journal": "TCST",
+  "year": 2016,
+  "title": "Control Design for Nonlinear Flexible Wings of a Robotic Aircraft",
+  "doi": "10.1109/tcst.2016.2536708",
+  "cites": 303
+ },
+ {
+  "paper_id": "0305_2017_TCST",
+  "file": "0305_2017_TCST.pdf",
+  "journal": "TCST",
+  "year": 2017,
+  "title": "Geometric Control of Quadrotor UAVs Transporting a Cable-Suspended Rigid Body",
+  "doi": "10.1109/tcst.2017.2656060",
+  "cites": 305
+ },
+ {
+  "paper_id": "0325_2012_TCST",
+  "file": "0325_2012_TCST.pdf",
+  "journal": "TCST",
+  "year": 2012,
+  "title": "Robust Adaptive Attitude Tracking on ${\\rm SO}(3)$ With an Application to a Quadrotor UAV",
+  "doi": "10.1109/tcst.2012.2209887",
+  "cites": 325
+ },
+ {
+  "paper_id": "0325_2015_TCST",
+  "file": "0325_2015_TCST.pdf",
+  "journal": "TCST",
+  "year": 2015,
+  "title": "Model Predictive Control for Spacecraft Rendezvous and Docking: Strategies for Handling Constraints and Case Studies",
+  "doi": "10.1109/tcst.2014.2379639",
+  "cites": 325
+ },
+ {
+  "paper_id": "0335_2006_TCST",
+  "file": "0335_2006_TCST.pdf",
+  "journal": "TCST",
+  "year": 2006,
+  "title": "Switching LPV control of an F-16 aircraft via controller state reset",
+  "doi": "10.1109/tcst.2005.863656",
+  "cites": 335
+ },
+ {
+  "paper_id": "0371_2013_TCST",
+  "file": "0371_2013_TCST.pdf",
+  "journal": "TCST",
+  "year": 2013,
+  "title": "Lossless Convexification of Nonconvex Control Bound and Pointing Constraints of the Soft Landing Optimal Control Problem",
+  "doi": "10.1109/tcst.2012.2237346",
+  "cites": 371
+ },
+ {
+  "paper_id": "0396_2006_TCST",
+  "file": "0396_2006_TCST.pdf",
+  "journal": "TCST",
+  "year": 2006,
+  "title": "Time-to-go weighted optimal guidance with impact angle constraints",
+  "doi": "10.1109/tcst.2006.872525",
+  "cites": 396
+ },
+ {
+  "paper_id": "0413_2011_TCST",
+  "file": "0413_2011_TCST.pdf",
+  "journal": "TCST",
+  "year": 2011,
+  "title": "Impact Time and Angle Guidance With Sliding Mode Control",
+  "doi": "10.1109/tcst.2011.2169795",
+  "cites": 413
+ },
+ {
+  "paper_id": "0459_2011_TCST",
+  "file": "0459_2011_TCST.pdf",
+  "journal": "TCST",
+  "year": 2011,
+  "title": "Adaptive Sliding Mode Fault Tolerant Attitude Tracking Control for Flexible Spacecraft Under Actuator Saturation",
+  "doi": "10.1109/tcst.2011.2169796",
+  "cites": 459
+ },
+ {
+  "paper_id": "0487_2011_TCST",
+  "file": "0487_2011_TCST.pdf",
+  "journal": "TCST",
+  "year": 2011,
+  "title": "Control of Multiple UAVs for Persistent Surveillance: Algorithm and Flight Test Results",
+  "doi": "10.1109/tcst.2011.2167331",
+  "cites": 487
+ },
+ {
+  "paper_id": "0488_2007_TCST",
+  "file": "0488_2007_TCST.pdf",
+  "journal": "TCST",
+  "year": 2007,
+  "title": "Cooperative UAV Formation Flying With Obstacle/Collision Avoidance",
+  "doi": "10.1109/tcst.2007.899191",
+  "cites": 488
+ },
+ {
+  "paper_id": "0537_2016_TCST",
+  "file": "0537_2016_TCST.pdf",
+  "journal": "TCST",
+  "year": 2016,
+  "title": "Fixed-Time Attitude Control for Rigid Spacecraft With Actuator Saturation and Faults",
+  "doi": "10.1109/tcst.2016.2519838",
+  "cites": 537
+ },
+ {
+  "paper_id": "0629_2012_TCST",
+  "file": "0629_2012_TCST.pdf",
+  "journal": "TCST",
+  "year": 2012,
+  "title": "Adaptive Control of Quadrotor UAVs: A Design Trade Study With Flight Evaluations",
+  "doi": "10.1109/tcst.2012.2200104",
+  "cites": 629
+ },
+ {
+  "paper_id": "0818_2006_TCST",
+  "file": "0818_2006_TCST.pdf",
+  "journal": "TCST",
+  "year": 2006,
+  "title": "Impact-time-control guidance law for anti-ship missiles",
+  "doi": "10.1109/tcst.2005.863655",
+  "cites": 818
+ },
+ {
+  "paper_id": "1100_2014_TCST",
+  "file": "1100_2014_TCST.pdf",
+  "journal": "TCST",
+  "year": 2014,
+  "title": "Time-Varying Formation Control for Unmanned Aerial Vehicles: Theories and Applications",
+  "doi": "10.1109/tcst.2014.2314460",
+  "cites": 1100
+ },
+ {
+  "paper_id": "1109_2006_TCST",
+  "file": "1109_2006_TCST.pdf",
+  "journal": "TCST",
+  "year": 2006,
+  "title": "Attitude stabilization of a VTOL quadrotor aircraft",
+  "doi": "10.1109/tcst.2006.872519",
+  "cites": 1109
+ }
+]

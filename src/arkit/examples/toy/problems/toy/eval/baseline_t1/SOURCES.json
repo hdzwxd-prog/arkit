@@ -1,0 +1,6 @@
+{
+ "tier": 1,
+ "method": "plain rectangular grid",
+ "code": "eval/make_baseline.py",
+ "value": 0.5
+}

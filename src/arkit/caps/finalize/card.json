@@ -1,0 +1,48 @@
+{"id": "finalize", "title_zh": "定稿核查", "title_en": "Finalize and verify",
+ "does_zh": [
+  "对一场跑完的多路线竞赛做收尾：由程序填好 summary.json 里的全部数字（各路线的层级与分数、基线、最优路线、相对改进），数字只来自程序自己复现过的评分文件",
+  "先重评再采信：用哈希核过的题目包在新拷贝里以 python -I 重评竞赛目录里每份评分文件背后的解，基线解也重评；复现了的文件原样拷进 final/scores/，对不上的改用程序重评的值，背后没有解或路线名不在竞赛里的不作数，逐条列入遗留问题，且总判定不会是 pass；明细在 final/check_numeric_data/rescore.json",
+  "分诊：读各路线的状态与结论清单，把起支撑作用的结论按主题分成核查组（写论文的题最多 3 组，否则 1 组）",
+  "逐组核查：读证明、搜数值反例；另有一组专做跨路线数值核对（重评、基线复现、合同里要求定稿时做的检查逐项报告做没做）",
+  "盲审：关键定理只把“命题 + 假设 + 证明全文”交给一个看不到其他材料的独立会话重新推导",
+  "综合：智能体只写标题、各结论的表述与判定、遗留问题和 handoff.md；它改动数字的 summary.json 会被拒收（给一次改回的机会）",
+  "判定有上限且由程序执行：证明读过无误、盲审同意、没有反例、没有漏做的检查才算 confirmed；没做盲审最多 plausible；纯数值复评只算 reproduced；没人查过的结论标 not_checked 并逐条列出",
+  "审校：再派一个挑错的智能体抽查数字、降级证据不足的结论；之后程序再核一遍数字与判定上限，并在 handoff.md 末尾附上“不要声称”清单",
+  "中断后再跑会接着做：已完成的智能体调用不重跑；因为没登录、权限、网络而没跑成的核查不会被记成“未核查”，这一步会失败并在续跑时重试"],
+ "cannot_zh": [
+  "不能证明定理为真：核查与盲审都是智能体做的，confirmed 的含义是“两个互相独立的会话都没找出问题”",
+  "盲审的隔离靠提示词和一个空目录，不是沙箱：盲审会话在本机有读文件的能力",
+  "handoff.md 里的数字由智能体书写，程序只保证 summary.json 的数字；handoff.md 末尾附有程序填写的数字表可对照",
+  "不重跑竞赛、不改进结果；路线没有拿到有效分数时只会如实给出 fail",
+  "合同要求的定稿检查（如换随机种子重评）由智能体执行，没做的会列进遗留问题，但程序不替它做",
+  "token 花费没有实测数字"],
+ "inputs": [
+  {"name": "race", "kind": "race", "required": true,
+   "desc_zh": "竞赛目录 runs/<pid>/：state.json、routes/<路线>/（STATE.md、claims.json、best/solution）、scores/（编排器的评分文件）"},
+  {"name": "problem", "kind": "problem", "required": false,
+   "desc_zh": "可信的题目包；不给就用 problems/<pid>（pid 取竞赛目录名）"}],
+ "outputs": [
+  {"name": "final", "kind": "final", "path": "runs/{pid}/final",
+   "desc_zh": "summary.json（固定格式）、handoff.md、scores/、verify_results.json、check_<组>.md、check_numeric.md、check_numeric_data/"}],
+ "params": [
+  {"name": "full", "type": "bool", "default": true, "desc_zh": "true = 要写论文的题：最多 3 个核查组，所有关键定理都盲审；false = 1 个核查组，每组只盲审前 2 条"},
+  {"name": "rescore", "type": "bool", "default": true, "desc_zh": "程序是否先重评每份评分文件背后的解（含基线解）再采信；false = 直接采用带编排器标记的文件，总判定最多 partial"},
+  {"name": "score_timeout_s", "type": "int", "default": 1800, "desc_zh": "一次重评的时限（秒）"},
+  {"name": "max_parallel", "type": "int", "default": 4, "desc_zh": "同时进行的核查 / 盲审会话数"},
+  {"name": "python", "type": "str", "default": "", "desc_zh": "重评用的 Python 解释器；空 = 运行 arkit 的那个"}],
+ "preconditions_zh": [
+  "竞赛已经跑完（arkit check race runs/<pid>），scores/ 里有编排器写的基线和路线评分文件",
+  "题目包还是冻结时的样子（哈希一致）",
+  "核查智能体需要完整权限（读文件、跑小规模数值检查、写报告），arkit.toml 的 [access] max 须为 full"],
+ "gates": [],
+ "roles": [
+  {"role": "triage", "tier": "strong", "access": "read", "what_zh": "分诊：读合同、状态和各路线的结论，分出核查组并为每组写核查任务"},
+  {"role": "verify", "tier": "strong", "access": "full", "what_zh": "核查者：读证明、搜反例、重评数值，写 check_<组>.md"},
+  {"role": "blind", "tier": "strong", "access": "full", "what_zh": "盲审者：只拿到命题和证明全文，在空目录里独立重推"},
+  {"role": "synth", "tier": "strong", "access": "full", "what_zh": "综合者：补全 summary.json 的标题、结论与遗留问题，写 handoff.md；不许改数字"},
+  {"role": "critic", "tier": "strong", "access": "full", "what_zh": "审校者：抽查数字、降级证据不足的结论、补“不要声称”"}],
+ "cost": {"tokens": null, "hours": [1, 3],
+          "basis_zh": "小时数来自源系统一道题的文件时间戳：从分诊到审校完成约 1.8 小时。token 没有实测：源系统的定稿阶段没有计入 token 账，所以不给数字",
+          "scales_with_zh": "核查组数、需要盲审的定理数、合同要求的定稿检查的计算量"},
+ "needs": {"python_extras": [], "tools": [], "network": false, "agent_access": "full"},
+ "resumable": true}

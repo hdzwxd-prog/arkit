@@ -1,0 +1,102 @@
+{
+  "family": "elsevier",
+  "publisher": "Elsevier",
+  "class": "elsarticle",
+  "class_options": "preprint,12pt",
+  "class_options_preview": "final,5p,times,twocolumn",
+  "class_choice_reason": "Elsevier's LaTeX instructions point regular (non-CAS) journals to the generic elsarticle class for submission; the els-cas-templates (cas-sc/cas-dc) target journals produced via Elsevier's Complex Article Service and ship only an author-year names bst. Most of these journals' guides for authors ask for numbered references in square brackets, which elsarticle-num.bst produces. (Recalled from Elsevier guidance; check the journal's own guide for authors.)",
+  "bst": "elsarticle-num",
+  "citation_style": "numeric, square brackets [1], [2,3], sorted by first citation",
+  "figure_width_pt": {
+    "column": 390.0,
+    "text": 390.0,
+    "preview_5p_column": 252.0,
+    "preview_5p_text": 522.0,
+    "note": "Submission (preprint) is single-column; draw single-column figures for the published two-column look at 252 pt (3.5 in) wide and double-column at 522 pt, then include with width=\\columnwidth / \\textwidth."
+  },
+  "text_height_pt": 548.5,
+  "font": "Computer Modern 12 pt (preprint); Times 10 pt in 5p preview",
+  "sections": [
+    {
+      "file": "sections/abstract.tex",
+      "role": "abstract"
+    },
+    {
+      "file": "sections/intro.tex",
+      "role": "introduction",
+      "label": "sec:intro"
+    },
+    {
+      "file": "sections/problem.tex",
+      "role": "problem formulation",
+      "label": "sec:problem"
+    },
+    {
+      "file": "sections/method.tex",
+      "role": "method",
+      "label": "sec:method"
+    },
+    {
+      "file": "sections/results.tex",
+      "role": "results",
+      "label": "sec:results"
+    },
+    {
+      "file": "sections/conclusion.tex",
+      "role": "conclusion",
+      "label": "sec:conclusion"
+    },
+    {
+      "file": "sections/highlights.tex",
+      "role": "highlights (3-5 bullets, <=85 chars each)"
+    },
+    {
+      "file": "sections/declarations.tex",
+      "role": "CRediT, competing interest, acknowledgments, data availability, AI declaration"
+    },
+    {
+      "file": "sections/nomenclature.tex",
+      "role": "optional nomenclature (commented out in main.tex)"
+    }
+  ],
+  "front_matter": {
+    "nomenclature": "optional",
+    "highlights": true,
+    "keywords": true,
+    "keywords_command": "\\begin{keyword} a \\sep b \\end{keyword}",
+    "graphical_abstract": "optional"
+  },
+  "xref": {
+    "figure": "Fig.~\\ref{fig:x}",
+    "figure_plural": "Figs.~\\ref{fig:a} and \\ref{fig:b}",
+    "equation": "Eq.~(\\ref{eq:x})",
+    "equation_plural": "Eqs.~(\\ref{eq:a}) and (\\ref{eq:b})",
+    "table": "Table~\\ref{tab:x}",
+    "section": "Section~\\ref{sec:x}",
+    "sentence_start": "Figure / Equation / Table spelled out at sentence start",
+    "table_numbering": "arabic",
+    "section_numbering": "1, 1.1, 1.1.1"
+  },
+  "ai_statement": {
+    "file": "sections/declarations.tex",
+    "marker": "% TODO(author): confirm AI-use statement",
+    "heading": "Declaration of generative AI and AI-assisted technologies in the writing process",
+    "position": "own unnumbered section placed directly before the references"
+  },
+  "pa_dims_log_line": "PA-DIMS: textwidth=...; columnwidth=...; textheight=... (parsed into compile.json dims)",
+  "main": "main.tex",
+  "dirs": {
+    "figures": "figs/",
+    "figure_sources": "figs/src/",
+    "tables": "tables/",
+    "bib": "refs.bib"
+  },
+  "pub": {
+    "adapter": "elsevier",
+    "sty": "els-pub.sty",
+    "column_width_bp": 253.0,
+    "dropcap": false,
+    "nomenclature": false,
+    "keep_suppressfloats": false
+  }
+}
